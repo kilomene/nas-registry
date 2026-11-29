@@ -1,0 +1,2 @@
+nas-registry-1 Ed25519 public key (base64, raw 32 bytes):
+kcdjiarjX2+GIC96KXAkLFdaepYELJUjxegXOOH7InM=

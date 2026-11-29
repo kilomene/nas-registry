@@ -1,6 +1,6 @@
 {
-  "registryVersion": 2,
-  "generatedAt": "2026-11-29T06:40:42Z",
+  "registryVersion": 3,
+  "generatedAt": "2026-11-29T06:44:45Z",
   "publisher": "nova-ci",
   "apps": [
     {
@@ -31,11 +31,40 @@
         "revoked": false
       },
       "history": []
+    },
+    {
+      "packageName": "com.novainc.agt",
+      "displayName": "AGT",
+      "developer": "Nova Inc",
+      "description": "AGT \u2014 your phone hosting server: a real Linux shell, deployments and agents, always on.",
+      "iconUrl": null,
+      "screenshotUrls": [],
+      "category": "Tools",
+      "channel": "stable",
+      "latest": {
+        "versionCode": 33,
+        "versionName": "1.7.0",
+        "buildType": "debug",
+        "apkUrl": "https://raw.githubusercontent.com/kilomene/Agt/builds/app-debug.apk.age",
+        "encrypted": true,
+        "encryption": "age-x25519",
+        "sizeBytes": 81831851,
+        "sha256": "20ef83f404272a4277fafc4ebeb80c7eaec7262a6401e3ec18456502229cd5cf",
+        "artifactSha256": "81bdbcb9d6ffa5b3566eab89c8307445ba646328af04e45b08f1dc89733d8512",
+        "signerCertSha256": "f8c593919882daea02fa755d59c24e4b02e35ca91b0ecdda4561bab44d603942",
+        "minSdk": 26,
+        "publishedAt": "2026-11-29T06:44:45Z",
+        "sourceCommit": "9b60dc6",
+        "changelog": "Grammar Generation 3 build \u2014 fully spec-driven shell, Deploy badge, side menu removed.",
+        "forceUpdate": false,
+        "revoked": false
+      },
+      "history": []
     }
   ],
   "signature": {
     "alg": "Ed25519",
     "keyId": "nas-registry-1",
-    "value": "CrEdPSenGKFuE+2eWAS5BA1UhdYkghXS68BgAjgdjiWF5UHcXuExIiTtYF5RnsFAFoLC68+lMK0BRoDAB598Aw=="
+    "value": "IdDfCxAEXmazCjoXFrfiIQKdbbU3JacJZRHj+NJ2ycmqOUZPYId+ZedlgQbxOlLVa4NzlsokBu4mWiUw6FbzDA=="
   }
 }

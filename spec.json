@@ -1,0 +1,59 @@
+{
+  "specVersion": 1,
+  "todayCards": [
+    {
+      "id": "agt-latest",
+      "eyebrow": "Now available",
+      "title": "AGT, the newest build, straight from GitHub",
+      "packageName": "com.novainc.agt",
+      "gradient": [
+        "#232326",
+        "#000000"
+      ]
+    },
+    {
+      "id": "nova-latest",
+      "eyebrow": "New from Nova Inc",
+      "title": "Nova, social & commerce, always current",
+      "packageName": "com.nova.app",
+      "gradient": [
+        "#7d2ae8",
+        "#ff2d92"
+      ]
+    },
+    {
+      "id": "nas-about",
+      "eyebrow": "The store itself",
+      "title": "NAS keeps every Nova app current, automatically",
+      "packageName": "com.novainc.nas",
+      "gradient": [
+        "#0a84ff",
+        "#0040dd"
+      ]
+    }
+  ],
+  "appsSectionTitle": "Apps",
+  "todaySectionOrder": [
+    "cards",
+    "updates",
+    "footer"
+  ],
+  "todayFooter": "Every app here is built by Nova Inc and delivered from GitHub. If it is in NAS, it is signed by Nova and verified before it installs.",
+  "appPageSections": [
+    "whatsNew",
+    "preview",
+    "about",
+    "information",
+    "updateTrack"
+  ],
+  "appsMyAppsTitle": "My Apps",
+  "categoryOrder": [],
+  "whatsNewTitle": "What's New",
+  "previewTitle": "Preview",
+  "aboutTitle": "About",
+  "signature": {
+    "alg": "Ed25519",
+    "keyId": "nas-registry-1",
+    "value": "63oYDITUCaHwN4SCRnvZbi/BcwCNvGrp7JewW9NoqR78ez1JyIKG+uKzlzsZqKgPDBDI87NfyNP45ApTiK6CAg=="
+  }
+}

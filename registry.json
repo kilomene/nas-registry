@@ -1,21 +1,21 @@
 {
-  "registryVersion": 5,
-  "generatedAt": "2026-11-29T09:41:37Z",
+  "registryVersion": 6,
+  "generatedAt": "2026-11-29T09:55:12Z",
   "publisher": "nova-ci",
   "apps": [
     {
       "packageName": "com.novainc.nas",
       "displayName": "NAS",
       "developer": "Nova Inc",
-      "description": "Nova App Store \u2014 every Nova app, always current",
+      "description": "Nova App Store, every Nova app, always current",
       "iconUrl": null,
       "screenshotUrls": [
-        "https://raw.githubusercontent.com/kilomene/nas-registry/main/media/com.novainc.nas/shot-1-today.png",
-        "https://raw.githubusercontent.com/kilomene/nas-registry/main/media/com.novainc.nas/shot-2-apps.png",
-        "https://raw.githubusercontent.com/kilomene/nas-registry/main/media/com.novainc.nas/shot-5-apppage.png",
-        "https://raw.githubusercontent.com/kilomene/nas-registry/main/media/com.novainc.nas/shot-3-updates.png",
-        "https://raw.githubusercontent.com/kilomene/nas-registry/main/media/com.novainc.nas/shot-4-search.png",
-        "https://raw.githubusercontent.com/kilomene/nas-registry/main/media/com.novainc.nas/shot-6-settings.png"
+        "https://raw.githubusercontent.com/kilomene/nas-registry/main/media/com.novainc.nas/v2-shot-1-today.png",
+        "https://raw.githubusercontent.com/kilomene/nas-registry/main/media/com.novainc.nas/v2-shot-2-apps.png",
+        "https://raw.githubusercontent.com/kilomene/nas-registry/main/media/com.novainc.nas/v2-shot-3-apppage.png",
+        "https://raw.githubusercontent.com/kilomene/nas-registry/main/media/com.novainc.nas/v2-shot-4-updates.png",
+        "https://raw.githubusercontent.com/kilomene/nas-registry/main/media/com.novainc.nas/v2-shot-5-search.png",
+        "https://raw.githubusercontent.com/kilomene/nas-registry/main/media/com.novainc.nas/v2-shot-6-settings.png"
       ],
       "category": "Tools",
       "channel": "stable",
@@ -48,7 +48,7 @@
           "versionCode": 1,
           "versionName": "1.0",
           "publishedAt": "2026-11-29T06:40:42Z",
-          "changelog": "First release \u2014 the store itself. NAS now keeps every Nova app current."
+          "changelog": "First release, the store itself. NAS now keeps every Nova app current."
         }
       ]
     },
@@ -56,7 +56,7 @@
       "packageName": "com.novainc.agt",
       "displayName": "AGT",
       "developer": "Nova Inc",
-      "description": "AGT \u2014 your phone hosting server: a real Linux shell, deployments and agents, always on.",
+      "description": "AGT, your phone hosting server: a real Linux shell, deployments and agents, always on.",
       "iconUrl": null,
       "screenshotUrls": [],
       "category": "Tools",
@@ -75,7 +75,7 @@
         "minSdk": 26,
         "publishedAt": "2026-11-29T06:44:45Z",
         "sourceCommit": "9b60dc6",
-        "changelog": "Grammar Generation 3 build \u2014 fully spec-driven shell, Deploy badge, side menu removed.",
+        "changelog": "Grammar Generation 3 build. Fully spec driven shell, Deploy badge, side menu removed.",
         "forceUpdate": false,
         "revoked": false
       },
@@ -85,6 +85,6 @@
   "signature": {
     "alg": "Ed25519",
     "keyId": "nas-registry-1",
-    "value": "PvCsLCCPrE5yhLpmplVkri8DZBw4ULCPmNjKE6Q4/ZW/QXWJGrFdoK7FobYGajR0fXtO/BTgQYh1Fx6VN0s2Cw=="
+    "value": "U6rAIElv5efL89OCEjAoQvJhPIpN3MxCVSqQwS6zboT5N8JxSA/6uUtW9BbSYo9wp13ciwXutQOoYLygzBXtBA=="
   }
 }

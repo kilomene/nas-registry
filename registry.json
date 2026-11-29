@@ -1,6 +1,6 @@
 {
-  "registryVersion": 4,
-  "generatedAt": "2026-11-29T07:02:43Z",
+  "registryVersion": 5,
+  "generatedAt": "2026-11-29T09:41:37Z",
   "publisher": "nova-ci",
   "apps": [
     {
@@ -9,28 +9,41 @@
       "developer": "Nova Inc",
       "description": "Nova App Store \u2014 every Nova app, always current",
       "iconUrl": null,
-      "screenshotUrls": [],
+      "screenshotUrls": [
+        "https://raw.githubusercontent.com/kilomene/nas-registry/main/media/com.novainc.nas/shot-1-today.png",
+        "https://raw.githubusercontent.com/kilomene/nas-registry/main/media/com.novainc.nas/shot-2-apps.png",
+        "https://raw.githubusercontent.com/kilomene/nas-registry/main/media/com.novainc.nas/shot-5-apppage.png",
+        "https://raw.githubusercontent.com/kilomene/nas-registry/main/media/com.novainc.nas/shot-3-updates.png",
+        "https://raw.githubusercontent.com/kilomene/nas-registry/main/media/com.novainc.nas/shot-4-search.png",
+        "https://raw.githubusercontent.com/kilomene/nas-registry/main/media/com.novainc.nas/shot-6-settings.png"
+      ],
       "category": "Tools",
       "channel": "stable",
       "latest": {
-        "versionCode": 2,
-        "versionName": "1.1",
+        "versionCode": 3,
+        "versionName": "1.2",
         "buildType": "debug",
-        "apkUrl": "https://raw.githubusercontent.com/kilomene/NAS/builds/NAS-1.1.apk",
+        "apkUrl": "https://raw.githubusercontent.com/kilomene/NAS/builds/NAS-1.2.apk",
         "encrypted": false,
         "encryption": null,
-        "sizeBytes": 14252371,
-        "sha256": "76e381abdc5c86910e662dbdb77e3949a59a981f4973a18103bb6881bb13c60c",
+        "sizeBytes": 14629692,
+        "sha256": "426c9ff22e577de2e74c19b194cf101bfb863c30fabeb5421c020814a186f853",
         "artifactSha256": null,
         "signerCertSha256": "0ccb88b58f479af3aff46b7b51a20c6dc54b933fab9feb7008b23df5c9196eae",
         "minSdk": 26,
-        "publishedAt": "2026-11-29T07:02:43Z",
-        "sourceCommit": "cc23d1b",
-        "changelog": "A new look, rebuilt to feel like the real App Store. Grouped cards, a proper app page, and cleaner settings. The decryption key is now built in, and Firebase push wakes NAS the moment a new build lands.",
+        "publishedAt": "2026-11-29T09:41:37Z",
+        "sourceCommit": "5ecb68220680f33137b3fa0126d0ee80734fdb41",
+        "changelog": "Now in the form you sent from the App Store. Preview shows real screenshots of the app, six of them, and tapping one opens it full screen so you can swipe through them all. What's New now carries the arrow, and tapping it opens a full Version History page with every version and its notes, newest first, with times like 1d ago and long notes folded behind a more link. The invented preview tiles are gone.",
         "forceUpdate": false,
         "revoked": false
       },
       "history": [
+        {
+          "versionCode": 2,
+          "versionName": "1.1",
+          "publishedAt": "2026-11-29T07:02:43Z",
+          "changelog": "A new look, rebuilt to feel like the real App Store. Grouped cards, a proper app page, and cleaner settings. The decryption key is now built in, and Firebase push wakes NAS the moment a new build lands."
+        },
         {
           "versionCode": 1,
           "versionName": "1.0",
@@ -72,6 +85,6 @@
   "signature": {
     "alg": "Ed25519",
     "keyId": "nas-registry-1",
-    "value": "mqOSfWCDXm+hpywWEyfml2TNetE6U/wpk9UYp/YUnIpV16Vem59j7jrSgBz3kHiSuudHTxhVgd8oETsC8f7jAg=="
+    "value": "PvCsLCCPrE5yhLpmplVkri8DZBw4ULCPmNjKE6Q4/ZW/QXWJGrFdoK7FobYGajR0fXtO/BTgQYh1Fx6VN0s2Cw=="
   }
 }

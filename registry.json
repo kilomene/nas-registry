@@ -1,0 +1,11 @@
+{
+  "registryVersion": 1,
+  "generatedAt": "2026-11-28T22:10:00Z",
+  "publisher": "nova-ci",
+  "apps": [],
+  "signature": {
+    "alg": "Ed25519",
+    "keyId": "nas-registry-1",
+    "value": "GxCwnZtXIes9mdT8KyWUxRVJOLwdtwRdJ+w/1I+3CBPZbc3CyASf8HOF4WLxBVxtBcJTlxs9y2/e50vk58lYDQ=="
+  }
+}

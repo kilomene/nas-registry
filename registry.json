@@ -1,6 +1,6 @@
 {
-  "registryVersion": 9,
-  "generatedAt": "2026-11-29T14:05:22Z",
+  "registryVersion": 10,
+  "generatedAt": "2026-11-29T14:48:37Z",
   "publisher": "nova-ci",
   "apps": [
     {
@@ -103,29 +103,36 @@
       "category": "Social",
       "channel": "stable",
       "latest": {
-        "versionCode": 2001,
+        "versionCode": 2002,
         "versionName": "0.1.0",
-        "buildType": "release",
-        "apkUrl": "https://github.com/kilomene/Nova/releases/download/v0.1.0/Nova-0.1.0-arm64.apk",
+        "buildType": "debug",
+        "apkUrl": "https://github.com/kilomene/Nova/releases/download/v0.1.0/Nova-0.1.0-arm64-debug.apk",
         "encrypted": false,
         "encryption": null,
-        "sizeBytes": 58592520,
-        "sha256": "d47d0181fad37c9f2177df84c8c0c0b5f0bf16bee4e5672c71ab441b3131f013",
+        "sizeBytes": 129889047,
+        "sha256": "54d6fc755f85c225d88ce0a137315823eacb8b2ab10dc5b20e6b8762e3a10034",
         "artifactSha256": null,
         "signerCertSha256": "164f8e7d2adc5b4fb7401da8e908d12083f09560904170b2a6102527888021d9",
         "minSdk": 24,
-        "publishedAt": "2026-11-29T14:05:22Z",
-        "sourceCommit": "51c5cce141a400a41e435ae337103d3dedbff61a",
-        "changelog": "Nova arrives in the store. Short videos, your feed, messages and your profile, all in one place. From here on, Nova updates itself through the store, so you always hold the newest build without hunting for links.",
+        "publishedAt": "2026-11-29T14:48:37Z",
+        "sourceCommit": "9ff484ac",
+        "changelog": "This build returns Nova to the mode that runs on your phone. The release build crashed on open, so the store now carries the debug build of the same Nova, signed with the same permanent key. It installs over the crashing one as a normal update, nothing to uninstall.",
         "forceUpdate": false,
         "revoked": false
       },
-      "history": []
+      "history": [
+        {
+          "versionCode": 2001,
+          "versionName": "0.1.0",
+          "publishedAt": "2026-11-29T14:05:22Z",
+          "changelog": "Nova arrives in the store. Short videos, your feed, messages and your profile, all in one place. From here on, Nova updates itself through the store, so you always hold the newest build without hunting for links."
+        }
+      ]
     }
   ],
   "signature": {
     "alg": "Ed25519",
     "keyId": "nas-registry-1",
-    "value": "f9mjeC3AJ+wil1LHhoWb7kwPU4DSft7qcxz1ACq5CTEsJq7HYmPQ9Ua6DFfTnTWyX4XsMp8SRioxzL9FMhu9AA=="
+    "value": "abwl54hjT/J76LxppOcCNagRtQmMG5s/BBwXffeQ21DZFq//cQDwzTigDM8Iib8/awACvi9tn1/4vMpuuk9/BA=="
   }
 }

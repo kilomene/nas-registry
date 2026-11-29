@@ -1,6 +1,6 @@
 {
-  "registryVersion": 8,
-  "generatedAt": "2026-11-29T10:54:02Z",
+  "registryVersion": 9,
+  "generatedAt": "2026-11-29T14:05:22Z",
   "publisher": "nova-ci",
   "apps": [
     {
@@ -92,11 +92,40 @@
         "revoked": false
       },
       "history": []
+    },
+    {
+      "packageName": "com.nova.app",
+      "displayName": "Nova",
+      "developer": "Nova Inc",
+      "description": "Nova, the short video social app from Nova Inc. Watch, post, follow and message in one place.",
+      "iconUrl": null,
+      "screenshotUrls": [],
+      "category": "Social",
+      "channel": "stable",
+      "latest": {
+        "versionCode": 2001,
+        "versionName": "0.1.0",
+        "buildType": "release",
+        "apkUrl": "https://github.com/kilomene/Nova/releases/download/v0.1.0/Nova-0.1.0-arm64.apk",
+        "encrypted": false,
+        "encryption": null,
+        "sizeBytes": 58592520,
+        "sha256": "d47d0181fad37c9f2177df84c8c0c0b5f0bf16bee4e5672c71ab441b3131f013",
+        "artifactSha256": null,
+        "signerCertSha256": "164f8e7d2adc5b4fb7401da8e908d12083f09560904170b2a6102527888021d9",
+        "minSdk": 24,
+        "publishedAt": "2026-11-29T14:05:22Z",
+        "sourceCommit": "51c5cce141a400a41e435ae337103d3dedbff61a",
+        "changelog": "Nova arrives in the store. Short videos, your feed, messages and your profile, all in one place. From here on, Nova updates itself through the store, so you always hold the newest build without hunting for links.",
+        "forceUpdate": false,
+        "revoked": false
+      },
+      "history": []
     }
   ],
   "signature": {
     "alg": "Ed25519",
     "keyId": "nas-registry-1",
-    "value": "8x9W3leIyh9Q94LQAuF0FZml+cHGFEfu6qsAZwn2qt5XV/doWY8V4ePjPl9tOvhKfez7uSd7K7nnEPxns9HGDQ=="
+    "value": "f9mjeC3AJ+wil1LHhoWb7kwPU4DSft7qcxz1ACq5CTEsJq7HYmPQ9Ua6DFfTnTWyX4XsMp8SRioxzL9FMhu9AA=="
   }
 }

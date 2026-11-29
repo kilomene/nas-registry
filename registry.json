@@ -1,6 +1,6 @@
 {
-  "registryVersion": 3,
-  "generatedAt": "2026-11-29T06:44:45Z",
+  "registryVersion": 4,
+  "generatedAt": "2026-11-29T07:02:43Z",
   "publisher": "nova-ci",
   "apps": [
     {
@@ -13,24 +13,31 @@
       "category": "Tools",
       "channel": "stable",
       "latest": {
-        "versionCode": 1,
-        "versionName": "1.0",
+        "versionCode": 2,
+        "versionName": "1.1",
         "buildType": "debug",
-        "apkUrl": "https://raw.githubusercontent.com/kilomene/NAS/builds/NAS-1.0.apk",
+        "apkUrl": "https://raw.githubusercontent.com/kilomene/NAS/builds/NAS-1.1.apk",
         "encrypted": false,
         "encryption": null,
-        "sizeBytes": 13307624,
-        "sha256": "ba0f0d860ea0833e1444feedae23c24eb39a9c3f38b6be6c209acc9e117f3a79",
+        "sizeBytes": 14252371,
+        "sha256": "76e381abdc5c86910e662dbdb77e3949a59a981f4973a18103bb6881bb13c60c",
         "artifactSha256": null,
         "signerCertSha256": "0ccb88b58f479af3aff46b7b51a20c6dc54b933fab9feb7008b23df5c9196eae",
         "minSdk": 26,
-        "publishedAt": "2026-11-29T06:40:42Z",
-        "sourceCommit": "9a5ae7b",
-        "changelog": "First release \u2014 the store itself. NAS now keeps every Nova app current.",
+        "publishedAt": "2026-11-29T07:02:43Z",
+        "sourceCommit": "cc23d1b",
+        "changelog": "A new look, rebuilt to feel like the real App Store. Grouped cards, a proper app page, and cleaner settings. The decryption key is now built in, and Firebase push wakes NAS the moment a new build lands.",
         "forceUpdate": false,
         "revoked": false
       },
-      "history": []
+      "history": [
+        {
+          "versionCode": 1,
+          "versionName": "1.0",
+          "publishedAt": "2026-11-29T06:40:42Z",
+          "changelog": "First release \u2014 the store itself. NAS now keeps every Nova app current."
+        }
+      ]
     },
     {
       "packageName": "com.novainc.agt",
@@ -65,6 +72,6 @@
   "signature": {
     "alg": "Ed25519",
     "keyId": "nas-registry-1",
-    "value": "IdDfCxAEXmazCjoXFrfiIQKdbbU3JacJZRHj+NJ2ycmqOUZPYId+ZedlgQbxOlLVa4NzlsokBu4mWiUw6FbzDA=="
+    "value": "mqOSfWCDXm+hpywWEyfml2TNetE6U/wpk9UYp/YUnIpV16Vem59j7jrSgBz3kHiSuudHTxhVgd8oETsC8f7jAg=="
   }
 }

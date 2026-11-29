@@ -1,6 +1,6 @@
 {
-  "registryVersion": 6,
-  "generatedAt": "2026-11-29T09:55:12Z",
+  "registryVersion": 7,
+  "generatedAt": "2026-11-29T10:48:13Z",
   "publisher": "nova-ci",
   "apps": [
     {
@@ -20,24 +20,30 @@
       "category": "Tools",
       "channel": "stable",
       "latest": {
-        "versionCode": 3,
-        "versionName": "1.2",
+        "versionCode": 4,
+        "versionName": "1.3",
         "buildType": "debug",
-        "apkUrl": "https://raw.githubusercontent.com/kilomene/NAS/builds/NAS-1.2.apk",
+        "apkUrl": "https://raw.githubusercontent.com/kilomene/NAS/builds/NAS-1.3.apk",
         "encrypted": false,
         "encryption": null,
         "sizeBytes": 14629692,
-        "sha256": "426c9ff22e577de2e74c19b194cf101bfb863c30fabeb5421c020814a186f853",
+        "sha256": "20016bfc4c63c3db6cda636f362abcc53d44f14dc06ef6aeaed79ee7022ccd36",
         "artifactSha256": null,
         "signerCertSha256": "0ccb88b58f479af3aff46b7b51a20c6dc54b933fab9feb7008b23df5c9196eae",
         "minSdk": 26,
-        "publishedAt": "2026-11-29T09:41:37Z",
-        "sourceCommit": "5ecb68220680f33137b3fa0126d0ee80734fdb41",
-        "changelog": "Now in the form you sent from the App Store. Preview shows real screenshots of the app, six of them, and tapping one opens it full screen so you can swipe through them all. What's New now carries the arrow, and tapping it opens a full Version History page with every version and its notes, newest first, with times like 1d ago and long notes folded behind a more link. The invented preview tiles are gone.",
+        "publishedAt": "2026-11-29T10:48:13Z",
+        "sourceCommit": "b047777c40af6e3ef8afe00f2bc38d85e70a6349",
+        "changelog": "NAS is now the spec shell you ordered. The whole storefront, the Today cards, the order of the sections on every app page, the labels and the footer words, now arrives by signed spec and renders live in the shell. From here, a change to how the store looks is a spec push that lands through the Firebase wake, not another build for you to install. The designed screens themselves stay exactly as approved, and the safety floor, the Updates tab and badge, the update settings, the log and the verify gate, stays native and untouchable.",
         "forceUpdate": false,
         "revoked": false
       },
       "history": [
+        {
+          "versionCode": 3,
+          "versionName": "1.2",
+          "publishedAt": "2026-11-29T09:41:37Z",
+          "changelog": "Now in the form you sent from the App Store. Preview shows real screenshots of the app, six of them, and tapping one opens it full screen so you can swipe through them all. What's New now carries the arrow, and tapping it opens a full Version History page with every version and its notes, newest first, with times like 1d ago and long notes folded behind a more link. The invented preview tiles are gone."
+        },
         {
           "versionCode": 2,
           "versionName": "1.1",
@@ -85,6 +91,6 @@
   "signature": {
     "alg": "Ed25519",
     "keyId": "nas-registry-1",
-    "value": "U6rAIElv5efL89OCEjAoQvJhPIpN3MxCVSqQwS6zboT5N8JxSA/6uUtW9BbSYo9wp13ciwXutQOoYLygzBXtBA=="
+    "value": "Zo55YA+u2IdHdaa9mszoVbDAdrfpZneIEqrR6pzeUObVVsdqe2vPzvDT4fq0NKmAkzsfOKbLRJxWCXDmPvZwDA=="
   }
 }

@@ -1,6 +1,6 @@
 {
-  "registryVersion": 15,
-  "generatedAt": "2026-12-01T17:32:26Z",
+  "registryVersion": 16,
+  "generatedAt": "2026-12-01T17:46:38Z",
   "publisher": "nova-ci",
   "apps": [
     {
@@ -20,44 +20,50 @@
       "category": "Tools",
       "channel": "stable",
       "latest": {
-        "versionCode": 6,
-        "versionName": "1.5",
+        "versionCode": 7,
+        "versionName": "2.0",
         "buildType": "debug",
-        "apkUrl": "https://raw.githubusercontent.com/kilomene/NAS/builds/NAS-1.5.apk",
+        "apkUrl": "https://raw.githubusercontent.com/kilomene/NAS/builds/NAS-2.0.apk",
         "encrypted": false,
         "encryption": null,
         "sizeBytes": 14629692,
-        "sha256": "ebb3ec20592b14c39ea234bf69d17f5e65bad34c4a1690c5a3fdd484012cdbd2",
+        "sha256": "b9fabb707ba2b213ea815abcc5a1c732ae8d5240776af450c80fb1b76241f7b9",
         "artifactSha256": null,
         "signerCertSha256": "0ccb88b58f479af3aff46b7b51a20c6dc54b933fab9feb7008b23df5c9196eae",
         "minSdk": 26,
-        "publishedAt": "2026-12-01T17:30:32Z",
-        "sourceCommit": "5c2409a1e5246ec803d955ea7aa8dcdd9ec947c8",
-        "changelog": "Release and debug now live in the store side by side, and the choice is yours. Every app page shows the version, size and notes for the track you pick, updates follow your pick, and the two tracks never overwrite each other on their own. Nova and PhonePilot both carry their release and debug builds now. If a switch would mean installing a lower version number than the build on your phone, NAS tells you plainly that an uninstall comes first instead of offering an install Android would refuse.",
+        "publishedAt": "2026-12-01T17:46:38Z",
+        "sourceCommit": "0afc67dc97d0277c46d7530ce150835525950436",
+        "changelog": "NAS is now a full FeatureHost shell, the same model as AGT. Every screen you see, the tab bar, Today, Apps, the app page, Updates, Search, Settings and the update log, arrives by signed spec and is drawn by the shell. Nothing on the surface is compiled in anymore, so new screens, new arrangements and new storefront features can now land by spec push alone, with no app build and no waiting. The store looks and behaves exactly as it did, screen for screen, and the engine underneath, the signature checks, the verify gate, downloads and installs, stays exactly as strong as before.",
         "forceUpdate": false,
         "revoked": false
       },
       "tracks": {
         "debug": {
-          "versionCode": 6,
-          "versionName": "1.5",
+          "versionCode": 7,
+          "versionName": "2.0",
           "buildType": "debug",
-          "apkUrl": "https://raw.githubusercontent.com/kilomene/NAS/builds/NAS-1.5.apk",
+          "apkUrl": "https://raw.githubusercontent.com/kilomene/NAS/builds/NAS-2.0.apk",
           "encrypted": false,
           "encryption": null,
           "sizeBytes": 14629692,
-          "sha256": "ebb3ec20592b14c39ea234bf69d17f5e65bad34c4a1690c5a3fdd484012cdbd2",
+          "sha256": "b9fabb707ba2b213ea815abcc5a1c732ae8d5240776af450c80fb1b76241f7b9",
           "artifactSha256": null,
           "signerCertSha256": "0ccb88b58f479af3aff46b7b51a20c6dc54b933fab9feb7008b23df5c9196eae",
           "minSdk": 26,
-          "publishedAt": "2026-12-01T17:30:32Z",
-          "sourceCommit": "5c2409a1e5246ec803d955ea7aa8dcdd9ec947c8",
-          "changelog": "Release and debug now live in the store side by side, and the choice is yours. Every app page shows the version, size and notes for the track you pick, updates follow your pick, and the two tracks never overwrite each other on their own. Nova and PhonePilot both carry their release and debug builds now. If a switch would mean installing a lower version number than the build on your phone, NAS tells you plainly that an uninstall comes first instead of offering an install Android would refuse.",
+          "publishedAt": "2026-12-01T17:46:38Z",
+          "sourceCommit": "0afc67dc97d0277c46d7530ce150835525950436",
+          "changelog": "NAS is now a full FeatureHost shell, the same model as AGT. Every screen you see, the tab bar, Today, Apps, the app page, Updates, Search, Settings and the update log, arrives by signed spec and is drawn by the shell. Nothing on the surface is compiled in anymore, so new screens, new arrangements and new storefront features can now land by spec push alone, with no app build and no waiting. The store looks and behaves exactly as it did, screen for screen, and the engine underneath, the signature checks, the verify gate, downloads and installs, stays exactly as strong as before.",
           "forceUpdate": false,
           "revoked": false
         }
       },
       "history": [
+        {
+          "versionCode": 6,
+          "versionName": "1.5",
+          "publishedAt": "2026-12-01T17:30:32Z",
+          "changelog": "Release and debug now live in the store side by side, and the choice is yours. Every app page shows the version, size and notes for the track you pick, updates follow your pick, and the two tracks never overwrite each other on their own. Nova and PhonePilot both carry their release and debug builds now. If a switch would mean installing a lower version number than the build on your phone, NAS tells you plainly that an uninstall comes first instead of offering an install Android would refuse."
+        },
         {
           "versionCode": 5,
           "versionName": "1.4",
@@ -290,6 +296,6 @@
   "signature": {
     "alg": "Ed25519",
     "keyId": "nas-registry-1",
-    "value": "FjUoyvoVROK5r4o38MIcbA2x0Ma9yd2W28MArMhnru/3YzSbhPh74Ur/fg/OLcIQDfRq6Qt3df/4mLgK58ZeDw=="
+    "value": "G/DnVck9LGtMEay8wU7RMxaxn6VuFDR41Xw7/Ng4MpwS30oLktn0QL2+9NlvUldeNUupXlL4q373XdglAMrWAw=="
   }
 }

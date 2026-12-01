@@ -1,5 +1,5 @@
 {
-  "specVersion": 2,
+  "specVersion": 3,
   "tabs": [
     {
       "id": "today",
@@ -41,7 +41,22 @@
         "text": "No apps in the catalogue yet. When a build is published, it appears here."
       },
       {
+        "type": "digestCard",
+        "title": "Updated This Week",
+        "limit": 5
+      },
+      {
         "type": "todayCards"
+      },
+      {
+        "type": "collectionRow",
+        "title": "The Nova Collection",
+        "packages": [
+          "com.novainc.nas",
+          "com.novainc.agt",
+          "com.nova.app",
+          "com.phonepilot"
+        ]
       },
       {
         "type": "pendingUpdates",
@@ -65,6 +80,16 @@
         "type": "emptyNote",
         "bind": "views",
         "text": "The catalogue is empty right now."
+      },
+      {
+        "type": "collectionRow",
+        "title": "Featured",
+        "packages": [
+          "com.novainc.nas",
+          "com.novainc.agt",
+          "com.nova.app",
+          "com.phonepilot"
+        ]
       },
       {
         "type": "installedGroup",
@@ -141,6 +166,10 @@
       },
       {
         "type": "checkingRow"
+      },
+      {
+        "type": "queueList",
+        "title": "Update Queue"
       },
       {
         "type": "upToDateHero"
@@ -306,6 +335,6 @@
   "signature": {
     "alg": "Ed25519",
     "keyId": "nas-registry-1",
-    "value": "SO67a7JmW067BXslTDBHuG/hYx1w+INa5ZoiEcsnlOu3yopdWp2g0wQAW3nbe5C3wh8o7f0SsHCnDNfPRTqzCA=="
+    "value": "F40wT4iChYBcZiL6ue/Ac9MY913f1/ouYGUfLIWaeGtwqFBM8yH3LjemOhaAV5L2qNNjTRyEJOyBm4xvb3cVCQ=="
   }
 }

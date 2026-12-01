@@ -1,5 +1,5 @@
 {
-  "registryVersion": 18,
+  "registryVersion": 19,
   "generatedAt": "2026-12-01T18:59:08Z",
   "publisher": "nova-ci",
   "apps": [
@@ -210,7 +210,14 @@
       "developer": "Nova Inc",
       "description": "AGT, your phone hosting server: a real Linux shell, deployments and agents, always on.",
       "iconUrl": null,
-      "screenshotUrls": [],
+      "screenshotUrls": [
+        "https://raw.githubusercontent.com/kilomene/nas-registry/main/media/com.novainc.agt/agt-shot-host.png",
+        "https://raw.githubusercontent.com/kilomene/nas-registry/main/media/com.novainc.agt/agt-shot-deployments.png",
+        "https://raw.githubusercontent.com/kilomene/nas-registry/main/media/com.novainc.agt/agt-shot-detail.png",
+        "https://raw.githubusercontent.com/kilomene/nas-registry/main/media/com.novainc.agt/agt-shot-console.png",
+        "https://raw.githubusercontent.com/kilomene/nas-registry/main/media/com.novainc.agt/agt-shot-agent.png",
+        "https://raw.githubusercontent.com/kilomene/nas-registry/main/media/com.novainc.agt/agt-shot-templates.png"
+      ],
       "category": "Tools",
       "channel": "stable",
       "latest": {
@@ -259,7 +266,14 @@
       "developer": "Nova Inc",
       "description": "Nova, the short video social app from Nova Inc. Watch, post, follow and message in one place.",
       "iconUrl": null,
-      "screenshotUrls": [],
+      "screenshotUrls": [
+        "https://raw.githubusercontent.com/kilomene/nas-registry/main/media/com.nova.app/nova-shot-feed.png",
+        "https://raw.githubusercontent.com/kilomene/nas-registry/main/media/com.nova.app/nova-shot-discover.png",
+        "https://raw.githubusercontent.com/kilomene/nas-registry/main/media/com.nova.app/nova-shot-market.png",
+        "https://raw.githubusercontent.com/kilomene/nas-registry/main/media/com.nova.app/nova-shot-product.png",
+        "https://raw.githubusercontent.com/kilomene/nas-registry/main/media/com.nova.app/nova-shot-inbox.png",
+        "https://raw.githubusercontent.com/kilomene/nas-registry/main/media/com.nova.app/nova-shot-profile.png"
+      ],
       "category": "Social",
       "channel": "stable",
       "latest": {
@@ -363,7 +377,13 @@
       "developer": "Nova Inc",
       "description": "PhonePilot, the phone control companion from Nova Inc. It gives your agent a secure, token guarded way to see and operate this phone.",
       "iconUrl": null,
-      "screenshotUrls": [],
+      "screenshotUrls": [
+        "https://raw.githubusercontent.com/kilomene/nas-registry/main/media/com.phonepilot/pilot-shot-1.png",
+        "https://raw.githubusercontent.com/kilomene/nas-registry/main/media/com.phonepilot/pilot-shot-2.png",
+        "https://raw.githubusercontent.com/kilomene/nas-registry/main/media/com.phonepilot/pilot-shot-3.png",
+        "https://raw.githubusercontent.com/kilomene/nas-registry/main/media/com.phonepilot/pilot-shot-4.png",
+        "https://raw.githubusercontent.com/kilomene/nas-registry/main/media/com.phonepilot/pilot-shot-5.png"
+      ],
       "category": "Tools",
       "channel": "stable",
       "latest": {
@@ -428,6 +448,6 @@
   "signature": {
     "alg": "Ed25519",
     "keyId": "nas-registry-1",
-    "value": "LVTqk/fjFlesTlKAwYlDhiOlkX7CXoZpFmtYuSFw3p9C0ntHHixJCOeAuit6Sss1RemYQVKxcxzwwfkUIQemDQ=="
+    "value": "QhVEwMc0dEfkXn5huPBcHH7s1dhTV8hjcMiLzkTK9KmUdQy9xQyIfILXhHxn8PHidyM/kAlpChEgdiMsd3eHAA=="
   }
 }

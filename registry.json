@@ -1,6 +1,6 @@
 {
-  "registryVersion": 10,
-  "generatedAt": "2026-11-29T14:48:37Z",
+  "registryVersion": 11,
+  "generatedAt": "2026-12-01T17:15:51Z",
   "publisher": "nova-ci",
   "apps": [
     {
@@ -128,11 +128,40 @@
           "changelog": "Nova arrives in the store. Short videos, your feed, messages and your profile, all in one place. From here on, Nova updates itself through the store, so you always hold the newest build without hunting for links."
         }
       ]
+    },
+    {
+      "packageName": "com.phonepilot",
+      "displayName": "PhonePilot",
+      "developer": "Nova Inc",
+      "description": "PhonePilot, the phone control companion from Nova Inc. It gives your agent a secure, token guarded way to see and operate this phone.",
+      "iconUrl": null,
+      "screenshotUrls": [],
+      "category": "Tools",
+      "channel": "stable",
+      "latest": {
+        "versionCode": 1,
+        "versionName": "1.0",
+        "buildType": "release",
+        "apkUrl": "https://raw.githubusercontent.com/kilomene/PhonePilot/builds/PhonePilot-1.0.apk",
+        "encrypted": false,
+        "encryption": null,
+        "sizeBytes": 2065760,
+        "sha256": "b8b262e5255ca38e9a0c84a158f5944c6611eae920499dd5cc42876a4a71344f",
+        "artifactSha256": null,
+        "signerCertSha256": "e7125e987213db66bf67f47215c8ff37af1eab3078678538b9dffb5068de498a",
+        "minSdk": 30,
+        "publishedAt": "2026-12-01T17:15:51Z",
+        "sourceCommit": "be97315cc936",
+        "changelog": "First store release. PhonePilot runs a small control server on your phone and pairs it with an accessibility service, so your agent can see the screen and act on it with your token.",
+        "forceUpdate": false,
+        "revoked": false
+      },
+      "history": []
     }
   ],
   "signature": {
     "alg": "Ed25519",
     "keyId": "nas-registry-1",
-    "value": "abwl54hjT/J76LxppOcCNagRtQmMG5s/BBwXffeQ21DZFq//cQDwzTigDM8Iib8/awACvi9tn1/4vMpuuk9/BA=="
+    "value": "UD+rYCA+LslKgscbpYIxTmpSB6bmHlFeVzlCcMKA29C4qnpsiE1azdUrbwocO2GtXrYFXXXSpbNdncTuQojXBQ=="
   }
 }

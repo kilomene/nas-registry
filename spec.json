@@ -1,5 +1,5 @@
 {
-  "specVersion": 3,
+  "specVersion": 4,
   "tabs": [
     {
       "id": "today",
@@ -80,16 +80,6 @@
         "type": "emptyNote",
         "bind": "views",
         "text": "The catalogue is empty right now."
-      },
-      {
-        "type": "collectionRow",
-        "title": "Featured",
-        "packages": [
-          "com.novainc.nas",
-          "com.novainc.agt",
-          "com.nova.app",
-          "com.phonepilot"
-        ]
       },
       {
         "type": "installedGroup",
@@ -335,6 +325,6 @@
   "signature": {
     "alg": "Ed25519",
     "keyId": "nas-registry-1",
-    "value": "F40wT4iChYBcZiL6ue/Ac9MY913f1/ouYGUfLIWaeGtwqFBM8yH3LjemOhaAV5L2qNNjTRyEJOyBm4xvb3cVCQ=="
+    "value": "3hQEwd/Y14YMZ6d5iAiwNfaiz+pW21kHp3/lChmxmaZVDpgX1/9M1kDJcGfqSuG8mDwn6J9NFmBfhFwgsldiCw=="
   }
 }

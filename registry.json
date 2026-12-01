@@ -1,6 +1,6 @@
 {
-  "registryVersion": 13,
-  "generatedAt": "2026-12-01T17:20:17Z",
+  "registryVersion": 14,
+  "generatedAt": "2026-12-01T17:30:32Z",
   "publisher": "nova-ci",
   "apps": [
     {
@@ -20,24 +20,50 @@
       "category": "Tools",
       "channel": "stable",
       "latest": {
-        "versionCode": 5,
-        "versionName": "1.4",
+        "versionCode": 6,
+        "versionName": "1.5",
         "buildType": "debug",
-        "apkUrl": "https://raw.githubusercontent.com/kilomene/NAS/builds/NAS-1.4.apk",
+        "apkUrl": "https://raw.githubusercontent.com/kilomene/NAS/builds/NAS-1.5.apk",
         "encrypted": false,
         "encryption": null,
         "sizeBytes": 14629692,
-        "sha256": "621207b55218fbf869e382fda01b1047c46b0ba97c054feea249dd2048662638",
+        "sha256": "ebb3ec20592b14c39ea234bf69d17f5e65bad34c4a1690c5a3fdd484012cdbd2",
         "artifactSha256": null,
         "signerCertSha256": "0ccb88b58f479af3aff46b7b51a20c6dc54b933fab9feb7008b23df5c9196eae",
         "minSdk": 26,
-        "publishedAt": "2026-11-29T10:54:02Z",
-        "sourceCommit": "eba54d2451b9f034810edec929be8915e8bc34aa",
-        "changelog": "The Updates badge on the bottom bar is fixed the way you asked. It is bigger, bright red, ringed so it stands off the bar, sitting right on the corner of the Updates icon where your eye lands, and it grows into a pill when the count gets wide. You will not miss an update again.",
+        "publishedAt": "2026-12-01T17:30:32Z",
+        "sourceCommit": "5c2409a1e5246ec803d955ea7aa8dcdd9ec947c8",
+        "changelog": "Release and debug now live in the store side by side, and the choice is yours. Every app page shows the version, size and notes for the track you pick, updates follow your pick, and the two tracks never overwrite each other on their own. Nova and PhonePilot both carry their release and debug builds now. If a switch would mean installing a lower version number than the build on your phone, NAS tells you plainly that an uninstall comes first instead of offering an install Android would refuse.",
         "forceUpdate": false,
         "revoked": false
       },
+      "tracks": {
+        "debug": {
+          "versionCode": 6,
+          "versionName": "1.5",
+          "buildType": "debug",
+          "apkUrl": "https://raw.githubusercontent.com/kilomene/NAS/builds/NAS-1.5.apk",
+          "encrypted": false,
+          "encryption": null,
+          "sizeBytes": 14629692,
+          "sha256": "ebb3ec20592b14c39ea234bf69d17f5e65bad34c4a1690c5a3fdd484012cdbd2",
+          "artifactSha256": null,
+          "signerCertSha256": "0ccb88b58f479af3aff46b7b51a20c6dc54b933fab9feb7008b23df5c9196eae",
+          "minSdk": 26,
+          "publishedAt": "2026-12-01T17:30:32Z",
+          "sourceCommit": "5c2409a1e5246ec803d955ea7aa8dcdd9ec947c8",
+          "changelog": "Release and debug now live in the store side by side, and the choice is yours. Every app page shows the version, size and notes for the track you pick, updates follow your pick, and the two tracks never overwrite each other on their own. Nova and PhonePilot both carry their release and debug builds now. If a switch would mean installing a lower version number than the build on your phone, NAS tells you plainly that an uninstall comes first instead of offering an install Android would refuse.",
+          "forceUpdate": false,
+          "revoked": false
+        }
+      },
       "history": [
+        {
+          "versionCode": 5,
+          "versionName": "1.4",
+          "publishedAt": "2026-11-29T10:54:02Z",
+          "changelog": "The Updates badge on the bottom bar is fixed the way you asked. It is bigger, bright red, ringed so it stands off the bar, sitting right on the corner of the Updates icon where your eye lands, and it grows into a pill when the count gets wide. You will not miss an update again."
+        },
         {
           "versionCode": 4,
           "versionName": "1.3",
@@ -62,27 +88,7 @@
           "publishedAt": "2026-11-29T06:40:42Z",
           "changelog": "First release, the store itself. NAS now keeps every Nova app current."
         }
-      ],
-      "tracks": {
-        "debug": {
-          "versionCode": 5,
-          "versionName": "1.4",
-          "buildType": "debug",
-          "apkUrl": "https://raw.githubusercontent.com/kilomene/NAS/builds/NAS-1.4.apk",
-          "encrypted": false,
-          "encryption": null,
-          "sizeBytes": 14629692,
-          "sha256": "621207b55218fbf869e382fda01b1047c46b0ba97c054feea249dd2048662638",
-          "artifactSha256": null,
-          "signerCertSha256": "0ccb88b58f479af3aff46b7b51a20c6dc54b933fab9feb7008b23df5c9196eae",
-          "minSdk": 26,
-          "publishedAt": "2026-11-29T10:54:02Z",
-          "sourceCommit": "eba54d2451b9f034810edec929be8915e8bc34aa",
-          "changelog": "The Updates badge on the bottom bar is fixed the way you asked. It is bigger, bright red, ringed so it stands off the bar, sitting right on the corner of the Updates icon where your eye lands, and it grows into a pill when the count gets wide. You will not miss an update again.",
-          "forceUpdate": false,
-          "revoked": false
-        }
-      }
+      ]
     },
     {
       "packageName": "com.novainc.agt",
@@ -266,6 +272,6 @@
   "signature": {
     "alg": "Ed25519",
     "keyId": "nas-registry-1",
-    "value": "l//5spY0JbQCfGh0O0YJhS7r4mQwG8xtO9c7fImT+44Wgj0QYtcmgUhyyZFb2YlapLshJ5yawgEvKdUEVtFHCw=="
+    "value": "jw9Snaz67F72tkoJp+U1u9hPnDVIjJGpZDlStnX2NHMWewTdmp15ydjzxhAhCbcpWsVuoxNwXmgk7FPb8Q8OAw=="
   }
 }

@@ -1,6 +1,6 @@
 {
-  "registryVersion": 11,
-  "generatedAt": "2026-12-01T17:15:51Z",
+  "registryVersion": 12,
+  "generatedAt": "2026-12-01T17:19:41Z",
   "publisher": "nova-ci",
   "apps": [
     {
@@ -62,7 +62,27 @@
           "publishedAt": "2026-11-29T06:40:42Z",
           "changelog": "First release, the store itself. NAS now keeps every Nova app current."
         }
-      ]
+      ],
+      "tracks": {
+        "debug": {
+          "versionCode": 5,
+          "versionName": "1.4",
+          "buildType": "debug",
+          "apkUrl": "https://raw.githubusercontent.com/kilomene/NAS/builds/NAS-1.4.apk",
+          "encrypted": false,
+          "encryption": null,
+          "sizeBytes": 14629692,
+          "sha256": "621207b55218fbf869e382fda01b1047c46b0ba97c054feea249dd2048662638",
+          "artifactSha256": null,
+          "signerCertSha256": "0ccb88b58f479af3aff46b7b51a20c6dc54b933fab9feb7008b23df5c9196eae",
+          "minSdk": 26,
+          "publishedAt": "2026-11-29T10:54:02Z",
+          "sourceCommit": "eba54d2451b9f034810edec929be8915e8bc34aa",
+          "changelog": "The Updates badge on the bottom bar is fixed the way you asked. It is bigger, bright red, ringed so it stands off the bar, sitting right on the corner of the Updates icon where your eye lands, and it grows into a pill when the count gets wide. You will not miss an update again.",
+          "forceUpdate": false,
+          "revoked": false
+        }
+      }
     },
     {
       "packageName": "com.novainc.agt",
@@ -91,7 +111,27 @@
         "forceUpdate": false,
         "revoked": false
       },
-      "history": []
+      "history": [],
+      "tracks": {
+        "debug": {
+          "versionCode": 33,
+          "versionName": "1.7.0",
+          "buildType": "debug",
+          "apkUrl": "https://raw.githubusercontent.com/kilomene/Agt/builds/app-debug.apk.age",
+          "encrypted": true,
+          "encryption": "age-x25519",
+          "sizeBytes": 81831851,
+          "sha256": "20ef83f404272a4277fafc4ebeb80c7eaec7262a6401e3ec18456502229cd5cf",
+          "artifactSha256": "81bdbcb9d6ffa5b3566eab89c8307445ba646328af04e45b08f1dc89733d8512",
+          "signerCertSha256": "f8c593919882daea02fa755d59c24e4b02e35ca91b0ecdda4561bab44d603942",
+          "minSdk": 26,
+          "publishedAt": "2026-11-29T06:44:45Z",
+          "sourceCommit": "9b60dc6",
+          "changelog": "Grammar Generation 3 build. Fully spec driven shell, Deploy badge, side menu removed.",
+          "forceUpdate": false,
+          "revoked": false
+        }
+      }
     },
     {
       "packageName": "com.nova.app",
@@ -127,7 +167,27 @@
           "publishedAt": "2026-11-29T14:05:22Z",
           "changelog": "Nova arrives in the store. Short videos, your feed, messages and your profile, all in one place. From here on, Nova updates itself through the store, so you always hold the newest build without hunting for links."
         }
-      ]
+      ],
+      "tracks": {
+        "debug": {
+          "versionCode": 2002,
+          "versionName": "0.1.0",
+          "buildType": "debug",
+          "apkUrl": "https://github.com/kilomene/Nova/releases/download/v0.1.0/Nova-0.1.0-arm64-debug.apk",
+          "encrypted": false,
+          "encryption": null,
+          "sizeBytes": 129889047,
+          "sha256": "54d6fc755f85c225d88ce0a137315823eacb8b2ab10dc5b20e6b8762e3a10034",
+          "artifactSha256": null,
+          "signerCertSha256": "164f8e7d2adc5b4fb7401da8e908d12083f09560904170b2a6102527888021d9",
+          "minSdk": 24,
+          "publishedAt": "2026-11-29T14:48:37Z",
+          "sourceCommit": "9ff484ac",
+          "changelog": "This build returns Nova to the mode that runs on your phone. The release build crashed on open, so the store now carries the debug build of the same Nova, signed with the same permanent key. It installs over the crashing one as a normal update, nothing to uninstall.",
+          "forceUpdate": false,
+          "revoked": false
+        }
+      }
     },
     {
       "packageName": "com.phonepilot",
@@ -156,12 +216,32 @@
         "forceUpdate": false,
         "revoked": false
       },
-      "history": []
+      "history": [],
+      "tracks": {
+        "release": {
+          "versionCode": 1,
+          "versionName": "1.0",
+          "buildType": "release",
+          "apkUrl": "https://raw.githubusercontent.com/kilomene/PhonePilot/builds/PhonePilot-1.0.apk",
+          "encrypted": false,
+          "encryption": null,
+          "sizeBytes": 2065760,
+          "sha256": "b8b262e5255ca38e9a0c84a158f5944c6611eae920499dd5cc42876a4a71344f",
+          "artifactSha256": null,
+          "signerCertSha256": "e7125e987213db66bf67f47215c8ff37af1eab3078678538b9dffb5068de498a",
+          "minSdk": 30,
+          "publishedAt": "2026-12-01T17:15:51Z",
+          "sourceCommit": "be97315cc936",
+          "changelog": "First store release. PhonePilot runs a small control server on your phone and pairs it with an accessibility service, so your agent can see the screen and act on it with your token.",
+          "forceUpdate": false,
+          "revoked": false
+        }
+      }
     }
   ],
   "signature": {
     "alg": "Ed25519",
     "keyId": "nas-registry-1",
-    "value": "UD+rYCA+LslKgscbpYIxTmpSB6bmHlFeVzlCcMKA29C4qnpsiE1azdUrbwocO2GtXrYFXXXSpbNdncTuQojXBQ=="
+    "value": "yna3Wf2zbRTBRjabSRodiK3IicdaWTu+TM0so1eS7GJY+0F61Jed9iPBysGhLjONmTnpb4Z2CBzY3O/PWz0yBA=="
   }
 }

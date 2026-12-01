@@ -1,6 +1,6 @@
 {
-  "registryVersion": 14,
-  "generatedAt": "2026-12-01T17:30:32Z",
+  "registryVersion": 15,
+  "generatedAt": "2026-12-01T17:32:26Z",
   "publisher": "nova-ci",
   "apps": [
     {
@@ -246,7 +246,6 @@
         "forceUpdate": false,
         "revoked": false
       },
-      "history": [],
       "tracks": {
         "release": {
           "versionCode": 1,
@@ -265,13 +264,32 @@
           "changelog": "First store release. PhonePilot runs a small control server on your phone and pairs it with an accessibility service, so your agent can see the screen and act on it with your token.",
           "forceUpdate": false,
           "revoked": false
+        },
+        "debug": {
+          "versionCode": 1,
+          "versionName": "1.0",
+          "buildType": "debug",
+          "apkUrl": "https://raw.githubusercontent.com/kilomene/PhonePilot/builds/PhonePilot-1.0-debug.apk",
+          "encrypted": false,
+          "encryption": null,
+          "sizeBytes": 2381157,
+          "sha256": "e78c8c25caa3c2d8759250c8b73329bafe03c81f278aa3358a6c721817e0d7e9",
+          "artifactSha256": null,
+          "signerCertSha256": "e7125e987213db66bf67f47215c8ff37af1eab3078678538b9dffb5068de498a",
+          "minSdk": 30,
+          "publishedAt": "2026-12-01T17:32:26Z",
+          "sourceCommit": "18ec44bb4bb2",
+          "changelog": "The debug build of PhonePilot 1.0, published beside the release build so the choice of track is yours. Same PhonePilot, same permanent signing key, built in debug mode.",
+          "forceUpdate": false,
+          "revoked": false
         }
-      }
+      },
+      "history": []
     }
   ],
   "signature": {
     "alg": "Ed25519",
     "keyId": "nas-registry-1",
-    "value": "jw9Snaz67F72tkoJp+U1u9hPnDVIjJGpZDlStnX2NHMWewTdmp15ydjzxhAhCbcpWsVuoxNwXmgk7FPb8Q8OAw=="
+    "value": "FjUoyvoVROK5r4o38MIcbA2x0Ma9yd2W28MArMhnru/3YzSbhPh74Ur/fg/OLcIQDfRq6Qt3df/4mLgK58ZeDw=="
   }
 }

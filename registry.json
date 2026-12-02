@@ -1,6 +1,6 @@
 {
-  "registryVersion": 31,
-  "generatedAt": "2026-12-02T10:58:47Z",
+  "registryVersion": 32,
+  "generatedAt": "2026-12-02T11:26:22Z",
   "publisher": "nova-ci",
   "apps": [
     {
@@ -387,39 +387,39 @@
       "category": "Tools",
       "channel": "stable",
       "latest": {
-        "versionCode": 7,
-        "versionName": "2.5",
+        "versionCode": 8,
+        "versionName": "2.6",
         "buildType": "release",
-        "apkUrl": "https://raw.githubusercontent.com/kilomene/PhonePilot/builds/PhonePilot-2.5.apk",
+        "apkUrl": "https://raw.githubusercontent.com/kilomene/PhonePilot/builds/PhonePilot-2.6.apk",
         "encrypted": false,
         "encryption": null,
-        "sizeBytes": 20989428,
-        "sha256": "ef9470c18d9001e16501279c6dd86480303f3654625af56078ef2ac6711ea879",
+        "sizeBytes": 21009908,
+        "sha256": "02896a97c57c982c59e8a92ed985bef4feb2b347fc3ac2d7d8dc0a2f68ac2cf9",
         "artifactSha256": null,
         "signerCertSha256": "e7125e987213db66bf67f47215c8ff37af1eab3078678538b9dffb5068de498a",
         "minSdk": 30,
-        "publishedAt": "2026-12-02T10:57:20Z",
-        "sourceCommit": "b6c03f153fb5",
-        "changelog": "Snapshots land, on your order only. Your agent can now ask the phone for one camera frame, front or back, or a few seconds of microphone, and get the picture or the clip back through the tunnel. The line you set holds exactly: these answer only a direct call in the moment, no automation rule can fire them, nothing is scheduled, and nothing records in the background. The wizard gains a step for the camera and microphone grant.",
+        "publishedAt": "2026-12-02T11:26:22Z",
+        "sourceCommit": "6abeb89a9014",
+        "changelog": "Security and control lands. Every request your agent makes is now written to an audit log on the phone that you can read back. A kill switch in the wizard drops the tunnel and locks the agent out until you release it. Sending messages and installing apps are gated: the call waits as a pending approval until you approve it in the wizard or through your agent, and the gates can be switched off in the wizard if you ever want them off. And if other agents ever connect, you can give each one a scoped token with only the reach it needs, revocable at any time. One piece still needs a step from you: Cloudflare Access in front of the address needs rights my Cloudflare token does not carry, so that layer waits on a short dashboard step I will walk you through when you are ready.",
         "forceUpdate": false,
         "revoked": false
       },
       "tracks": {
         "release": {
-          "versionCode": 7,
-          "versionName": "2.5",
+          "versionCode": 8,
+          "versionName": "2.6",
           "buildType": "release",
-          "apkUrl": "https://raw.githubusercontent.com/kilomene/PhonePilot/builds/PhonePilot-2.5.apk",
+          "apkUrl": "https://raw.githubusercontent.com/kilomene/PhonePilot/builds/PhonePilot-2.6.apk",
           "encrypted": false,
           "encryption": null,
-          "sizeBytes": 20989428,
-          "sha256": "ef9470c18d9001e16501279c6dd86480303f3654625af56078ef2ac6711ea879",
+          "sizeBytes": 21009908,
+          "sha256": "02896a97c57c982c59e8a92ed985bef4feb2b347fc3ac2d7d8dc0a2f68ac2cf9",
           "artifactSha256": null,
           "signerCertSha256": "e7125e987213db66bf67f47215c8ff37af1eab3078678538b9dffb5068de498a",
           "minSdk": 30,
-          "publishedAt": "2026-12-02T10:57:20Z",
-          "sourceCommit": "b6c03f153fb5",
-          "changelog": "Snapshots land, on your order only. Your agent can now ask the phone for one camera frame, front or back, or a few seconds of microphone, and get the picture or the clip back through the tunnel. The line you set holds exactly: these answer only a direct call in the moment, no automation rule can fire them, nothing is scheduled, and nothing records in the background. The wizard gains a step for the camera and microphone grant.",
+          "publishedAt": "2026-12-02T11:26:22Z",
+          "sourceCommit": "6abeb89a9014",
+          "changelog": "Security and control lands. Every request your agent makes is now written to an audit log on the phone that you can read back. A kill switch in the wizard drops the tunnel and locks the agent out until you release it. Sending messages and installing apps are gated: the call waits as a pending approval until you approve it in the wizard or through your agent, and the gates can be switched off in the wizard if you ever want them off. And if other agents ever connect, you can give each one a scoped token with only the reach it needs, revocable at any time. One piece still needs a step from you: Cloudflare Access in front of the address needs rights my Cloudflare token does not carry, so that layer waits on a short dashboard step I will walk you through when you are ready.",
           "forceUpdate": false,
           "revoked": false
         },
@@ -443,6 +443,24 @@
         }
       },
       "history": [
+        {
+          "versionCode": 7,
+          "versionName": "2.5",
+          "buildType": "release",
+          "apkUrl": "https://raw.githubusercontent.com/kilomene/PhonePilot/builds/PhonePilot-2.5.apk",
+          "encrypted": false,
+          "encryption": null,
+          "sizeBytes": 20989428,
+          "sha256": "ef9470c18d9001e16501279c6dd86480303f3654625af56078ef2ac6711ea879",
+          "artifactSha256": null,
+          "signerCertSha256": "e7125e987213db66bf67f47215c8ff37af1eab3078678538b9dffb5068de498a",
+          "minSdk": 30,
+          "publishedAt": "2026-12-02T10:57:20Z",
+          "sourceCommit": "b6c03f153fb5",
+          "changelog": "Snapshots land, on your order only. Your agent can now ask the phone for one camera frame, front or back, or a few seconds of microphone, and get the picture or the clip back through the tunnel. The line you set holds exactly: these answer only a direct call in the moment, no automation rule can fire them, nothing is scheduled, and nothing records in the background. The wizard gains a step for the camera and microphone grant.",
+          "forceUpdate": false,
+          "revoked": false
+        },
         {
           "versionCode": 6,
           "versionName": "2.4",
@@ -665,6 +683,6 @@
   "signature": {
     "alg": "Ed25519",
     "keyId": "nas-registry-1",
-    "value": "GaguolAOeioX5heFqDOg8GumFJay+3WkorTFM38CSxmlFP1WKSoUzEgsHjxUsY3Bb7SOdYfiKlRUoWW/8fNxCQ=="
+    "value": "3jHcIpeVZ0pju52KCZdt0GhcX6ySIScgss/76gE8T85KPmXZBWmCs10DBtj2kb9GL9puRgmaDGk7COU3v/LGCg=="
   }
 }

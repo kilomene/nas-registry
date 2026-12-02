@@ -1,6 +1,6 @@
 {
-  "registryVersion": 27,
-  "generatedAt": "2026-12-02T10:23:44Z",
+  "registryVersion": 28,
+  "generatedAt": "2026-12-02T10:39:35Z",
   "publisher": "nova-ci",
   "apps": [
     {
@@ -387,39 +387,39 @@
       "category": "Tools",
       "channel": "stable",
       "latest": {
-        "versionCode": 5,
-        "versionName": "2.3",
+        "versionCode": 6,
+        "versionName": "2.4",
         "buildType": "release",
-        "apkUrl": "https://raw.githubusercontent.com/kilomene/PhonePilot/builds/PhonePilot-2.3.apk",
+        "apkUrl": "https://raw.githubusercontent.com/kilomene/PhonePilot/builds/PhonePilot-2.4.apk",
         "encrypted": false,
         "encryption": null,
-        "sizeBytes": 20968948,
-        "sha256": "63dc851e55f6af6bb725f2d1ed5585d6631577a4836d4f512d43b1f34a04085d",
+        "sizeBytes": 20981236,
+        "sha256": "c4c29d14bbc3bddacd034862c8b159f98f2b5023dc07c66aae00cf610067ee83",
         "artifactSha256": null,
         "signerCertSha256": "e7125e987213db66bf67f47215c8ff37af1eab3078678538b9dffb5068de498a",
         "minSdk": 30,
-        "publishedAt": "2026-12-02T10:23:08Z",
-        "sourceCommit": "2bbec1a380ec",
-        "changelog": "Files, photos and apps land. Your agent can browse folders, download and upload files, and pull photos and videos from the media library, all inside the roots you allow. It can also fetch an APK and open the system installer with it, so builds reach the phone without you hunting for files, with the install sheet still yours to tap. Automatic backup is in: mark the folders that matter and changed files are copied to private storage about once a day while the tunnel is up. The wizard gains a seventh step for the all files grant that gives the full reach.",
+        "publishedAt": "2026-12-02T10:39:35Z",
+        "sourceCommit": "11ff29ae945d",
+        "changelog": "Background work lands. Your agent can now save rules that pair a trigger with a macro: at a time, on an interval, when a notification lands, when a call rings or ends, when the battery falls under a level, or when the phone enters a place. Macros are step lists of the same verbs the tunnel and the queue speak, so a rule can open an app, tap through a task, and leave a note, and every firing and every run is written to a log your agent can read back. One honest limit: time, battery and place triggers are checked about twice a minute by the service, so they land close to the moment, not inside the same second.",
         "forceUpdate": false,
         "revoked": false
       },
       "tracks": {
         "release": {
-          "versionCode": 5,
-          "versionName": "2.3",
+          "versionCode": 6,
+          "versionName": "2.4",
           "buildType": "release",
-          "apkUrl": "https://raw.githubusercontent.com/kilomene/PhonePilot/builds/PhonePilot-2.3.apk",
+          "apkUrl": "https://raw.githubusercontent.com/kilomene/PhonePilot/builds/PhonePilot-2.4.apk",
           "encrypted": false,
           "encryption": null,
-          "sizeBytes": 20968948,
-          "sha256": "63dc851e55f6af6bb725f2d1ed5585d6631577a4836d4f512d43b1f34a04085d",
+          "sizeBytes": 20981236,
+          "sha256": "c4c29d14bbc3bddacd034862c8b159f98f2b5023dc07c66aae00cf610067ee83",
           "artifactSha256": null,
           "signerCertSha256": "e7125e987213db66bf67f47215c8ff37af1eab3078678538b9dffb5068de498a",
           "minSdk": 30,
-          "publishedAt": "2026-12-02T10:23:08Z",
-          "sourceCommit": "2bbec1a380ec",
-          "changelog": "Files, photos and apps land. Your agent can browse folders, download and upload files, and pull photos and videos from the media library, all inside the roots you allow. It can also fetch an APK and open the system installer with it, so builds reach the phone without you hunting for files, with the install sheet still yours to tap. Automatic backup is in: mark the folders that matter and changed files are copied to private storage about once a day while the tunnel is up. The wizard gains a seventh step for the all files grant that gives the full reach.",
+          "publishedAt": "2026-12-02T10:39:35Z",
+          "sourceCommit": "11ff29ae945d",
+          "changelog": "Background work lands. Your agent can now save rules that pair a trigger with a macro: at a time, on an interval, when a notification lands, when a call rings or ends, when the battery falls under a level, or when the phone enters a place. Macros are step lists of the same verbs the tunnel and the queue speak, so a rule can open an app, tap through a task, and leave a note, and every firing and every run is written to a log your agent can read back. One honest limit: time, battery and place triggers are checked about twice a minute by the service, so they land close to the moment, not inside the same second.",
           "forceUpdate": false,
           "revoked": false
         },
@@ -443,6 +443,24 @@
         }
       },
       "history": [
+        {
+          "versionCode": 5,
+          "versionName": "2.3",
+          "buildType": "release",
+          "apkUrl": "https://raw.githubusercontent.com/kilomene/PhonePilot/builds/PhonePilot-2.3.apk",
+          "encrypted": false,
+          "encryption": null,
+          "sizeBytes": 20968948,
+          "sha256": "63dc851e55f6af6bb725f2d1ed5585d6631577a4836d4f512d43b1f34a04085d",
+          "artifactSha256": null,
+          "signerCertSha256": "e7125e987213db66bf67f47215c8ff37af1eab3078678538b9dffb5068de498a",
+          "minSdk": 30,
+          "publishedAt": "2026-12-02T10:23:08Z",
+          "sourceCommit": "2bbec1a380ec",
+          "changelog": "Files, photos and apps land. Your agent can browse folders, download and upload files, and pull photos and videos from the media library, all inside the roots you allow. It can also fetch an APK and open the system installer with it, so builds reach the phone without you hunting for files, with the install sheet still yours to tap. Automatic backup is in: mark the folders that matter and changed files are copied to private storage about once a day while the tunnel is up. The wizard gains a seventh step for the all files grant that gives the full reach.",
+          "forceUpdate": false,
+          "revoked": false
+        },
         {
           "versionCode": 4,
           "versionName": "2.2",
@@ -593,6 +611,6 @@
   "signature": {
     "alg": "Ed25519",
     "keyId": "nas-registry-1",
-    "value": "998vaIDWnhW+qCk8UNWlXKFThz06PxKwlIC/Q0xsZrT/SvN+p9MPSSd4Jrr2gXQ7pjrcnB/LtrR1dxCHzYsBDA=="
+    "value": "xUowMiJmIt0q5PLUzRWhP3FrKNPh+j1I/8mAJs669OAK/Au0ZWbez1jTdCTs34h77TwrBzc4bENrLRYAnrXYCw=="
   }
 }

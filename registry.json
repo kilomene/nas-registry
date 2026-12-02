@@ -1,6 +1,6 @@
 {
-  "registryVersion": 35,
-  "generatedAt": "2026-12-02T11:40:54Z",
+  "registryVersion": 37,
+  "generatedAt": "2026-12-02T17:11:58Z",
   "publisher": "nova-ci",
   "apps": [
     {
@@ -387,25 +387,81 @@
       "category": "Tools",
       "channel": "stable",
       "latest": {
-        "versionCode": 9,
-        "versionName": "2.7",
+        "versionCode": 10,
+        "versionName": "2.8",
         "buildType": "release",
-        "apkUrl": "https://raw.githubusercontent.com/kilomene/PhonePilot/builds/PhonePilot-2.7.apk",
+        "apkUrl": "https://github.com/kilomene/PhonePilot/releases/download/v2.8/PhonePilot-2.8.apk",
         "encrypted": false,
         "encryption": null,
-        "sizeBytes": 21009908,
-        "sha256": "872a4b9569e7a27e975359abff54fca6c28063ea3950d62d71a87f8af25ee1e0",
+        "sizeBytes": 21022196,
+        "sha256": "b14101f92d356123e9993f158abc24518799262fdfc9e2987645c723dca588e4",
         "artifactSha256": null,
         "signerCertSha256": "e7125e987213db66bf67f47215c8ff37af1eab3078678538b9dffb5068de498a",
         "minSdk": 30,
-        "publishedAt": "2026-12-02T11:40:39Z",
-        "sourceCommit": "142e16ce94a9",
-        "changelog": "Call summaries get their facts. Your agent can now read the phone call log through the tunnel, who called, which way it went, when, and how long it lasted, and write the summary of every call from that. One honest boundary, the same one from the start: what was said on an ordinary call is not in the log and no app can reach it, spoken content lives only inside the VoicePilot calling venue. The messages step in the wizard now also asks for the call log grant.",
+        "publishedAt": "2026-12-02T15:11:28Z",
+        "sourceCommit": "b6a146560337",
+        "changelog": "Live screen watch console in a browser, full screen and UI tree readback, and browser session operation: open pages in the phone browser, tap, type, swipe and run steps inside any app end to end.",
         "forceUpdate": false,
         "revoked": false
       },
       "tracks": {
         "release": {
+          "versionCode": 10,
+          "versionName": "2.8",
+          "buildType": "release",
+          "apkUrl": "https://github.com/kilomene/PhonePilot/releases/download/v2.8/PhonePilot-2.8.apk",
+          "encrypted": false,
+          "encryption": null,
+          "sizeBytes": 21022196,
+          "sha256": "b14101f92d356123e9993f158abc24518799262fdfc9e2987645c723dca588e4",
+          "artifactSha256": null,
+          "signerCertSha256": "e7125e987213db66bf67f47215c8ff37af1eab3078678538b9dffb5068de498a",
+          "minSdk": 30,
+          "publishedAt": "2026-12-02T15:11:28Z",
+          "sourceCommit": "b6a146560337",
+          "changelog": "Live screen watch console in a browser, full screen and UI tree readback, and browser session operation: open pages in the phone browser, tap, type, swipe and run steps inside any app end to end.",
+          "forceUpdate": false,
+          "revoked": false
+        },
+        "debug": {
+          "versionCode": 10,
+          "versionName": "2.8",
+          "buildType": "debug",
+          "apkUrl": "https://github.com/kilomene/PhonePilot/releases/download/v2.8/PhonePilot-2.8-debug.apk",
+          "encrypted": false,
+          "encryption": null,
+          "sizeBytes": 22402553,
+          "sha256": "3d83ca373a4e9c32aacbfaa222bed9447c366f37fd00e344182bcc82b3179fd5",
+          "artifactSha256": null,
+          "signerCertSha256": "e7125e987213db66bf67f47215c8ff37af1eab3078678538b9dffb5068de498a",
+          "minSdk": 30,
+          "publishedAt": "2026-12-02T17:11:58Z",
+          "sourceCommit": "b6a146560337",
+          "changelog": "Live screen watch console in a browser, full screen and UI tree readback, and browser session operation: open pages in the phone browser, tap, type, swipe and run steps inside any app end to end.",
+          "forceUpdate": false,
+          "revoked": false
+        }
+      },
+      "history": [
+        {
+          "versionCode": 9,
+          "versionName": "2.7",
+          "buildType": "debug",
+          "apkUrl": "https://raw.githubusercontent.com/kilomene/PhonePilot/builds/PhonePilot-2.7-debug.apk",
+          "encrypted": false,
+          "encryption": null,
+          "sizeBytes": 22390265,
+          "sha256": "30d2713df5005dc11ee516a5e0fb96b29633a01823a074158bda3eb60ab546a5",
+          "artifactSha256": null,
+          "signerCertSha256": "e7125e987213db66bf67f47215c8ff37af1eab3078678538b9dffb5068de498a",
+          "minSdk": 30,
+          "publishedAt": "2026-12-02T11:40:54Z",
+          "sourceCommit": "142e16ce94a9",
+          "changelog": "The debug build of PhonePilot 2.7, published beside the release build so the choice of track is yours. Same call log readback, same permanent signing key, built in debug mode.",
+          "forceUpdate": false,
+          "revoked": false
+        },
+        {
           "versionCode": 9,
           "versionName": "2.7",
           "buildType": "release",
@@ -423,26 +479,6 @@
           "forceUpdate": false,
           "revoked": false
         },
-        "debug": {
-          "versionCode": 9,
-          "versionName": "2.7",
-          "buildType": "debug",
-          "apkUrl": "https://raw.githubusercontent.com/kilomene/PhonePilot/builds/PhonePilot-2.7-debug.apk",
-          "encrypted": false,
-          "encryption": null,
-          "sizeBytes": 22390265,
-          "sha256": "30d2713df5005dc11ee516a5e0fb96b29633a01823a074158bda3eb60ab546a5",
-          "artifactSha256": null,
-          "signerCertSha256": "e7125e987213db66bf67f47215c8ff37af1eab3078678538b9dffb5068de498a",
-          "minSdk": 30,
-          "publishedAt": "2026-12-02T11:40:54Z",
-          "sourceCommit": "142e16ce94a9",
-          "changelog": "The debug build of PhonePilot 2.7, published beside the release build so the choice of track is yours. Same call log readback, same permanent signing key, built in debug mode.",
-          "forceUpdate": false,
-          "revoked": false
-        }
-      },
-      "history": [
         {
           "versionCode": 8,
           "versionName": "2.6",
@@ -737,6 +773,6 @@
   "signature": {
     "alg": "Ed25519",
     "keyId": "nas-registry-1",
-    "value": "m+7Z7aVCvaD1/bfPvIxFjm9Ie5sUBvPXGzPECtl5w60BXJToQksfqvJ1g/Nbl8OYH8d+ikHSEwcwPQfp2v0PAQ=="
+    "value": "V81jCvQa+Df5D694wywED4GJdAcguA61kWGTGD7NFbHP8PvT8sPp0ywleskkT+Ds8I0Zm9AbIiBe4v5miutxAw=="
   }
 }

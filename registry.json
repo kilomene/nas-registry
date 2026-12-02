@@ -1,6 +1,6 @@
 {
-  "registryVersion": 29,
-  "generatedAt": "2026-12-02T10:40:27Z",
+  "registryVersion": 30,
+  "generatedAt": "2026-12-02T10:57:20Z",
   "publisher": "nova-ci",
   "apps": [
     {
@@ -387,39 +387,39 @@
       "category": "Tools",
       "channel": "stable",
       "latest": {
-        "versionCode": 6,
-        "versionName": "2.4",
+        "versionCode": 7,
+        "versionName": "2.5",
         "buildType": "release",
-        "apkUrl": "https://raw.githubusercontent.com/kilomene/PhonePilot/builds/PhonePilot-2.4.apk",
+        "apkUrl": "https://raw.githubusercontent.com/kilomene/PhonePilot/builds/PhonePilot-2.5.apk",
         "encrypted": false,
         "encryption": null,
-        "sizeBytes": 20981236,
-        "sha256": "c4c29d14bbc3bddacd034862c8b159f98f2b5023dc07c66aae00cf610067ee83",
+        "sizeBytes": 20989428,
+        "sha256": "ef9470c18d9001e16501279c6dd86480303f3654625af56078ef2ac6711ea879",
         "artifactSha256": null,
         "signerCertSha256": "e7125e987213db66bf67f47215c8ff37af1eab3078678538b9dffb5068de498a",
         "minSdk": 30,
-        "publishedAt": "2026-12-02T10:39:35Z",
-        "sourceCommit": "11ff29ae945d",
-        "changelog": "Background work lands. Your agent can now save rules that pair a trigger with a macro: at a time, on an interval, when a notification lands, when a call rings or ends, when the battery falls under a level, or when the phone enters a place. Macros are step lists of the same verbs the tunnel and the queue speak, so a rule can open an app, tap through a task, and leave a note, and every firing and every run is written to a log your agent can read back. One honest limit: time, battery and place triggers are checked about twice a minute by the service, so they land close to the moment, not inside the same second.",
+        "publishedAt": "2026-12-02T10:57:20Z",
+        "sourceCommit": "b6c03f153fb5",
+        "changelog": "Snapshots land, on your order only. Your agent can now ask the phone for one camera frame, front or back, or a few seconds of microphone, and get the picture or the clip back through the tunnel. The line you set holds exactly: these answer only a direct call in the moment, no automation rule can fire them, nothing is scheduled, and nothing records in the background. The wizard gains a step for the camera and microphone grant.",
         "forceUpdate": false,
         "revoked": false
       },
       "tracks": {
         "release": {
-          "versionCode": 6,
-          "versionName": "2.4",
+          "versionCode": 7,
+          "versionName": "2.5",
           "buildType": "release",
-          "apkUrl": "https://raw.githubusercontent.com/kilomene/PhonePilot/builds/PhonePilot-2.4.apk",
+          "apkUrl": "https://raw.githubusercontent.com/kilomene/PhonePilot/builds/PhonePilot-2.5.apk",
           "encrypted": false,
           "encryption": null,
-          "sizeBytes": 20981236,
-          "sha256": "c4c29d14bbc3bddacd034862c8b159f98f2b5023dc07c66aae00cf610067ee83",
+          "sizeBytes": 20989428,
+          "sha256": "ef9470c18d9001e16501279c6dd86480303f3654625af56078ef2ac6711ea879",
           "artifactSha256": null,
           "signerCertSha256": "e7125e987213db66bf67f47215c8ff37af1eab3078678538b9dffb5068de498a",
           "minSdk": 30,
-          "publishedAt": "2026-12-02T10:39:35Z",
-          "sourceCommit": "11ff29ae945d",
-          "changelog": "Background work lands. Your agent can now save rules that pair a trigger with a macro: at a time, on an interval, when a notification lands, when a call rings or ends, when the battery falls under a level, or when the phone enters a place. Macros are step lists of the same verbs the tunnel and the queue speak, so a rule can open an app, tap through a task, and leave a note, and every firing and every run is written to a log your agent can read back. One honest limit: time, battery and place triggers are checked about twice a minute by the service, so they land close to the moment, not inside the same second.",
+          "publishedAt": "2026-12-02T10:57:20Z",
+          "sourceCommit": "b6c03f153fb5",
+          "changelog": "Snapshots land, on your order only. Your agent can now ask the phone for one camera frame, front or back, or a few seconds of microphone, and get the picture or the clip back through the tunnel. The line you set holds exactly: these answer only a direct call in the moment, no automation rule can fire them, nothing is scheduled, and nothing records in the background. The wizard gains a step for the camera and microphone grant.",
           "forceUpdate": false,
           "revoked": false
         },
@@ -443,6 +443,24 @@
         }
       },
       "history": [
+        {
+          "versionCode": 6,
+          "versionName": "2.4",
+          "buildType": "release",
+          "apkUrl": "https://raw.githubusercontent.com/kilomene/PhonePilot/builds/PhonePilot-2.4.apk",
+          "encrypted": false,
+          "encryption": null,
+          "sizeBytes": 20981236,
+          "sha256": "c4c29d14bbc3bddacd034862c8b159f98f2b5023dc07c66aae00cf610067ee83",
+          "artifactSha256": null,
+          "signerCertSha256": "e7125e987213db66bf67f47215c8ff37af1eab3078678538b9dffb5068de498a",
+          "minSdk": 30,
+          "publishedAt": "2026-12-02T10:39:35Z",
+          "sourceCommit": "11ff29ae945d",
+          "changelog": "Background work lands. Your agent can now save rules that pair a trigger with a macro: at a time, on an interval, when a notification lands, when a call rings or ends, when the battery falls under a level, or when the phone enters a place. Macros are step lists of the same verbs the tunnel and the queue speak, so a rule can open an app, tap through a task, and leave a note, and every firing and every run is written to a log your agent can read back. One honest limit: time, battery and place triggers are checked about twice a minute by the service, so they land close to the moment, not inside the same second.",
+          "forceUpdate": false,
+          "revoked": false
+        },
         {
           "versionCode": 5,
           "versionName": "2.3",
@@ -629,6 +647,6 @@
   "signature": {
     "alg": "Ed25519",
     "keyId": "nas-registry-1",
-    "value": "YwAIpdM60NkXXuqrHb9kCuBEWbpMgw1SteADUIEF1jYoDV3blJbKqI2WQvQcFqm/EmHUObkw8nro+Z9v4h+vAA=="
+    "value": "BXhrgGMV/cd+pCwXeq4DjoOd558RytfQu0faLgVG02NetI5sY6mwVxiWID2ir1eELWz/ih+oRDstgaLkmdO8Cg=="
   }
 }

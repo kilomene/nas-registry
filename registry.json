@@ -1,6 +1,6 @@
 {
-  "registryVersion": 20,
-  "generatedAt": "2026-12-02T05:29:15Z",
+  "registryVersion": 21,
+  "generatedAt": "2026-12-02T05:29:35Z",
   "publisher": "nova-ci",
   "apps": [
     {
@@ -424,6 +424,26 @@
           "revoked": false
         },
         "debug": {
+          "versionCode": 2,
+          "versionName": "2.0",
+          "buildType": "debug",
+          "apkUrl": "https://raw.githubusercontent.com/kilomene/PhonePilot/builds/PhonePilot-2.0-debug.apk",
+          "encrypted": false,
+          "encryption": null,
+          "sizeBytes": 22283769,
+          "sha256": "ad81e07573b5bac16db26e14ccbff06c29da1771ab6818cf6d75e15727a01e6f",
+          "artifactSha256": null,
+          "signerCertSha256": "e7125e987213db66bf67f47215c8ff37af1eab3078678538b9dffb5068de498a",
+          "minSdk": 30,
+          "publishedAt": "2026-12-02T05:29:35Z",
+          "sourceCommit": "cc17aa4705e5",
+          "changelog": "The debug build of PhonePilot 2.0, published beside the release build so the choice of track is yours. Same tunnel, same permanent address, same permanent signing key, built in debug mode.",
+          "forceUpdate": false,
+          "revoked": false
+        }
+      },
+      "history": [
+        {
           "versionCode": 1,
           "versionName": "1.0",
           "buildType": "debug",
@@ -440,9 +460,7 @@
           "changelog": "The debug build of PhonePilot 1.0, published beside the release build so the choice of track is yours. Same PhonePilot, same permanent signing key, built in debug mode.",
           "forceUpdate": false,
           "revoked": false
-        }
-      },
-      "history": [
+        },
         {
           "versionCode": 1,
           "versionName": "1.0",
@@ -467,6 +485,6 @@
   "signature": {
     "alg": "Ed25519",
     "keyId": "nas-registry-1",
-    "value": "PamxBfXogO3Lc8hiL6JHEAFC8QhGG2/U7AS8O7esWeSMtASMOr/6cLbM5yRtq43W49wB9EuBU+O1ipRwpTB0Bw=="
+    "value": "0Q0A4BUZx7D+ruDuQyNqe5snoVJSyF8S80V7ZddEmMZWH5s1nYXQ0KXZ29LOisWSe3nJ9X9ki4P4HcnTXOxcBQ=="
   }
 }

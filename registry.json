@@ -1,6 +1,6 @@
 {
-  "registryVersion": 28,
-  "generatedAt": "2026-12-02T10:39:35Z",
+  "registryVersion": 29,
+  "generatedAt": "2026-12-02T10:40:27Z",
   "publisher": "nova-ci",
   "apps": [
     {
@@ -424,6 +424,26 @@
           "revoked": false
         },
         "debug": {
+          "versionCode": 6,
+          "versionName": "2.4",
+          "buildType": "debug",
+          "apkUrl": "https://raw.githubusercontent.com/kilomene/PhonePilot/builds/PhonePilot-2.4-debug.apk",
+          "encrypted": false,
+          "encryption": null,
+          "sizeBytes": 22353401,
+          "sha256": "a12bfdac417a49c9bf58a3cf70ccce1ad3398f2ccc0807400eb1f535f10b77d7",
+          "artifactSha256": null,
+          "signerCertSha256": "e7125e987213db66bf67f47215c8ff37af1eab3078678538b9dffb5068de498a",
+          "minSdk": 30,
+          "publishedAt": "2026-12-02T10:40:27Z",
+          "sourceCommit": "11ff29ae945d",
+          "changelog": "The debug build of PhonePilot 2.4, published beside the release build so the choice of track is yours. Same rules engine, same macro verbs, same permanent signing key, built in debug mode.",
+          "forceUpdate": false,
+          "revoked": false
+        }
+      },
+      "history": [
+        {
           "versionCode": 5,
           "versionName": "2.3",
           "buildType": "debug",
@@ -440,9 +460,7 @@
           "changelog": "The debug build of PhonePilot 2.3, published beside the release build so the choice of track is yours. Same file reach, same backup, same permanent signing key, built in debug mode.",
           "forceUpdate": false,
           "revoked": false
-        }
-      },
-      "history": [
+        },
         {
           "versionCode": 5,
           "versionName": "2.3",
@@ -611,6 +629,6 @@
   "signature": {
     "alg": "Ed25519",
     "keyId": "nas-registry-1",
-    "value": "xUowMiJmIt0q5PLUzRWhP3FrKNPh+j1I/8mAJs669OAK/Au0ZWbez1jTdCTs34h77TwrBzc4bENrLRYAnrXYCw=="
+    "value": "YwAIpdM60NkXXuqrHb9kCuBEWbpMgw1SteADUIEF1jYoDV3blJbKqI2WQvQcFqm/EmHUObkw8nro+Z9v4h+vAA=="
   }
 }

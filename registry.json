@@ -1,6 +1,6 @@
 {
-  "registryVersion": 19,
-  "generatedAt": "2026-12-01T18:59:08Z",
+  "registryVersion": 20,
+  "generatedAt": "2026-12-02T05:29:15Z",
   "publisher": "nova-ci",
   "apps": [
     {
@@ -375,7 +375,7 @@
       "packageName": "com.phonepilot",
       "displayName": "PhonePilot",
       "developer": "Nova Inc",
-      "description": "PhonePilot, the phone control companion from Nova Inc. It gives your agent a secure, token guarded way to see and operate this phone.",
+      "description": "PhonePilot, the phone agent companion from Nova Inc. It gives your agent a secure, token guarded way to see and operate this phone, at one permanent address on any network.",
       "iconUrl": null,
       "screenshotUrls": [
         "https://raw.githubusercontent.com/kilomene/nas-registry/main/media/com.phonepilot/pilot-shot-1.png",
@@ -387,39 +387,39 @@
       "category": "Tools",
       "channel": "stable",
       "latest": {
-        "versionCode": 1,
-        "versionName": "1.0",
+        "versionCode": 2,
+        "versionName": "2.0",
         "buildType": "release",
-        "apkUrl": "https://raw.githubusercontent.com/kilomene/PhonePilot/builds/PhonePilot-1.0.apk",
+        "apkUrl": "https://raw.githubusercontent.com/kilomene/PhonePilot/builds/PhonePilot-2.0.apk",
         "encrypted": false,
         "encryption": null,
-        "sizeBytes": 2065760,
-        "sha256": "b8b262e5255ca38e9a0c84a158f5944c6611eae920499dd5cc42876a4a71344f",
+        "sizeBytes": 20923892,
+        "sha256": "146f6344b4940ccdebacf8b9d57fb95d3995a75430488a039926c9212e332678",
         "artifactSha256": null,
         "signerCertSha256": "e7125e987213db66bf67f47215c8ff37af1eab3078678538b9dffb5068de498a",
         "minSdk": 30,
-        "publishedAt": "2026-12-01T17:15:51Z",
-        "sourceCommit": "be97315cc936",
-        "changelog": "First store release. PhonePilot runs a small control server on your phone and pairs it with an accessibility service, so your agent can see the screen and act on it with your token.",
+        "publishedAt": "2026-12-02T05:29:15Z",
+        "sourceCommit": "cc17aa4705e5",
+        "changelog": "Tailscale is gone. PhonePilot now carries a Cloudflare Tunnel inside the app and answers at one permanent address, phonepilot.novamail.store, on any network, with no VPN app and no tailnet address. The tunnel starts on boot, reconnects on its own, and lives under the same foreground service. Every endpoint now asks for the token, the status probe included, and a new health page reports battery, network, tunnel state and last seen. The wizard trades the Tailscale step for the tunnel step, with a restart button when you want one.",
         "forceUpdate": false,
         "revoked": false
       },
       "tracks": {
         "release": {
-          "versionCode": 1,
-          "versionName": "1.0",
+          "versionCode": 2,
+          "versionName": "2.0",
           "buildType": "release",
-          "apkUrl": "https://raw.githubusercontent.com/kilomene/PhonePilot/builds/PhonePilot-1.0.apk",
+          "apkUrl": "https://raw.githubusercontent.com/kilomene/PhonePilot/builds/PhonePilot-2.0.apk",
           "encrypted": false,
           "encryption": null,
-          "sizeBytes": 2065760,
-          "sha256": "b8b262e5255ca38e9a0c84a158f5944c6611eae920499dd5cc42876a4a71344f",
+          "sizeBytes": 20923892,
+          "sha256": "146f6344b4940ccdebacf8b9d57fb95d3995a75430488a039926c9212e332678",
           "artifactSha256": null,
           "signerCertSha256": "e7125e987213db66bf67f47215c8ff37af1eab3078678538b9dffb5068de498a",
           "minSdk": 30,
-          "publishedAt": "2026-12-01T17:15:51Z",
-          "sourceCommit": "be97315cc936",
-          "changelog": "First store release. PhonePilot runs a small control server on your phone and pairs it with an accessibility service, so your agent can see the screen and act on it with your token.",
+          "publishedAt": "2026-12-02T05:29:15Z",
+          "sourceCommit": "cc17aa4705e5",
+          "changelog": "Tailscale is gone. PhonePilot now carries a Cloudflare Tunnel inside the app and answers at one permanent address, phonepilot.novamail.store, on any network, with no VPN app and no tailnet address. The tunnel starts on boot, reconnects on its own, and lives under the same foreground service. Every endpoint now asks for the token, the status probe included, and a new health page reports battery, network, tunnel state and last seen. The wizard trades the Tailscale step for the tunnel step, with a restart button when you want one.",
           "forceUpdate": false,
           "revoked": false
         },
@@ -442,12 +442,31 @@
           "revoked": false
         }
       },
-      "history": []
+      "history": [
+        {
+          "versionCode": 1,
+          "versionName": "1.0",
+          "buildType": "release",
+          "apkUrl": "https://raw.githubusercontent.com/kilomene/PhonePilot/builds/PhonePilot-1.0.apk",
+          "encrypted": false,
+          "encryption": null,
+          "sizeBytes": 2065760,
+          "sha256": "b8b262e5255ca38e9a0c84a158f5944c6611eae920499dd5cc42876a4a71344f",
+          "artifactSha256": null,
+          "signerCertSha256": "e7125e987213db66bf67f47215c8ff37af1eab3078678538b9dffb5068de498a",
+          "minSdk": 30,
+          "publishedAt": "2026-12-01T17:15:51Z",
+          "sourceCommit": "be97315cc936",
+          "changelog": "First store release. PhonePilot runs a small control server on your phone and pairs it with an accessibility service, so your agent can see the screen and act on it with your token.",
+          "forceUpdate": false,
+          "revoked": false
+        }
+      ]
     }
   ],
   "signature": {
     "alg": "Ed25519",
     "keyId": "nas-registry-1",
-    "value": "QhVEwMc0dEfkXn5huPBcHH7s1dhTV8hjcMiLzkTK9KmUdQy9xQyIfILXhHxn8PHidyM/kAlpChEgdiMsd3eHAA=="
+    "value": "PamxBfXogO3Lc8hiL6JHEAFC8QhGG2/U7AS8O7esWeSMtASMOr/6cLbM5yRtq43W49wB9EuBU+O1ipRwpTB0Bw=="
   }
 }

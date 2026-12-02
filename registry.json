@@ -1,6 +1,6 @@
 {
-  "registryVersion": 26,
-  "generatedAt": "2026-12-02T10:23:08Z",
+  "registryVersion": 27,
+  "generatedAt": "2026-12-02T10:23:44Z",
   "publisher": "nova-ci",
   "apps": [
     {
@@ -424,6 +424,26 @@
           "revoked": false
         },
         "debug": {
+          "versionCode": 5,
+          "versionName": "2.3",
+          "buildType": "debug",
+          "apkUrl": "https://raw.githubusercontent.com/kilomene/PhonePilot/builds/PhonePilot-2.3-debug.apk",
+          "encrypted": false,
+          "encryption": null,
+          "sizeBytes": 22337017,
+          "sha256": "6cd75dd3b5d8cbcfd10a8aa1b28fc287cbc7c7d537a8770494d0872b89fd97e9",
+          "artifactSha256": null,
+          "signerCertSha256": "e7125e987213db66bf67f47215c8ff37af1eab3078678538b9dffb5068de498a",
+          "minSdk": 30,
+          "publishedAt": "2026-12-02T10:23:44Z",
+          "sourceCommit": "2bbec1a380ec",
+          "changelog": "The debug build of PhonePilot 2.3, published beside the release build so the choice of track is yours. Same file reach, same backup, same permanent signing key, built in debug mode.",
+          "forceUpdate": false,
+          "revoked": false
+        }
+      },
+      "history": [
+        {
           "versionCode": 4,
           "versionName": "2.2",
           "buildType": "debug",
@@ -440,9 +460,7 @@
           "changelog": "The debug build of PhonePilot 2.2, published beside the release build so the choice of track is yours. Same operation verbs, same location answer, same permanent signing key, built in debug mode.",
           "forceUpdate": false,
           "revoked": false
-        }
-      },
-      "history": [
+        },
         {
           "versionCode": 4,
           "versionName": "2.2",
@@ -575,6 +593,6 @@
   "signature": {
     "alg": "Ed25519",
     "keyId": "nas-registry-1",
-    "value": "i89Zn1ecLE2p0rCeOCDjCgYjWO/PQIKKQBeRCBVC/PNzkfWzr4PnwItKehBxUr0P1SuaZ1+ud5+G7U+JWhgwAw=="
+    "value": "998vaIDWnhW+qCk8UNWlXKFThz06PxKwlIC/Q0xsZrT/SvN+p9MPSSd4Jrr2gXQ7pjrcnB/LtrR1dxCHzYsBDA=="
   }
 }

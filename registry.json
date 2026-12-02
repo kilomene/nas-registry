@@ -1,6 +1,6 @@
 {
-  "registryVersion": 30,
-  "generatedAt": "2026-12-02T10:57:20Z",
+  "registryVersion": 31,
+  "generatedAt": "2026-12-02T10:58:47Z",
   "publisher": "nova-ci",
   "apps": [
     {
@@ -424,6 +424,26 @@
           "revoked": false
         },
         "debug": {
+          "versionCode": 7,
+          "versionName": "2.5",
+          "buildType": "debug",
+          "apkUrl": "https://raw.githubusercontent.com/kilomene/PhonePilot/builds/PhonePilot-2.5-debug.apk",
+          "encrypted": false,
+          "encryption": null,
+          "sizeBytes": 22365689,
+          "sha256": "c9d7daa3a7150cf177ee68522a54ecc4bb423499f98089751060cda4b06274dd",
+          "artifactSha256": null,
+          "signerCertSha256": "e7125e987213db66bf67f47215c8ff37af1eab3078678538b9dffb5068de498a",
+          "minSdk": 30,
+          "publishedAt": "2026-12-02T10:58:47Z",
+          "sourceCommit": "b6c03f153fb5",
+          "changelog": "The debug build of PhonePilot 2.5, published beside the release build so the choice of track is yours. Same snapshot endpoints, same permanent signing key, built in debug mode.",
+          "forceUpdate": false,
+          "revoked": false
+        }
+      },
+      "history": [
+        {
           "versionCode": 6,
           "versionName": "2.4",
           "buildType": "debug",
@@ -440,9 +460,7 @@
           "changelog": "The debug build of PhonePilot 2.4, published beside the release build so the choice of track is yours. Same rules engine, same macro verbs, same permanent signing key, built in debug mode.",
           "forceUpdate": false,
           "revoked": false
-        }
-      },
-      "history": [
+        },
         {
           "versionCode": 6,
           "versionName": "2.4",
@@ -647,6 +665,6 @@
   "signature": {
     "alg": "Ed25519",
     "keyId": "nas-registry-1",
-    "value": "BXhrgGMV/cd+pCwXeq4DjoOd558RytfQu0faLgVG02NetI5sY6mwVxiWID2ir1eELWz/ih+oRDstgaLkmdO8Cg=="
+    "value": "GaguolAOeioX5heFqDOg8GumFJay+3WkorTFM38CSxmlFP1WKSoUzEgsHjxUsY3Bb7SOdYfiKlRUoWW/8fNxCQ=="
   }
 }

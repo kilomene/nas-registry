@@ -1,6 +1,6 @@
 {
-  "registryVersion": 21,
-  "generatedAt": "2026-12-02T05:29:35Z",
+  "registryVersion": 22,
+  "generatedAt": "2026-12-02T09:54:32Z",
   "publisher": "nova-ci",
   "apps": [
     {
@@ -387,39 +387,39 @@
       "category": "Tools",
       "channel": "stable",
       "latest": {
-        "versionCode": 2,
-        "versionName": "2.0",
+        "versionCode": 3,
+        "versionName": "2.1",
         "buildType": "release",
-        "apkUrl": "https://raw.githubusercontent.com/kilomene/PhonePilot/builds/PhonePilot-2.0.apk",
+        "apkUrl": "https://raw.githubusercontent.com/kilomene/PhonePilot/builds/PhonePilot-2.1.apk",
         "encrypted": false,
         "encryption": null,
-        "sizeBytes": 20923892,
-        "sha256": "146f6344b4940ccdebacf8b9d57fb95d3995a75430488a039926c9212e332678",
+        "sizeBytes": 20940276,
+        "sha256": "e002ac5882f873dd629899594c40a2d6cf8ca1c3ad0cdd48b404a5cb89982dd9",
         "artifactSha256": null,
         "signerCertSha256": "e7125e987213db66bf67f47215c8ff37af1eab3078678538b9dffb5068de498a",
         "minSdk": 30,
-        "publishedAt": "2026-12-02T05:29:15Z",
-        "sourceCommit": "cc17aa4705e5",
-        "changelog": "Tailscale is gone. PhonePilot now carries a Cloudflare Tunnel inside the app and answers at one permanent address, phonepilot.novamail.store, on any network, with no VPN app and no tailnet address. The tunnel starts on boot, reconnects on its own, and lives under the same foreground service. Every endpoint now asks for the token, the status probe included, and a new health page reports battery, network, tunnel state and last seen. The wizard trades the Tailscale step for the tunnel step, with a restart button when you want one.",
+        "publishedAt": "2026-12-02T09:54:32Z",
+        "sourceCommit": "913a69f4273a",
+        "changelog": "Messages and notifications arrive. PhonePilot now listens to notifications as they land and reads them back to your agent, replies through the app's own notification reply action, reads and sends SMS, and surfaces the latest verification code from a notification or a text when a login needs it. The wizard gains a fifth step for the two grants this needs, notification access and SMS. The offline queue drainer is in too: work your agent posts while the phone is away runs the moment the tunnel connects. The token still gates every endpoint.",
         "forceUpdate": false,
         "revoked": false
       },
       "tracks": {
         "release": {
-          "versionCode": 2,
-          "versionName": "2.0",
+          "versionCode": 3,
+          "versionName": "2.1",
           "buildType": "release",
-          "apkUrl": "https://raw.githubusercontent.com/kilomene/PhonePilot/builds/PhonePilot-2.0.apk",
+          "apkUrl": "https://raw.githubusercontent.com/kilomene/PhonePilot/builds/PhonePilot-2.1.apk",
           "encrypted": false,
           "encryption": null,
-          "sizeBytes": 20923892,
-          "sha256": "146f6344b4940ccdebacf8b9d57fb95d3995a75430488a039926c9212e332678",
+          "sizeBytes": 20940276,
+          "sha256": "e002ac5882f873dd629899594c40a2d6cf8ca1c3ad0cdd48b404a5cb89982dd9",
           "artifactSha256": null,
           "signerCertSha256": "e7125e987213db66bf67f47215c8ff37af1eab3078678538b9dffb5068de498a",
           "minSdk": 30,
-          "publishedAt": "2026-12-02T05:29:15Z",
-          "sourceCommit": "cc17aa4705e5",
-          "changelog": "Tailscale is gone. PhonePilot now carries a Cloudflare Tunnel inside the app and answers at one permanent address, phonepilot.novamail.store, on any network, with no VPN app and no tailnet address. The tunnel starts on boot, reconnects on its own, and lives under the same foreground service. Every endpoint now asks for the token, the status probe included, and a new health page reports battery, network, tunnel state and last seen. The wizard trades the Tailscale step for the tunnel step, with a restart button when you want one.",
+          "publishedAt": "2026-12-02T09:54:32Z",
+          "sourceCommit": "913a69f4273a",
+          "changelog": "Messages and notifications arrive. PhonePilot now listens to notifications as they land and reads them back to your agent, replies through the app's own notification reply action, reads and sends SMS, and surfaces the latest verification code from a notification or a text when a login needs it. The wizard gains a fifth step for the two grants this needs, notification access and SMS. The offline queue drainer is in too: work your agent posts while the phone is away runs the moment the tunnel connects. The token still gates every endpoint.",
           "forceUpdate": false,
           "revoked": false
         },
@@ -443,6 +443,24 @@
         }
       },
       "history": [
+        {
+          "versionCode": 2,
+          "versionName": "2.0",
+          "buildType": "release",
+          "apkUrl": "https://raw.githubusercontent.com/kilomene/PhonePilot/builds/PhonePilot-2.0.apk",
+          "encrypted": false,
+          "encryption": null,
+          "sizeBytes": 20923892,
+          "sha256": "146f6344b4940ccdebacf8b9d57fb95d3995a75430488a039926c9212e332678",
+          "artifactSha256": null,
+          "signerCertSha256": "e7125e987213db66bf67f47215c8ff37af1eab3078678538b9dffb5068de498a",
+          "minSdk": 30,
+          "publishedAt": "2026-12-02T05:29:15Z",
+          "sourceCommit": "cc17aa4705e5",
+          "changelog": "Tailscale is gone. PhonePilot now carries a Cloudflare Tunnel inside the app and answers at one permanent address, phonepilot.novamail.store, on any network, with no VPN app and no tailnet address. The tunnel starts on boot, reconnects on its own, and lives under the same foreground service. Every endpoint now asks for the token, the status probe included, and a new health page reports battery, network, tunnel state and last seen. The wizard trades the Tailscale step for the tunnel step, with a restart button when you want one.",
+          "forceUpdate": false,
+          "revoked": false
+        },
         {
           "versionCode": 1,
           "versionName": "1.0",
@@ -485,6 +503,6 @@
   "signature": {
     "alg": "Ed25519",
     "keyId": "nas-registry-1",
-    "value": "0Q0A4BUZx7D+ruDuQyNqe5snoVJSyF8S80V7ZddEmMZWH5s1nYXQ0KXZ29LOisWSe3nJ9X9ki4P4HcnTXOxcBQ=="
+    "value": "AD9pVTPBjSgq5mJbgLSiNzsN+x8eL+xOllKLT2uqOianZ5arWDkMMN7GYJfJ0+WFNJdxXb5vKYqB/j9hWODrBA=="
   }
 }

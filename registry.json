@@ -1,6 +1,6 @@
 {
-  "registryVersion": 25,
-  "generatedAt": "2026-12-02T10:07:10Z",
+  "registryVersion": 26,
+  "generatedAt": "2026-12-02T10:23:08Z",
   "publisher": "nova-ci",
   "apps": [
     {
@@ -387,39 +387,39 @@
       "category": "Tools",
       "channel": "stable",
       "latest": {
-        "versionCode": 4,
-        "versionName": "2.2",
+        "versionCode": 5,
+        "versionName": "2.3",
         "buildType": "release",
-        "apkUrl": "https://raw.githubusercontent.com/kilomene/PhonePilot/builds/PhonePilot-2.2.apk",
+        "apkUrl": "https://raw.githubusercontent.com/kilomene/PhonePilot/builds/PhonePilot-2.3.apk",
         "encrypted": false,
         "encryption": null,
-        "sizeBytes": 20948468,
-        "sha256": "c3ac5604b47a13750d9ab05120365ffcda2f0c0d7a24d1606121a30ea1c8b285",
+        "sizeBytes": 20968948,
+        "sha256": "63dc851e55f6af6bb725f2d1ed5585d6631577a4836d4f512d43b1f34a04085d",
         "artifactSha256": null,
         "signerCertSha256": "e7125e987213db66bf67f47215c8ff37af1eab3078678538b9dffb5068de498a",
         "minSdk": 30,
-        "publishedAt": "2026-12-02T10:06:49Z",
-        "sourceCommit": "49a16b4360d2",
-        "changelog": "App operation grows hands. Your agent can now open any app by its package name, long press, and tap the element that carries a given text instead of guessing coordinates, and one state call reports which app is in front. Location arrives too: the phone answers where it is when your agent asks, after the one time location grant in the new sixth wizard step. The offline queue can run the new verbs as well, so work posted while the phone is away uses the same hands.",
+        "publishedAt": "2026-12-02T10:23:08Z",
+        "sourceCommit": "2bbec1a380ec",
+        "changelog": "Files, photos and apps land. Your agent can browse folders, download and upload files, and pull photos and videos from the media library, all inside the roots you allow. It can also fetch an APK and open the system installer with it, so builds reach the phone without you hunting for files, with the install sheet still yours to tap. Automatic backup is in: mark the folders that matter and changed files are copied to private storage about once a day while the tunnel is up. The wizard gains a seventh step for the all files grant that gives the full reach.",
         "forceUpdate": false,
         "revoked": false
       },
       "tracks": {
         "release": {
-          "versionCode": 4,
-          "versionName": "2.2",
+          "versionCode": 5,
+          "versionName": "2.3",
           "buildType": "release",
-          "apkUrl": "https://raw.githubusercontent.com/kilomene/PhonePilot/builds/PhonePilot-2.2.apk",
+          "apkUrl": "https://raw.githubusercontent.com/kilomene/PhonePilot/builds/PhonePilot-2.3.apk",
           "encrypted": false,
           "encryption": null,
-          "sizeBytes": 20948468,
-          "sha256": "c3ac5604b47a13750d9ab05120365ffcda2f0c0d7a24d1606121a30ea1c8b285",
+          "sizeBytes": 20968948,
+          "sha256": "63dc851e55f6af6bb725f2d1ed5585d6631577a4836d4f512d43b1f34a04085d",
           "artifactSha256": null,
           "signerCertSha256": "e7125e987213db66bf67f47215c8ff37af1eab3078678538b9dffb5068de498a",
           "minSdk": 30,
-          "publishedAt": "2026-12-02T10:06:49Z",
-          "sourceCommit": "49a16b4360d2",
-          "changelog": "App operation grows hands. Your agent can now open any app by its package name, long press, and tap the element that carries a given text instead of guessing coordinates, and one state call reports which app is in front. Location arrives too: the phone answers where it is when your agent asks, after the one time location grant in the new sixth wizard step. The offline queue can run the new verbs as well, so work posted while the phone is away uses the same hands.",
+          "publishedAt": "2026-12-02T10:23:08Z",
+          "sourceCommit": "2bbec1a380ec",
+          "changelog": "Files, photos and apps land. Your agent can browse folders, download and upload files, and pull photos and videos from the media library, all inside the roots you allow. It can also fetch an APK and open the system installer with it, so builds reach the phone without you hunting for files, with the install sheet still yours to tap. Automatic backup is in: mark the folders that matter and changed files are copied to private storage about once a day while the tunnel is up. The wizard gains a seventh step for the all files grant that gives the full reach.",
           "forceUpdate": false,
           "revoked": false
         },
@@ -443,6 +443,24 @@
         }
       },
       "history": [
+        {
+          "versionCode": 4,
+          "versionName": "2.2",
+          "buildType": "release",
+          "apkUrl": "https://raw.githubusercontent.com/kilomene/PhonePilot/builds/PhonePilot-2.2.apk",
+          "encrypted": false,
+          "encryption": null,
+          "sizeBytes": 20948468,
+          "sha256": "c3ac5604b47a13750d9ab05120365ffcda2f0c0d7a24d1606121a30ea1c8b285",
+          "artifactSha256": null,
+          "signerCertSha256": "e7125e987213db66bf67f47215c8ff37af1eab3078678538b9dffb5068de498a",
+          "minSdk": 30,
+          "publishedAt": "2026-12-02T10:06:49Z",
+          "sourceCommit": "49a16b4360d2",
+          "changelog": "App operation grows hands. Your agent can now open any app by its package name, long press, and tap the element that carries a given text instead of guessing coordinates, and one state call reports which app is in front. Location arrives too: the phone answers where it is when your agent asks, after the one time location grant in the new sixth wizard step. The offline queue can run the new verbs as well, so work posted while the phone is away uses the same hands.",
+          "forceUpdate": false,
+          "revoked": false
+        },
         {
           "versionCode": 3,
           "versionName": "2.1",
@@ -557,6 +575,6 @@
   "signature": {
     "alg": "Ed25519",
     "keyId": "nas-registry-1",
-    "value": "wFZLWDh0WbBLVGvx18snNPu84f1NNPuhgVFmd5n2cEnM1NVoknmVA6kuWnMo4uij/QnEQgVXFUAT7FT/4JltAQ=="
+    "value": "i89Zn1ecLE2p0rCeOCDjCgYjWO/PQIKKQBeRCBVC/PNzkfWzr4PnwItKehBxUr0P1SuaZ1+ud5+G7U+JWhgwAw=="
   }
 }

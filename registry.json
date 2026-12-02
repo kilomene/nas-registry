@@ -1,6 +1,6 @@
 {
-  "registryVersion": 24,
-  "generatedAt": "2026-12-02T10:06:49Z",
+  "registryVersion": 25,
+  "generatedAt": "2026-12-02T10:07:10Z",
   "publisher": "nova-ci",
   "apps": [
     {
@@ -424,6 +424,26 @@
           "revoked": false
         },
         "debug": {
+          "versionCode": 4,
+          "versionName": "2.2",
+          "buildType": "debug",
+          "apkUrl": "https://raw.githubusercontent.com/kilomene/PhonePilot/builds/PhonePilot-2.2-debug.apk",
+          "encrypted": false,
+          "encryption": null,
+          "sizeBytes": 22312441,
+          "sha256": "075476b2773346787cf2e000cafc5f72d03582f1895c9ba765ba5ed4843ec49c",
+          "artifactSha256": null,
+          "signerCertSha256": "e7125e987213db66bf67f47215c8ff37af1eab3078678538b9dffb5068de498a",
+          "minSdk": 30,
+          "publishedAt": "2026-12-02T10:07:10Z",
+          "sourceCommit": "49a16b4360d2",
+          "changelog": "The debug build of PhonePilot 2.2, published beside the release build so the choice of track is yours. Same operation verbs, same location answer, same permanent signing key, built in debug mode.",
+          "forceUpdate": false,
+          "revoked": false
+        }
+      },
+      "history": [
+        {
           "versionCode": 3,
           "versionName": "2.1",
           "buildType": "debug",
@@ -440,9 +460,7 @@
           "changelog": "The debug build of PhonePilot 2.1, published beside the release build so the choice of track is yours. Same messages layer, same queue drainer, same permanent signing key, built in debug mode.",
           "forceUpdate": false,
           "revoked": false
-        }
-      },
-      "history": [
+        },
         {
           "versionCode": 3,
           "versionName": "2.1",
@@ -539,6 +557,6 @@
   "signature": {
     "alg": "Ed25519",
     "keyId": "nas-registry-1",
-    "value": "XXBPOxchxQi8wgyMm3ONtfzs4IgofhALkuEFUoAaF1FE+vBRz+/pWfyxJekFzshE5hm2VXvUeotzbCIziHuwBg=="
+    "value": "wFZLWDh0WbBLVGvx18snNPu84f1NNPuhgVFmd5n2cEnM1NVoknmVA6kuWnMo4uij/QnEQgVXFUAT7FT/4JltAQ=="
   }
 }

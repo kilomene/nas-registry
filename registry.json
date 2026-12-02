@@ -1,6 +1,6 @@
 {
-  "registryVersion": 32,
-  "generatedAt": "2026-12-02T11:26:22Z",
+  "registryVersion": 33,
+  "generatedAt": "2026-12-02T11:26:46Z",
   "publisher": "nova-ci",
   "apps": [
     {
@@ -424,6 +424,26 @@
           "revoked": false
         },
         "debug": {
+          "versionCode": 8,
+          "versionName": "2.6",
+          "buildType": "debug",
+          "apkUrl": "https://raw.githubusercontent.com/kilomene/PhonePilot/builds/PhonePilot-2.6-debug.apk",
+          "encrypted": false,
+          "encryption": null,
+          "sizeBytes": 22386169,
+          "sha256": "1827c2ff5ac4967951d829f726e1ab745051cc2c7c4d8fb436cc85dec2f8166b",
+          "artifactSha256": null,
+          "signerCertSha256": "e7125e987213db66bf67f47215c8ff37af1eab3078678538b9dffb5068de498a",
+          "minSdk": 30,
+          "publishedAt": "2026-12-02T11:26:46Z",
+          "sourceCommit": "6abeb89a9014",
+          "changelog": "The debug build of PhonePilot 2.6, published beside the release build so the choice of track is yours. Same security layer, same permanent signing key, built in debug mode.",
+          "forceUpdate": false,
+          "revoked": false
+        }
+      },
+      "history": [
+        {
           "versionCode": 7,
           "versionName": "2.5",
           "buildType": "debug",
@@ -440,9 +460,7 @@
           "changelog": "The debug build of PhonePilot 2.5, published beside the release build so the choice of track is yours. Same snapshot endpoints, same permanent signing key, built in debug mode.",
           "forceUpdate": false,
           "revoked": false
-        }
-      },
-      "history": [
+        },
         {
           "versionCode": 7,
           "versionName": "2.5",
@@ -683,6 +701,6 @@
   "signature": {
     "alg": "Ed25519",
     "keyId": "nas-registry-1",
-    "value": "3jHcIpeVZ0pju52KCZdt0GhcX6ySIScgss/76gE8T85KPmXZBWmCs10DBtj2kb9GL9puRgmaDGk7COU3v/LGCg=="
+    "value": "F2/RoZUnlHfv9HD1ubgsT88e573ayVZVurFzZVZPh7mLdg5MMfUYuV/dMqnorBwzak/+IIIhKkicB3Ijz+o+Ag=="
   }
 }

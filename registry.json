@@ -1,6 +1,6 @@
 {
-  "registryVersion": 23,
-  "generatedAt": "2026-12-02T09:54:56Z",
+  "registryVersion": 24,
+  "generatedAt": "2026-12-02T10:06:49Z",
   "publisher": "nova-ci",
   "apps": [
     {
@@ -387,39 +387,39 @@
       "category": "Tools",
       "channel": "stable",
       "latest": {
-        "versionCode": 3,
-        "versionName": "2.1",
+        "versionCode": 4,
+        "versionName": "2.2",
         "buildType": "release",
-        "apkUrl": "https://raw.githubusercontent.com/kilomene/PhonePilot/builds/PhonePilot-2.1.apk",
+        "apkUrl": "https://raw.githubusercontent.com/kilomene/PhonePilot/builds/PhonePilot-2.2.apk",
         "encrypted": false,
         "encryption": null,
-        "sizeBytes": 20940276,
-        "sha256": "e002ac5882f873dd629899594c40a2d6cf8ca1c3ad0cdd48b404a5cb89982dd9",
+        "sizeBytes": 20948468,
+        "sha256": "c3ac5604b47a13750d9ab05120365ffcda2f0c0d7a24d1606121a30ea1c8b285",
         "artifactSha256": null,
         "signerCertSha256": "e7125e987213db66bf67f47215c8ff37af1eab3078678538b9dffb5068de498a",
         "minSdk": 30,
-        "publishedAt": "2026-12-02T09:54:32Z",
-        "sourceCommit": "913a69f4273a",
-        "changelog": "Messages and notifications arrive. PhonePilot now listens to notifications as they land and reads them back to your agent, replies through the app's own notification reply action, reads and sends SMS, and surfaces the latest verification code from a notification or a text when a login needs it. The wizard gains a fifth step for the two grants this needs, notification access and SMS. The offline queue drainer is in too: work your agent posts while the phone is away runs the moment the tunnel connects. The token still gates every endpoint.",
+        "publishedAt": "2026-12-02T10:06:49Z",
+        "sourceCommit": "49a16b4360d2",
+        "changelog": "App operation grows hands. Your agent can now open any app by its package name, long press, and tap the element that carries a given text instead of guessing coordinates, and one state call reports which app is in front. Location arrives too: the phone answers where it is when your agent asks, after the one time location grant in the new sixth wizard step. The offline queue can run the new verbs as well, so work posted while the phone is away uses the same hands.",
         "forceUpdate": false,
         "revoked": false
       },
       "tracks": {
         "release": {
-          "versionCode": 3,
-          "versionName": "2.1",
+          "versionCode": 4,
+          "versionName": "2.2",
           "buildType": "release",
-          "apkUrl": "https://raw.githubusercontent.com/kilomene/PhonePilot/builds/PhonePilot-2.1.apk",
+          "apkUrl": "https://raw.githubusercontent.com/kilomene/PhonePilot/builds/PhonePilot-2.2.apk",
           "encrypted": false,
           "encryption": null,
-          "sizeBytes": 20940276,
-          "sha256": "e002ac5882f873dd629899594c40a2d6cf8ca1c3ad0cdd48b404a5cb89982dd9",
+          "sizeBytes": 20948468,
+          "sha256": "c3ac5604b47a13750d9ab05120365ffcda2f0c0d7a24d1606121a30ea1c8b285",
           "artifactSha256": null,
           "signerCertSha256": "e7125e987213db66bf67f47215c8ff37af1eab3078678538b9dffb5068de498a",
           "minSdk": 30,
-          "publishedAt": "2026-12-02T09:54:32Z",
-          "sourceCommit": "913a69f4273a",
-          "changelog": "Messages and notifications arrive. PhonePilot now listens to notifications as they land and reads them back to your agent, replies through the app's own notification reply action, reads and sends SMS, and surfaces the latest verification code from a notification or a text when a login needs it. The wizard gains a fifth step for the two grants this needs, notification access and SMS. The offline queue drainer is in too: work your agent posts while the phone is away runs the moment the tunnel connects. The token still gates every endpoint.",
+          "publishedAt": "2026-12-02T10:06:49Z",
+          "sourceCommit": "49a16b4360d2",
+          "changelog": "App operation grows hands. Your agent can now open any app by its package name, long press, and tap the element that carries a given text instead of guessing coordinates, and one state call reports which app is in front. Location arrives too: the phone answers where it is when your agent asks, after the one time location grant in the new sixth wizard step. The offline queue can run the new verbs as well, so work posted while the phone is away uses the same hands.",
           "forceUpdate": false,
           "revoked": false
         },
@@ -443,6 +443,24 @@
         }
       },
       "history": [
+        {
+          "versionCode": 3,
+          "versionName": "2.1",
+          "buildType": "release",
+          "apkUrl": "https://raw.githubusercontent.com/kilomene/PhonePilot/builds/PhonePilot-2.1.apk",
+          "encrypted": false,
+          "encryption": null,
+          "sizeBytes": 20940276,
+          "sha256": "e002ac5882f873dd629899594c40a2d6cf8ca1c3ad0cdd48b404a5cb89982dd9",
+          "artifactSha256": null,
+          "signerCertSha256": "e7125e987213db66bf67f47215c8ff37af1eab3078678538b9dffb5068de498a",
+          "minSdk": 30,
+          "publishedAt": "2026-12-02T09:54:32Z",
+          "sourceCommit": "913a69f4273a",
+          "changelog": "Messages and notifications arrive. PhonePilot now listens to notifications as they land and reads them back to your agent, replies through the app's own notification reply action, reads and sends SMS, and surfaces the latest verification code from a notification or a text when a login needs it. The wizard gains a fifth step for the two grants this needs, notification access and SMS. The offline queue drainer is in too: work your agent posts while the phone is away runs the moment the tunnel connects. The token still gates every endpoint.",
+          "forceUpdate": false,
+          "revoked": false
+        },
         {
           "versionCode": 2,
           "versionName": "2.0",
@@ -521,6 +539,6 @@
   "signature": {
     "alg": "Ed25519",
     "keyId": "nas-registry-1",
-    "value": "oBLww77RthqGB2oTMJg8srDXA3kWIWyhdxX4DxPLjhdvBYAHPCyTTZty7U5Rgj9KUGEebQaRkCn1mZtLdnKOCA=="
+    "value": "XXBPOxchxQi8wgyMm3ONtfzs4IgofhALkuEFUoAaF1FE+vBRz+/pWfyxJekFzshE5hm2VXvUeotzbCIziHuwBg=="
   }
 }

@@ -1,330 +1,337 @@
 {
-  "specVersion": 4,
-  "tabs": [
-    {
-      "id": "today",
-      "label": "Today",
-      "icon": "today",
-      "screen": "today"
-    },
-    {
-      "id": "apps",
-      "label": "Apps",
-      "icon": "apps",
-      "screen": "apps"
-    },
-    {
-      "id": "updates",
-      "label": "Updates",
-      "icon": "updates",
-      "screen": "updates",
-      "badge": "pendingUpdates"
-    },
-    {
-      "id": "search",
-      "label": "Search",
-      "icon": "search",
-      "screen": "search"
-    }
-  ],
-  "screens": {
-    "today": [
-      {
-        "type": "largeTitle",
-        "title": "Today",
-        "subtitleBind": "date",
-        "avatarAction": "openSettings"
-      },
-      {
-        "type": "emptyNote",
-        "bind": "views",
-        "text": "No apps in the catalogue yet. When a build is published, it appears here."
-      },
-      {
-        "type": "digestCard",
-        "title": "Updated This Week",
-        "limit": 5
-      },
-      {
-        "type": "todayCards"
-      },
-      {
-        "type": "collectionRow",
-        "title": "The Nova Collection",
-        "packages": [
-          "com.novainc.nas",
-          "com.novainc.agt",
-          "com.nova.app",
-          "com.phonepilot"
-        ]
-      },
-      {
-        "type": "pendingUpdates",
-        "title": "Updates Available",
-        "limit": 3,
-        "seeAllLabel": "See All Updates",
-        "seeAllAction": "goUpdates"
-      },
-      {
-        "type": "footerText",
-        "bind": "todayFooter"
-      }
-    ],
-    "apps": [
-      {
-        "type": "largeTitle",
-        "titleBind": "appsSectionTitle",
-        "avatarAction": "openSettings"
-      },
-      {
-        "type": "emptyNote",
-        "bind": "views",
-        "text": "The catalogue is empty right now."
-      },
-      {
-        "type": "installedGroup",
-        "titleBind": "appsMyAppsTitle"
-      },
-      {
-        "type": "categoryGroups"
-      }
-    ],
-    "appPage": [
-      {
-        "type": "backLink",
-        "label": "Apps",
-        "action": "back"
-      },
-      {
-        "type": "appHero"
-      },
-      {
-        "type": "statsStrip",
-        "fields": [
-          "version",
-          "size",
-          "updated",
-          "track"
-        ]
-      },
-      {
-        "type": "statusBanner",
-        "kind": "notManaged"
-      },
-      {
-        "type": "statusBanner",
-        "kind": "revoked"
-      },
-      {
-        "type": "statusBanner",
-        "kind": "downgradeBlocked"
-      },
-      {
-        "type": "whatsNew",
-        "titleBind": "whatsNewTitle"
-      },
-      {
-        "type": "preview",
-        "titleBind": "previewTitle"
-      },
-      {
-        "type": "about",
-        "titleBind": "aboutTitle"
-      },
-      {
-        "type": "information",
-        "title": "Information",
-        "rows": [
-          "seller",
-          "size",
-          "category",
-          "compatibility",
-          "signature",
-          "channel"
-        ]
-      },
-      {
-        "type": "updateTrack",
-        "label": "Update track"
-      }
-    ],
-    "updates": [
-      {
-        "type": "largeTitle",
-        "title": "Updates",
-        "avatarAction": "openSettings"
-      },
-      {
-        "type": "checkingRow"
-      },
-      {
-        "type": "queueList",
-        "title": "Update Queue"
-      },
-      {
-        "type": "upToDateHero"
-      },
-      {
-        "type": "pendingGroup",
-        "title": "Pending Updates",
-        "actionLabel": "Update All",
-        "action": "updateAll"
-      },
-      {
-        "type": "recentUpdates",
-        "title": "Updated Recently",
-        "limit": 8
-      },
-      {
-        "type": "noteText",
-        "bind": "autoUpdateNote"
-      }
-    ],
-    "search": [
-      {
-        "type": "largeTitle",
-        "title": "Search"
-      },
-      {
-        "type": "searchField",
-        "placeholder": "Apps from Nova Inc"
-      },
-      {
-        "type": "resultsGroup",
-        "suggestedLabel": "Suggested"
-      },
-      {
-        "type": "noteText",
-        "text": "Search is instant and offline, it searches the catalogue already on your phone."
-      }
-    ],
-    "settings": [
-      {
-        "type": "backLink",
-        "label": "Back",
-        "action": "back"
-      },
-      {
-        "type": "screenTitle",
-        "title": "Settings"
-      },
-      {
-        "type": "profileGroup"
-      },
-      {
-        "type": "groupLabel",
-        "text": "Appearance"
-      },
-      {
-        "type": "appearanceGroup"
-      },
-      {
-        "type": "groupLabel",
-        "text": "Updates"
-      },
-      {
-        "type": "switchesGroup",
-        "switches": [
-          {
-            "bind": "autoUpdateGlobal",
-            "title": "Automatic Updates",
-            "subtitle": "For all NAS-managed apps"
-          },
-          {
-            "bind": "wifiOnly",
-            "title": "Wi-Fi Only Downloads",
-            "subtitle": "Protect your data bundle"
-          }
-        ]
-      },
-      {
-        "type": "perAppSwitches",
-        "label": "Per-app auto-update"
-      },
-      {
-        "type": "groupLabel",
-        "text": "Store"
-      },
-      {
-        "type": "storeGroup"
-      },
-      {
-        "type": "groupLabel",
-        "text": "About"
-      },
-      {
-        "type": "aboutGroup",
-        "logLabel": "Update Log",
-        "action": "openLog"
-      },
-      {
-        "type": "noteText",
-        "text": "NAS is a private store for Nova Inc apps. No account, no analytics, nothing about this phone leaves it. Encrypted builds decrypt on this device with the key baked into NAS at build time; it never leaves the phone."
-      }
-    ],
-    "log": [
-      {
-        "type": "backLink",
-        "label": "Settings",
-        "action": "back"
-      },
-      {
-        "type": "screenTitle",
-        "title": "Update Log"
-      },
-      {
-        "type": "logList",
-        "emptyText": "Nothing yet. Checks, downloads, verifications and installs will be recorded here."
-      }
-    ],
-    "history": [
-      {
-        "type": "historyList",
-        "title": "Version History"
-      }
-    ]
+ "specVersion": 5,
+ "tabs": [
+  {
+   "id": "today",
+   "label": "Today",
+   "icon": "today",
+   "screen": "today"
   },
-  "todayCards": [
-    {
-      "id": "agt-latest",
-      "eyebrow": "Now available",
-      "title": "AGT, the newest build, straight from GitHub",
-      "packageName": "com.novainc.agt",
-      "gradient": [
-        "#232326",
-        "#000000"
-      ]
-    },
-    {
-      "id": "nova-latest",
-      "eyebrow": "New from Nova Inc",
-      "title": "Nova, social & commerce, always current",
-      "packageName": "com.nova.app",
-      "gradient": [
-        "#7d2ae8",
-        "#ff2d92"
-      ]
-    },
-    {
-      "id": "nas-about",
-      "eyebrow": "The store itself",
-      "title": "NAS keeps every Nova app current, automatically",
-      "packageName": "com.novainc.nas",
-      "gradient": [
-        "#0a84ff",
-        "#0040dd"
-      ]
-    }
-  ],
-  "todayFooter": "Every app here is built by Nova Inc and delivered from GitHub. If it is in NAS, it is signed by Nova and verified before it installs.",
-  "appsSectionTitle": "Apps",
-  "appsMyAppsTitle": "My Apps",
-  "whatsNewTitle": "What's New",
-  "previewTitle": "Preview",
-  "aboutTitle": "About",
-  "signature": {
-    "alg": "Ed25519",
-    "keyId": "nas-registry-1",
-    "value": "3hQEwd/Y14YMZ6d5iAiwNfaiz+pW21kHp3/lChmxmaZVDpgX1/9M1kDJcGfqSuG8mDwn6J9NFmBfhFwgsldiCw=="
+  {
+   "id": "apps",
+   "label": "Apps",
+   "icon": "apps",
+   "screen": "apps"
+  },
+  {
+   "id": "updates",
+   "label": "Updates",
+   "icon": "updates",
+   "screen": "updates",
+   "badge": "pendingUpdates"
+  },
+  {
+   "id": "search",
+   "label": "Search",
+   "icon": "search",
+   "screen": "search"
   }
+ ],
+ "screens": {
+  "today": [
+   {
+    "type": "largeTitle",
+    "title": "Today",
+    "subtitleBind": "date",
+    "avatarAction": "openSettings"
+   },
+   {
+    "type": "emptyNote",
+    "bind": "views",
+    "text": "No apps in the catalogue yet. When a build is published, it appears here."
+   },
+   {
+    "type": "digestCard",
+    "title": "Updated This Week",
+    "limit": 5
+   },
+   {
+    "type": "todayCards"
+   },
+   {
+    "type": "collectionRow",
+    "title": "The Nova Collection",
+    "packages": [
+     "com.novainc.nas",
+     "com.novainc.agt",
+     "com.nova.app",
+     "com.phonepilot"
+    ]
+   },
+   {
+    "type": "pendingUpdates",
+    "title": "Updates Available",
+    "limit": 3,
+    "seeAllLabel": "See All Updates",
+    "seeAllAction": "goUpdates"
+   },
+   {
+    "type": "footerText",
+    "bind": "todayFooter"
+   }
+  ],
+  "apps": [
+   {
+    "type": "largeTitle",
+    "titleBind": "appsSectionTitle",
+    "avatarAction": "openSettings"
+   },
+   {
+    "type": "emptyNote",
+    "bind": "views",
+    "text": "The catalogue is empty right now."
+   },
+   {
+    "type": "installedGroup",
+    "titleBind": "appsMyAppsTitle"
+   },
+   {
+    "type": "categoryGroups"
+   }
+  ],
+  "appPage": [
+   {
+    "type": "backLink",
+    "label": "Apps",
+    "action": "back"
+   },
+   {
+    "type": "appHero"
+   },
+   {
+    "type": "statsStrip",
+    "fields": [
+     "version",
+     "size",
+     "updated",
+     "track"
+    ]
+   },
+   {
+    "type": "statusBanner",
+    "kind": "notManaged"
+   },
+   {
+    "type": "statusBanner",
+    "kind": "revoked"
+   },
+   {
+    "type": "statusBanner",
+    "kind": "downgradeBlocked"
+   },
+   {
+    "type": "whatsNew",
+    "titleBind": "whatsNewTitle"
+   },
+   {
+    "type": "preview",
+    "titleBind": "previewTitle"
+   },
+   {
+    "type": "about",
+    "titleBind": "aboutTitle"
+   },
+   {
+    "type": "information",
+    "title": "Information",
+    "rows": [
+     "seller",
+     "size",
+     "category",
+     "compatibility",
+     "signature",
+     "channel"
+    ]
+   },
+   {
+    "type": "updateTrack",
+    "label": "Update track"
+   }
+  ],
+  "updates": [
+   {
+    "type": "largeTitle",
+    "title": "Updates",
+    "avatarAction": "openSettings"
+   },
+   {
+    "type": "checkingRow"
+   },
+   {
+    "type": "queueList",
+    "title": "Update Queue"
+   },
+   {
+    "type": "upToDateHero"
+   },
+   {
+    "type": "pendingGroup",
+    "title": "Pending Updates",
+    "actionLabel": "Update All",
+    "action": "updateAll"
+   },
+   {
+    "type": "recentUpdates",
+    "title": "Updated Recently",
+    "limit": 8
+   },
+   {
+    "type": "noteText",
+    "bind": "autoUpdateNote"
+   }
+  ],
+  "search": [
+   {
+    "type": "largeTitle",
+    "title": "Search"
+   },
+   {
+    "type": "searchField",
+    "placeholder": "Apps from Nova Inc"
+   },
+   {
+    "type": "resultsGroup",
+    "suggestedLabel": "Suggested"
+   },
+   {
+    "type": "noteText",
+    "text": "Search is instant and offline, it searches the catalogue already on your phone."
+   }
+  ],
+  "settings": [
+   {
+    "type": "backLink",
+    "label": "Back",
+    "action": "back"
+   },
+   {
+    "type": "screenTitle",
+    "title": "Settings"
+   },
+   {
+    "type": "profileGroup"
+   },
+   {
+    "type": "groupLabel",
+    "text": "Appearance"
+   },
+   {
+    "type": "appearanceGroup"
+   },
+   {
+    "type": "groupLabel",
+    "text": "Updates"
+   },
+   {
+    "type": "switchesGroup",
+    "switches": [
+     {
+      "bind": "autoUpdateGlobal",
+      "title": "Automatic Updates",
+      "subtitle": "For all NAS-managed apps"
+     },
+     {
+      "bind": "wifiOnly",
+      "title": "Wi-Fi Only Downloads",
+      "subtitle": "Protect your data bundle"
+     }
+    ]
+   },
+   {
+    "type": "groupLabel",
+    "text": "Background"
+   },
+   {
+    "type": "backgroundGroup"
+   },
+   {
+    "type": "perAppSwitches",
+    "label": "Per-app auto-update"
+   },
+   {
+    "type": "groupLabel",
+    "text": "Store"
+   },
+   {
+    "type": "storeGroup"
+   },
+   {
+    "type": "groupLabel",
+    "text": "About"
+   },
+   {
+    "type": "aboutGroup",
+    "logLabel": "Update Log",
+    "action": "openLog"
+   },
+   {
+    "type": "noteText",
+    "text": "NAS is a private store for Nova Inc apps. No account, no analytics, nothing about this phone leaves it. Encrypted builds decrypt on this device with the key baked into NAS at build time; it never leaves the phone."
+   }
+  ],
+  "log": [
+   {
+    "type": "backLink",
+    "label": "Settings",
+    "action": "back"
+   },
+   {
+    "type": "screenTitle",
+    "title": "Update Log"
+   },
+   {
+    "type": "logList",
+    "emptyText": "Nothing yet. Checks, downloads, verifications and installs will be recorded here."
+   }
+  ],
+  "history": [
+   {
+    "type": "historyList",
+    "title": "Version History"
+   }
+  ]
+ },
+ "todayCards": [
+  {
+   "id": "agt-latest",
+   "eyebrow": "Now available",
+   "title": "AGT, the newest build, straight from GitHub",
+   "packageName": "com.novainc.agt",
+   "gradient": [
+    "#232326",
+    "#000000"
+   ]
+  },
+  {
+   "id": "nova-latest",
+   "eyebrow": "New from Nova Inc",
+   "title": "Nova, social & commerce, always current",
+   "packageName": "com.nova.app",
+   "gradient": [
+    "#7d2ae8",
+    "#ff2d92"
+   ]
+  },
+  {
+   "id": "nas-about",
+   "eyebrow": "The store itself",
+   "title": "NAS keeps every Nova app current, automatically",
+   "packageName": "com.novainc.nas",
+   "gradient": [
+    "#0a84ff",
+    "#0040dd"
+   ]
+  }
+ ],
+ "todayFooter": "Every app here is built by Nova Inc and delivered from GitHub. If it is in NAS, it is signed by Nova and verified before it installs.",
+ "appsSectionTitle": "Apps",
+ "appsMyAppsTitle": "My Apps",
+ "whatsNewTitle": "What's New",
+ "previewTitle": "Preview",
+ "aboutTitle": "About",
+ "signature": {
+  "alg": "Ed25519",
+  "keyId": "nas-registry-1",
+  "value": "xsh3oVtF7hPCEn97qmoAUpDSaC0lp+mBvSxrbUrpTL77w006VScg2K5vatm/kRRKxN9gSOCil+S8FCA+1E4hAA=="
+ }
 }

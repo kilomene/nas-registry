@@ -1,6 +1,6 @@
 {
-  "registryVersion": 39,
-  "generatedAt": "2026-12-03T05:59:21Z",
+  "registryVersion": 40,
+  "generatedAt": "2026-12-03T06:09:14Z",
   "publisher": "nova-ci",
   "apps": [
     {
@@ -20,25 +20,45 @@
       "category": "Tools",
       "channel": "stable",
       "latest": {
-        "versionCode": 9,
-        "versionName": "2.2",
+        "versionCode": 10,
+        "versionName": "2.3",
         "buildType": "debug",
-        "apkUrl": "https://raw.githubusercontent.com/kilomene/NAS/builds/NAS-2.2.apk",
+        "apkUrl": "https://raw.githubusercontent.com/kilomene/NAS/builds/NAS-2.3.apk",
         "encrypted": false,
         "encryption": null,
-        "sizeBytes": 14662460,
-        "sha256": "f3aabdfb271f7c3d16669eb8c1c14fb020b18eb576ecac5dc27d10e1d87ee12e",
+        "sizeBytes": 14678844,
+        "sha256": "d3f021ca16d7878ad0cb768f5f2e5824cabee32f0cfa7cfa097215462b42bc7c",
         "artifactSha256": null,
         "signerCertSha256": "0ccb88b58f479af3aff46b7b51a20c6dc54b933fab9feb7008b23df5c9196eae",
         "minSdk": 26,
-        "publishedAt": "2026-12-01T18:59:08Z",
-        "sourceCommit": "cb35ba3dc96cc276098639a0795a93af73e5fe0c",
-        "changelog": "Six new features, all working end to end. Version History now carries full builds, and any build the store holds can be installed from its row, including going back to an older one. Today opens with a digest of what updated this week and what changed. Collections gather the Nova apps on Today and Apps. The Updates screen shows the queue as it runs, with each download's progress. Settings shows your downloaded files and clears them, and a backup of your settings, track choices and app list can be exported to a file and restored on any phone.",
+        "publishedAt": "2026-12-03T06:09:14Z",
+        "sourceCommit": "16c13c359a66d2bbab50df9c2c00f089f0194f61",
+        "changelog": "NAS now keeps itself running. A guardian service stays resident on the phone and checks for updates every 45 minutes, so updates are found and installed while the phone sleeps instead of waiting for the app to be opened. The guardian restarts itself if the system kills it and starts again at boot. Settings gains a Background section with the guardian switch and its live status, and on Xiaomi phones a direct link to the MIUI autostart page, plus a link to the app system page where the battery choice lives.",
         "forceUpdate": false,
         "revoked": false
       },
       "tracks": {
         "debug": {
+          "versionCode": 10,
+          "versionName": "2.3",
+          "buildType": "debug",
+          "apkUrl": "https://raw.githubusercontent.com/kilomene/NAS/builds/NAS-2.3.apk",
+          "encrypted": false,
+          "encryption": null,
+          "sizeBytes": 14678844,
+          "sha256": "d3f021ca16d7878ad0cb768f5f2e5824cabee32f0cfa7cfa097215462b42bc7c",
+          "artifactSha256": null,
+          "signerCertSha256": "0ccb88b58f479af3aff46b7b51a20c6dc54b933fab9feb7008b23df5c9196eae",
+          "minSdk": 26,
+          "publishedAt": "2026-12-03T06:09:14Z",
+          "sourceCommit": "16c13c359a66d2bbab50df9c2c00f089f0194f61",
+          "changelog": "NAS now keeps itself running. A guardian service stays resident on the phone and checks for updates every 45 minutes, so updates are found and installed while the phone sleeps instead of waiting for the app to be opened. The guardian restarts itself if the system kills it and starts again at boot. Settings gains a Background section with the guardian switch and its live status, and on Xiaomi phones a direct link to the MIUI autostart page, plus a link to the app system page where the battery choice lives.",
+          "forceUpdate": false,
+          "revoked": false
+        }
+      },
+      "history": [
+        {
           "versionCode": 9,
           "versionName": "2.2",
           "buildType": "debug",
@@ -55,9 +75,7 @@
           "changelog": "Six new features, all working end to end. Version History now carries full builds, and any build the store holds can be installed from its row, including going back to an older one. Today opens with a digest of what updated this week and what changed. Collections gather the Nova apps on Today and Apps. The Updates screen shows the queue as it runs, with each download's progress. Settings shows your downloaded files and clears them, and a backup of your settings, track choices and app list can be exported to a file and restored on any phone.",
           "forceUpdate": false,
           "revoked": false
-        }
-      },
-      "history": [
+        },
         {
           "versionCode": 8,
           "versionName": "2.1",
@@ -809,6 +827,6 @@
   "signature": {
     "alg": "Ed25519",
     "keyId": "nas-registry-1",
-    "value": "ybeTn7yLYkmnwx9okL4OElGqWZyfVvvGhT4vL30MTdcMw0KzbgS3P7Bg5Md1s2Pzqs0JNaZAVhM6SPKKfNCpCA=="
+    "value": "eyeiLJ0SEnLVcstFrZbyvaexGawxAxu/rfzIc9Zo752W0qe/4/oBRuSR9HDQv92/gsoIvMWNNdB9bWTTwAn1Dg=="
   }
 }

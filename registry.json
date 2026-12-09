@@ -1,6 +1,6 @@
 {
-  "registryVersion": 42,
-  "generatedAt": "2026-12-09T08:08:30Z",
+  "registryVersion": 43,
+  "generatedAt": "2026-12-09T08:18:48Z",
   "publisher": "nova-ci",
   "apps": [
     {
@@ -20,25 +20,45 @@
       "category": "Tools",
       "channel": "stable",
       "latest": {
-        "versionCode": 11,
-        "versionName": "2.4",
+        "versionCode": 12,
+        "versionName": "2.5",
         "buildType": "debug",
-        "apkUrl": "https://github.com/kilomene/NAS/releases/download/v2.4/NAS-2.4.apk",
+        "apkUrl": "https://raw.githubusercontent.com/kilomene/NAS/builds/NAS-2.5.apk",
         "encrypted": false,
         "encryption": null,
         "sizeBytes": 14678844,
-        "sha256": "c16eba14a13d8875110ff2a9587903cb57b58d1687896502bd1c4ddcee9d6bf0",
+        "sha256": "372d10b66c117bbb4703b206bb1d640fed325a1e0aab424b5dd78330ca4b631d",
         "artifactSha256": null,
         "signerCertSha256": "0ccb88b58f479af3aff46b7b51a20c6dc54b933fab9feb7008b23df5c9196eae",
         "minSdk": 26,
-        "publishedAt": "2026-12-03T06:45:20Z",
-        "sourceCommit": "9ac9c93a9db70889b169a5015b8e846b84da8792",
-        "changelog": "Play Store parity. Every download now shows a live progress notification in the shade and on the lock screen with the bar, the percent, the bytes landed and the estimated time left from the real download speed, rolling into verifying and installing on the same notification. A cancel action on the notification stops a download and keeps the partial file for resume. Batch updates now run two at a time, with NAS itself last and alone, for both Update All and the guardian rounds.",
+        "publishedAt": "2026-12-09T08:18:48Z",
+        "sourceCommit": "9229144b1aa0ce94a84352300187c1562c6f30f1",
+        "changelog": "Fix for the crash when updating large encrypted builds. Decryption now streams from file to file in small chunks instead of loading the whole build into memory, so a build of any size updates without running out of memory. If decryption ever hits a memory error again it will fail the update cleanly with a message instead of stopping the store.",
         "forceUpdate": false,
         "revoked": false
       },
       "tracks": {
         "debug": {
+          "versionCode": 12,
+          "versionName": "2.5",
+          "buildType": "debug",
+          "apkUrl": "https://raw.githubusercontent.com/kilomene/NAS/builds/NAS-2.5.apk",
+          "encrypted": false,
+          "encryption": null,
+          "sizeBytes": 14678844,
+          "sha256": "372d10b66c117bbb4703b206bb1d640fed325a1e0aab424b5dd78330ca4b631d",
+          "artifactSha256": null,
+          "signerCertSha256": "0ccb88b58f479af3aff46b7b51a20c6dc54b933fab9feb7008b23df5c9196eae",
+          "minSdk": 26,
+          "publishedAt": "2026-12-09T08:18:48Z",
+          "sourceCommit": "9229144b1aa0ce94a84352300187c1562c6f30f1",
+          "changelog": "Fix for the crash when updating large encrypted builds. Decryption now streams from file to file in small chunks instead of loading the whole build into memory, so a build of any size updates without running out of memory. If decryption ever hits a memory error again it will fail the update cleanly with a message instead of stopping the store.",
+          "forceUpdate": false,
+          "revoked": false
+        }
+      },
+      "history": [
+        {
           "versionCode": 11,
           "versionName": "2.4",
           "buildType": "debug",
@@ -55,9 +75,7 @@
           "changelog": "Play Store parity. Every download now shows a live progress notification in the shade and on the lock screen with the bar, the percent, the bytes landed and the estimated time left from the real download speed, rolling into verifying and installing on the same notification. A cancel action on the notification stops a download and keeps the partial file for resume. Batch updates now run two at a time, with NAS itself last and alone, for both Update All and the guardian rounds.",
           "forceUpdate": false,
           "revoked": false
-        }
-      },
-      "history": [
+        },
         {
           "versionCode": 10,
           "versionName": "2.3",
@@ -864,6 +882,6 @@
   "signature": {
     "alg": "Ed25519",
     "keyId": "nas-registry-1",
-    "value": "swXiO9cE0KGOfZ4GTL+/gBB6QVq/oy8Q1XpSJDv6C4sAm7TBI5P4/PssyzIkakUsNGs5dninIA41IT6mUUFaAw=="
+    "value": "fZ0fyZYtUpZJIQDxx7ekVJMmsWCHmtTIXYsHsEoXeqc5KCwcMcEgeXPCKJQLCr1mfrtBQQ0heU8DbeGtcxcjCA=="
   }
 }

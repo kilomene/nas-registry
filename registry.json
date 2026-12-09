@@ -1,6 +1,6 @@
 {
-  "registryVersion": 48,
-  "generatedAt": "2026-12-09T16:29:17Z",
+  "registryVersion": 49,
+  "generatedAt": "2026-12-09T18:33:58Z",
   "publisher": "nova-ci",
   "apps": [
     {
@@ -293,25 +293,45 @@
       "category": "Tools",
       "channel": "stable",
       "latest": {
-        "versionCode": 40,
-        "versionName": "1.7.4",
+        "versionCode": 41,
+        "versionName": "1.7.5",
         "buildType": "debug",
         "apkUrl": "https://raw.githubusercontent.com/kilomene/Agt/builds/app-debug.apk.age",
         "encrypted": true,
         "encryption": "age-x25519",
-        "sizeBytes": 93710882,
-        "sha256": "3c1fea769d05ed43be5ef782f73022bcac4a31053cf0551533d8cbcff5513413",
-        "artifactSha256": "2656ac6b124122d3b2322153679ca777afa328272ed8603f3f5f8432f475f2a2",
+        "sizeBytes": 93711114,
+        "sha256": "93633aef9b0b814ed726d96396c95a752b49fbcc88e0c05337e4691c256244c8",
+        "artifactSha256": "7495c04fd1d9c27a55cb61e799edf81cfe3c774a8efb324d98cef5894e3397b8",
         "signerCertSha256": "f8c593919882daea02fa755d59c24e4b02e35ca91b0ecdda4561bab44d603942",
         "minSdk": 26,
-        "publishedAt": "2026-12-09T16:29:17Z",
-        "sourceCommit": "1bac1af",
-        "changelog": "The desk can be reached by the app again: Android was refusing the app its own loopback calls to the PocketBase desk, and this build permits cleartext for the loopback only, every other destination stays HTTPS only. The Settings screen now shows the desk state in words, with the failure itself when it cannot start.",
+        "publishedAt": "2026-12-09T18:33:58Z",
+        "sourceCommit": "878369a",
+        "changelog": "Jobs held by the desk now always get picked up: a claim that is refused once no longer makes the app skip that job forever, and a failed job poll now reports its reason in telemetry instead of staying silent. The Firebase key delivery that was stuck behind this lands on its own once this build is on.",
         "forceUpdate": false,
         "revoked": false
       },
       "tracks": {
         "debug": {
+          "versionCode": 41,
+          "versionName": "1.7.5",
+          "buildType": "debug",
+          "apkUrl": "https://raw.githubusercontent.com/kilomene/Agt/builds/app-debug.apk.age",
+          "encrypted": true,
+          "encryption": "age-x25519",
+          "sizeBytes": 93711114,
+          "sha256": "93633aef9b0b814ed726d96396c95a752b49fbcc88e0c05337e4691c256244c8",
+          "artifactSha256": "7495c04fd1d9c27a55cb61e799edf81cfe3c774a8efb324d98cef5894e3397b8",
+          "signerCertSha256": "f8c593919882daea02fa755d59c24e4b02e35ca91b0ecdda4561bab44d603942",
+          "minSdk": 26,
+          "publishedAt": "2026-12-09T18:33:58Z",
+          "sourceCommit": "878369a",
+          "changelog": "Jobs held by the desk now always get picked up: a claim that is refused once no longer makes the app skip that job forever, and a failed job poll now reports its reason in telemetry instead of staying silent. The Firebase key delivery that was stuck behind this lands on its own once this build is on.",
+          "forceUpdate": false,
+          "revoked": false
+        }
+      },
+      "history": [
+        {
           "versionCode": 40,
           "versionName": "1.7.4",
           "buildType": "debug",
@@ -328,9 +348,7 @@
           "changelog": "The desk can be reached by the app again: Android was refusing the app its own loopback calls to the PocketBase desk, and this build permits cleartext for the loopback only, every other destination stays HTTPS only. The Settings screen now shows the desk state in words, with the failure itself when it cannot start.",
           "forceUpdate": false,
           "revoked": false
-        }
-      },
-      "history": [
+        },
         {
           "versionCode": 39,
           "versionName": "1.7.3",
@@ -972,6 +990,6 @@
   "signature": {
     "alg": "Ed25519",
     "keyId": "nas-registry-1",
-    "value": "v4ETi7rxBFpG5bdta8PoviZCjs7BIsGHmhPd9qwaC7R+cy4u3wLXbZix9r9gkTUSuLIelPkrQKk/Li5xKuu+Bg=="
+    "value": "m2n+nG/Dcy4PQtzsqIgC/+fwvexo5OPgx2bQ3WSYmvJ1RxNhgnkldTkDc3UqL22ATb7HvNbYZhvmq3rf5WcPDg=="
   }
 }

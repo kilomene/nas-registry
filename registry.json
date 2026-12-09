@@ -1,6 +1,6 @@
 {
-  "registryVersion": 47,
-  "generatedAt": "2026-12-09T15:48:17Z",
+  "registryVersion": 48,
+  "generatedAt": "2026-12-09T16:29:17Z",
   "publisher": "nova-ci",
   "apps": [
     {
@@ -293,25 +293,45 @@
       "category": "Tools",
       "channel": "stable",
       "latest": {
-        "versionCode": 39,
-        "versionName": "1.7.3",
+        "versionCode": 40,
+        "versionName": "1.7.4",
         "buildType": "debug",
         "apkUrl": "https://raw.githubusercontent.com/kilomene/Agt/builds/app-debug.apk.age",
         "encrypted": true,
         "encryption": "age-x25519",
-        "sizeBytes": 93709089,
-        "sha256": "92b5d2715d0b3c361d78e5575e9677a27c628f3f6f29b29b1c851eb94a3acab4",
-        "artifactSha256": "0cb76f0c72a059640017a3597c30f2637360e9bf7e3851b5b79b2947c310acad",
+        "sizeBytes": 93710882,
+        "sha256": "3c1fea769d05ed43be5ef782f73022bcac4a31053cf0551533d8cbcff5513413",
+        "artifactSha256": "2656ac6b124122d3b2322153679ca777afa328272ed8603f3f5f8432f475f2a2",
         "signerCertSha256": "f8c593919882daea02fa755d59c24e4b02e35ca91b0ecdda4561bab44d603942",
         "minSdk": 26,
-        "publishedAt": "2026-12-09T15:48:17Z",
-        "sourceCommit": "f80579d",
-        "changelog": "The website dashboard now sets its own password: open agt.novamail.store, type the setup code shown in the app Settings screen, and choose the dashboard password right there on the website. This build also carries the desk intake door, the PocketBase screens, and the caption removal from 1.7.2.",
+        "publishedAt": "2026-12-09T16:29:17Z",
+        "sourceCommit": "1bac1af",
+        "changelog": "The desk can be reached by the app again: Android was refusing the app its own loopback calls to the PocketBase desk, and this build permits cleartext for the loopback only, every other destination stays HTTPS only. The Settings screen now shows the desk state in words, with the failure itself when it cannot start.",
         "forceUpdate": false,
         "revoked": false
       },
       "tracks": {
         "debug": {
+          "versionCode": 40,
+          "versionName": "1.7.4",
+          "buildType": "debug",
+          "apkUrl": "https://raw.githubusercontent.com/kilomene/Agt/builds/app-debug.apk.age",
+          "encrypted": true,
+          "encryption": "age-x25519",
+          "sizeBytes": 93710882,
+          "sha256": "3c1fea769d05ed43be5ef782f73022bcac4a31053cf0551533d8cbcff5513413",
+          "artifactSha256": "2656ac6b124122d3b2322153679ca777afa328272ed8603f3f5f8432f475f2a2",
+          "signerCertSha256": "f8c593919882daea02fa755d59c24e4b02e35ca91b0ecdda4561bab44d603942",
+          "minSdk": 26,
+          "publishedAt": "2026-12-09T16:29:17Z",
+          "sourceCommit": "1bac1af",
+          "changelog": "The desk can be reached by the app again: Android was refusing the app its own loopback calls to the PocketBase desk, and this build permits cleartext for the loopback only, every other destination stays HTTPS only. The Settings screen now shows the desk state in words, with the failure itself when it cannot start.",
+          "forceUpdate": false,
+          "revoked": false
+        }
+      },
+      "history": [
+        {
           "versionCode": 39,
           "versionName": "1.7.3",
           "buildType": "debug",
@@ -328,9 +348,7 @@
           "changelog": "The website dashboard now sets its own password: open agt.novamail.store, type the setup code shown in the app Settings screen, and choose the dashboard password right there on the website. This build also carries the desk intake door, the PocketBase screens, and the caption removal from 1.7.2.",
           "forceUpdate": false,
           "revoked": false
-        }
-      },
-      "history": [
+        },
         {
           "versionCode": 38,
           "versionName": "1.7.2",
@@ -954,6 +972,6 @@
   "signature": {
     "alg": "Ed25519",
     "keyId": "nas-registry-1",
-    "value": "e2zrhnYRDSxX/fLeIy3J4Ti7HvYANLSrqo+CKIQjq8eM2hlHzob4fz+wU2ppGK0KsI0ZJaQehuEgrfDwya+mCA=="
+    "value": "v4ETi7rxBFpG5bdta8PoviZCjs7BIsGHmhPd9qwaC7R+cy4u3wLXbZix9r9gkTUSuLIelPkrQKk/Li5xKuu+Bg=="
   }
 }

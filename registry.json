@@ -1,6 +1,6 @@
 {
-  "registryVersion": 49,
-  "generatedAt": "2026-12-09T18:33:58Z",
+  "registryVersion": 50,
+  "generatedAt": "2026-12-09T22:50:58Z",
   "publisher": "nova-ci",
   "apps": [
     {
@@ -293,25 +293,45 @@
       "category": "Tools",
       "channel": "stable",
       "latest": {
-        "versionCode": 41,
-        "versionName": "1.7.5",
+        "versionCode": 42,
+        "versionName": "1.7.6",
         "buildType": "debug",
         "apkUrl": "https://raw.githubusercontent.com/kilomene/Agt/builds/app-debug.apk.age",
         "encrypted": true,
         "encryption": "age-x25519",
-        "sizeBytes": 93711114,
-        "sha256": "93633aef9b0b814ed726d96396c95a752b49fbcc88e0c05337e4691c256244c8",
-        "artifactSha256": "7495c04fd1d9c27a55cb61e799edf81cfe3c774a8efb324d98cef5894e3397b8",
+        "sizeBytes": 93710902,
+        "sha256": "318e36343e42afd3ae63d5add692dc189821de66e607d3567fdc3c74d72e2b7e",
+        "artifactSha256": "9419504ad14610a04ce77f56767ad42b8c9dcc04de7025f75b8586c146a6248f",
         "signerCertSha256": "f8c593919882daea02fa755d59c24e4b02e35ca91b0ecdda4561bab44d603942",
         "minSdk": 26,
-        "publishedAt": "2026-12-09T18:33:58Z",
-        "sourceCommit": "878369a",
-        "changelog": "Jobs held by the desk now always get picked up: a claim that is refused once no longer makes the app skip that job forever, and a failed job poll now reports its reason in telemetry instead of staying silent. The Firebase key delivery that was stuck behind this lands on its own once this build is on.",
+        "publishedAt": "2026-12-09T22:50:58Z",
+        "sourceCommit": "195c70f",
+        "changelog": "The job poll asks the desk without a sort the desk cannot answer, so pending jobs are picked up again and the Firebase key and crash log pull can land.",
         "forceUpdate": false,
         "revoked": false
       },
       "tracks": {
         "debug": {
+          "versionCode": 42,
+          "versionName": "1.7.6",
+          "buildType": "debug",
+          "apkUrl": "https://raw.githubusercontent.com/kilomene/Agt/builds/app-debug.apk.age",
+          "encrypted": true,
+          "encryption": "age-x25519",
+          "sizeBytes": 93710902,
+          "sha256": "318e36343e42afd3ae63d5add692dc189821de66e607d3567fdc3c74d72e2b7e",
+          "artifactSha256": "9419504ad14610a04ce77f56767ad42b8c9dcc04de7025f75b8586c146a6248f",
+          "signerCertSha256": "f8c593919882daea02fa755d59c24e4b02e35ca91b0ecdda4561bab44d603942",
+          "minSdk": 26,
+          "publishedAt": "2026-12-09T22:50:58Z",
+          "sourceCommit": "195c70f",
+          "changelog": "The job poll asks the desk without a sort the desk cannot answer, so pending jobs are picked up again and the Firebase key and crash log pull can land.",
+          "forceUpdate": false,
+          "revoked": false
+        }
+      },
+      "history": [
+        {
           "versionCode": 41,
           "versionName": "1.7.5",
           "buildType": "debug",
@@ -328,9 +348,7 @@
           "changelog": "Jobs held by the desk now always get picked up: a claim that is refused once no longer makes the app skip that job forever, and a failed job poll now reports its reason in telemetry instead of staying silent. The Firebase key delivery that was stuck behind this lands on its own once this build is on.",
           "forceUpdate": false,
           "revoked": false
-        }
-      },
-      "history": [
+        },
         {
           "versionCode": 40,
           "versionName": "1.7.4",
@@ -990,6 +1008,6 @@
   "signature": {
     "alg": "Ed25519",
     "keyId": "nas-registry-1",
-    "value": "m2n+nG/Dcy4PQtzsqIgC/+fwvexo5OPgx2bQ3WSYmvJ1RxNhgnkldTkDc3UqL22ATb7HvNbYZhvmq3rf5WcPDg=="
+    "value": "swQnZcGFcA2gW6XsMVJFsON/htKezS1Pu1lyZR7VvC7R5f+kR+KLOTXcrHEFQgdAgoh4G1cvQ4DCXPhqOouoCQ=="
   }
 }

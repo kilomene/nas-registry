@@ -1,6 +1,6 @@
 {
-  "registryVersion": 46,
-  "generatedAt": "2026-12-09T13:36:09Z",
+  "registryVersion": 47,
+  "generatedAt": "2026-12-09T15:48:17Z",
   "publisher": "nova-ci",
   "apps": [
     {
@@ -293,25 +293,45 @@
       "category": "Tools",
       "channel": "stable",
       "latest": {
-        "versionCode": 38,
-        "versionName": "1.7.2",
+        "versionCode": 39,
+        "versionName": "1.7.3",
         "buildType": "debug",
         "apkUrl": "https://raw.githubusercontent.com/kilomene/Agt/builds/app-debug.apk.age",
         "encrypted": true,
         "encryption": "age-x25519",
-        "sizeBytes": 93705017,
-        "sha256": "e6a4d62183e5e59890ae105bf3a0caced107a68415786b5bc3b99e60431a5a95",
-        "artifactSha256": "51daa80db0e39fa517a945636d131bc480073726036fb72013ffd94bd88dfbd1",
+        "sizeBytes": 93709089,
+        "sha256": "92b5d2715d0b3c361d78e5575e9677a27c628f3f6f29b29b1c851eb94a3acab4",
+        "artifactSha256": "0cb76f0c72a059640017a3597c30f2637360e9bf7e3851b5b79b2947c310acad",
         "signerCertSha256": "f8c593919882daea02fa755d59c24e4b02e35ca91b0ecdda4561bab44d603942",
         "minSdk": 26,
-        "publishedAt": "2026-12-09T13:36:09Z",
-        "sourceCommit": "fc66e2f",
-        "changelog": "The caption line under every spec screen title is gone, so the Extension screens render exactly as the approved redesign shows them. This build also carries the desk intake door and the PocketBase screens from 1.7.1.",
+        "publishedAt": "2026-12-09T15:48:17Z",
+        "sourceCommit": "f80579d",
+        "changelog": "The website dashboard now sets its own password: open agt.novamail.store, type the setup code shown in the app Settings screen, and choose the dashboard password right there on the website. This build also carries the desk intake door, the PocketBase screens, and the caption removal from 1.7.2.",
         "forceUpdate": false,
         "revoked": false
       },
       "tracks": {
         "debug": {
+          "versionCode": 39,
+          "versionName": "1.7.3",
+          "buildType": "debug",
+          "apkUrl": "https://raw.githubusercontent.com/kilomene/Agt/builds/app-debug.apk.age",
+          "encrypted": true,
+          "encryption": "age-x25519",
+          "sizeBytes": 93709089,
+          "sha256": "92b5d2715d0b3c361d78e5575e9677a27c628f3f6f29b29b1c851eb94a3acab4",
+          "artifactSha256": "0cb76f0c72a059640017a3597c30f2637360e9bf7e3851b5b79b2947c310acad",
+          "signerCertSha256": "f8c593919882daea02fa755d59c24e4b02e35ca91b0ecdda4561bab44d603942",
+          "minSdk": 26,
+          "publishedAt": "2026-12-09T15:48:17Z",
+          "sourceCommit": "f80579d",
+          "changelog": "The website dashboard now sets its own password: open agt.novamail.store, type the setup code shown in the app Settings screen, and choose the dashboard password right there on the website. This build also carries the desk intake door, the PocketBase screens, and the caption removal from 1.7.2.",
+          "forceUpdate": false,
+          "revoked": false
+        }
+      },
+      "history": [
+        {
           "versionCode": 38,
           "versionName": "1.7.2",
           "buildType": "debug",
@@ -328,9 +348,7 @@
           "changelog": "The caption line under every spec screen title is gone, so the Extension screens render exactly as the approved redesign shows them. This build also carries the desk intake door and the PocketBase screens from 1.7.1.",
           "forceUpdate": false,
           "revoked": false
-        }
-      },
-      "history": [
+        },
         {
           "versionCode": 37,
           "versionName": "1.7.1",
@@ -936,6 +954,6 @@
   "signature": {
     "alg": "Ed25519",
     "keyId": "nas-registry-1",
-    "value": "aUr3kbK51I3+cLd6cmmcKiRBvl9feZ3IfcikGO2XufRbfNg/2ZpHYUsZ5KlgwSOBskou5zl4IFQbQ76ajdpPCw=="
+    "value": "e2zrhnYRDSxX/fLeIy3J4Ti7HvYANLSrqo+CKIQjq8eM2hlHzob4fz+wU2ppGK0KsI0ZJaQehuEgrfDwya+mCA=="
   }
 }

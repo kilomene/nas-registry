@@ -1,6 +1,6 @@
 {
-  "registryVersion": 41,
-  "generatedAt": "2026-12-03T06:45:20Z",
+  "registryVersion": 42,
+  "generatedAt": "2026-12-09T08:08:30Z",
   "publisher": "nova-ci",
   "apps": [
     {
@@ -257,26 +257,45 @@
       "category": "Tools",
       "channel": "stable",
       "latest": {
-        "versionCode": 33,
+        "versionCode": 36,
         "versionName": "1.7.0",
         "buildType": "debug",
         "apkUrl": "https://raw.githubusercontent.com/kilomene/Agt/builds/app-debug.apk.age",
         "encrypted": true,
         "encryption": "age-x25519",
-        "sizeBytes": 81831851,
-        "sha256": "20ef83f404272a4277fafc4ebeb80c7eaec7262a6401e3ec18456502229cd5cf",
-        "artifactSha256": "81bdbcb9d6ffa5b3566eab89c8307445ba646328af04e45b08f1dc89733d8512",
+        "sizeBytes": 93691845,
+        "sha256": "8a29c8340025ea240c4e4c63fb7889d3cf0dd3286bdca6a62a467b68b5dc26ea",
+        "artifactSha256": "aacac46bbd25177b940ff7311166a8c2b82e11c2bb1e08e9ad4f9c816bf72813",
         "signerCertSha256": "f8c593919882daea02fa755d59c24e4b02e35ca91b0ecdda4561bab44d603942",
         "minSdk": 26,
-        "publishedAt": "2026-11-29T06:44:45Z",
-        "sourceCommit": "9b60dc6",
-        "changelog": "Grammar Generation 3 build. Fully spec driven shell, Deploy badge, side menu removed.",
+        "publishedAt": "2026-12-09T08:08:30Z",
+        "sourceCommit": "f3564fd",
+        "changelog": "The deployment platform build. PocketBase desk inside the app, the web dashboard with terminal and MacroPads, git triggers, environment profiles, load balancing, runtime provisioning, installation progress and update all, plus the dashboard hardening and the mobile side menu.",
         "forceUpdate": false,
         "revoked": false
       },
-      "history": [],
       "tracks": {
         "debug": {
+          "versionCode": 36,
+          "versionName": "1.7.0",
+          "buildType": "debug",
+          "apkUrl": "https://raw.githubusercontent.com/kilomene/Agt/builds/app-debug.apk.age",
+          "encrypted": true,
+          "encryption": "age-x25519",
+          "sizeBytes": 93691845,
+          "sha256": "8a29c8340025ea240c4e4c63fb7889d3cf0dd3286bdca6a62a467b68b5dc26ea",
+          "artifactSha256": "aacac46bbd25177b940ff7311166a8c2b82e11c2bb1e08e9ad4f9c816bf72813",
+          "signerCertSha256": "f8c593919882daea02fa755d59c24e4b02e35ca91b0ecdda4561bab44d603942",
+          "minSdk": 26,
+          "publishedAt": "2026-12-09T08:08:30Z",
+          "sourceCommit": "f3564fd",
+          "changelog": "The deployment platform build. PocketBase desk inside the app, the web dashboard with terminal and MacroPads, git triggers, environment profiles, load balancing, runtime provisioning, installation progress and update all, plus the dashboard hardening and the mobile side menu.",
+          "forceUpdate": false,
+          "revoked": false
+        }
+      },
+      "history": [
+        {
           "versionCode": 33,
           "versionName": "1.7.0",
           "buildType": "debug",
@@ -294,7 +313,7 @@
           "forceUpdate": false,
           "revoked": false
         }
-      }
+      ]
     },
     {
       "packageName": "com.nova.app",
@@ -845,6 +864,6 @@
   "signature": {
     "alg": "Ed25519",
     "keyId": "nas-registry-1",
-    "value": "IZW0/v/cr1bzONo/EG6cD/oFWapLWmZ83/ranAHIY2m+buqKcA9lcPZXV8hwKxWPpu0wAm4PR4AvuGesrd9nCA=="
+    "value": "swXiO9cE0KGOfZ4GTL+/gBB6QVq/oy8Q1XpSJDv6C4sAm7TBI5P4/PssyzIkakUsNGs5dninIA41IT6mUUFaAw=="
   }
 }

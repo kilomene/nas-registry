@@ -1,6 +1,6 @@
 {
-  "registryVersion": 43,
-  "generatedAt": "2026-12-09T08:18:48Z",
+  "registryVersion": 44,
+  "generatedAt": "2026-12-09T08:41:15Z",
   "publisher": "nova-ci",
   "apps": [
     {
@@ -20,25 +20,45 @@
       "category": "Tools",
       "channel": "stable",
       "latest": {
-        "versionCode": 12,
-        "versionName": "2.5",
+        "versionCode": 13,
+        "versionName": "2.6",
         "buildType": "debug",
-        "apkUrl": "https://raw.githubusercontent.com/kilomene/NAS/builds/NAS-2.5.apk",
+        "apkUrl": "https://raw.githubusercontent.com/kilomene/NAS/builds/NAS-2.6.apk",
         "encrypted": false,
         "encryption": null,
-        "sizeBytes": 14678844,
-        "sha256": "372d10b66c117bbb4703b206bb1d640fed325a1e0aab424b5dd78330ca4b631d",
+        "sizeBytes": 14695228,
+        "sha256": "45fd2a0ae30dfbe68749d00ba7f921bd8b497620cd2a023c0af5732be2e5943d",
         "artifactSha256": null,
         "signerCertSha256": "0ccb88b58f479af3aff46b7b51a20c6dc54b933fab9feb7008b23df5c9196eae",
         "minSdk": 26,
-        "publishedAt": "2026-12-09T08:18:48Z",
-        "sourceCommit": "9229144b1aa0ce94a84352300187c1562c6f30f1",
-        "changelog": "Fix for the crash when updating large encrypted builds. Decryption now streams from file to file in small chunks instead of loading the whole build into memory, so a build of any size updates without running out of memory. If decryption ever hits a memory error again it will fail the update cleanly with a message instead of stopping the store.",
+        "publishedAt": "2026-12-09T08:41:15Z",
+        "sourceCommit": "f239eb8f558e",
+        "changelog": "This build fixes encrypted updates at the root. The decryption now matches the real age file format, opening the payload the way the format defines it and reading the key material the way age writes it. Before this build, encrypted updates such as AGT could download fully and then stop at decryption. The corrected code was proven here against your actual AGT build, decrypted end to end with a matching fingerprint, and the store test suite now carries a file produced by the age tool itself so this cannot drift again.",
         "forceUpdate": false,
         "revoked": false
       },
       "tracks": {
         "debug": {
+          "versionCode": 13,
+          "versionName": "2.6",
+          "buildType": "debug",
+          "apkUrl": "https://raw.githubusercontent.com/kilomene/NAS/builds/NAS-2.6.apk",
+          "encrypted": false,
+          "encryption": null,
+          "sizeBytes": 14695228,
+          "sha256": "45fd2a0ae30dfbe68749d00ba7f921bd8b497620cd2a023c0af5732be2e5943d",
+          "artifactSha256": null,
+          "signerCertSha256": "0ccb88b58f479af3aff46b7b51a20c6dc54b933fab9feb7008b23df5c9196eae",
+          "minSdk": 26,
+          "publishedAt": "2026-12-09T08:41:15Z",
+          "sourceCommit": "f239eb8f558e",
+          "changelog": "This build fixes encrypted updates at the root. The decryption now matches the real age file format, opening the payload the way the format defines it and reading the key material the way age writes it. Before this build, encrypted updates such as AGT could download fully and then stop at decryption. The corrected code was proven here against your actual AGT build, decrypted end to end with a matching fingerprint, and the store test suite now carries a file produced by the age tool itself so this cannot drift again.",
+          "forceUpdate": false,
+          "revoked": false
+        }
+      },
+      "history": [
+        {
           "versionCode": 12,
           "versionName": "2.5",
           "buildType": "debug",
@@ -55,9 +75,7 @@
           "changelog": "Fix for the crash when updating large encrypted builds. Decryption now streams from file to file in small chunks instead of loading the whole build into memory, so a build of any size updates without running out of memory. If decryption ever hits a memory error again it will fail the update cleanly with a message instead of stopping the store.",
           "forceUpdate": false,
           "revoked": false
-        }
-      },
-      "history": [
+        },
         {
           "versionCode": 11,
           "versionName": "2.4",
@@ -882,6 +900,6 @@
   "signature": {
     "alg": "Ed25519",
     "keyId": "nas-registry-1",
-    "value": "fZ0fyZYtUpZJIQDxx7ekVJMmsWCHmtTIXYsHsEoXeqc5KCwcMcEgeXPCKJQLCr1mfrtBQQ0heU8DbeGtcxcjCA=="
+    "value": "Q1gL1hkgsZgA56PxU25J1ZJXnXOKvAI0vcYAuyj3mEQZGbzv7jXeOGtm+B1cLNXBAe44cbPYvTjuiQIxTtrDCg=="
   }
 }

@@ -1,6 +1,6 @@
 {
-  "registryVersion": 44,
-  "generatedAt": "2026-12-09T08:41:15Z",
+  "registryVersion": 45,
+  "generatedAt": "2026-12-09T13:06:59Z",
   "publisher": "nova-ci",
   "apps": [
     {
@@ -293,25 +293,45 @@
       "category": "Tools",
       "channel": "stable",
       "latest": {
-        "versionCode": 36,
-        "versionName": "1.7.0",
+        "versionCode": 37,
+        "versionName": "1.7.1",
         "buildType": "debug",
         "apkUrl": "https://raw.githubusercontent.com/kilomene/Agt/builds/app-debug.apk.age",
         "encrypted": true,
         "encryption": "age-x25519",
-        "sizeBytes": 93691845,
-        "sha256": "8a29c8340025ea240c4e4c63fb7889d3cf0dd3286bdca6a62a467b68b5dc26ea",
-        "artifactSha256": "aacac46bbd25177b940ff7311166a8c2b82e11c2bb1e08e9ad4f9c816bf72813",
+        "sizeBytes": 93704905,
+        "sha256": "cf28d02cefebf05a76a95b25bb64dc782324d4553dc1490efff538fb7a690abd",
+        "artifactSha256": "665657947268a537b951e21a69783c9b7c50b7e3c4a6e7bfe374778ed48197f4",
         "signerCertSha256": "f8c593919882daea02fa755d59c24e4b02e35ca91b0ecdda4561bab44d603942",
         "minSdk": 26,
-        "publishedAt": "2026-12-09T08:08:30Z",
-        "sourceCommit": "f3564fd",
-        "changelog": "The deployment platform build. PocketBase desk inside the app, the web dashboard with terminal and MacroPads, git triggers, environment profiles, load balancing, runtime provisioning, installation progress and update all, plus the dashboard hardening and the mobile side menu.",
+        "publishedAt": "2026-12-09T13:06:59Z",
+        "sourceCommit": "1a04b10",
+        "changelog": "The desk intake door: signed jobs and specs now reach the PocketBase desk inside the app through the tunnel, and signed reads bring job results and the phone report back. Host, Agent and Settings screens name PocketBase, and the Host live count reads the desk itself.",
         "forceUpdate": false,
         "revoked": false
       },
       "tracks": {
         "debug": {
+          "versionCode": 37,
+          "versionName": "1.7.1",
+          "buildType": "debug",
+          "apkUrl": "https://raw.githubusercontent.com/kilomene/Agt/builds/app-debug.apk.age",
+          "encrypted": true,
+          "encryption": "age-x25519",
+          "sizeBytes": 93704905,
+          "sha256": "cf28d02cefebf05a76a95b25bb64dc782324d4553dc1490efff538fb7a690abd",
+          "artifactSha256": "665657947268a537b951e21a69783c9b7c50b7e3c4a6e7bfe374778ed48197f4",
+          "signerCertSha256": "f8c593919882daea02fa755d59c24e4b02e35ca91b0ecdda4561bab44d603942",
+          "minSdk": 26,
+          "publishedAt": "2026-12-09T13:06:59Z",
+          "sourceCommit": "1a04b10",
+          "changelog": "The desk intake door: signed jobs and specs now reach the PocketBase desk inside the app through the tunnel, and signed reads bring job results and the phone report back. Host, Agent and Settings screens name PocketBase, and the Host live count reads the desk itself.",
+          "forceUpdate": false,
+          "revoked": false
+        }
+      },
+      "history": [
+        {
           "versionCode": 36,
           "versionName": "1.7.0",
           "buildType": "debug",
@@ -328,9 +348,7 @@
           "changelog": "The deployment platform build. PocketBase desk inside the app, the web dashboard with terminal and MacroPads, git triggers, environment profiles, load balancing, runtime provisioning, installation progress and update all, plus the dashboard hardening and the mobile side menu.",
           "forceUpdate": false,
           "revoked": false
-        }
-      },
-      "history": [
+        },
         {
           "versionCode": 33,
           "versionName": "1.7.0",
@@ -900,6 +918,6 @@
   "signature": {
     "alg": "Ed25519",
     "keyId": "nas-registry-1",
-    "value": "Q1gL1hkgsZgA56PxU25J1ZJXnXOKvAI0vcYAuyj3mEQZGbzv7jXeOGtm+B1cLNXBAe44cbPYvTjuiQIxTtrDCg=="
+    "value": "9+Px4yZ0XfePIevFPK7TAtq8zm3XVnuGHU3SppGrRrDYRMO5uGceaEeSCcR3KhXljDS7Gq4vwDkpJob1S6lHCA=="
   }
 }

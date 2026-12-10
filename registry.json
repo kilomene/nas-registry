@@ -1,6 +1,6 @@
 {
-  "registryVersion": 53,
-  "generatedAt": "2026-12-10T13:03:37Z",
+  "registryVersion": 54,
+  "generatedAt": "2026-12-10T14:48:12Z",
   "publisher": "nova-ci",
   "apps": [
     {
@@ -293,25 +293,45 @@
       "category": "Tools",
       "channel": "stable",
       "latest": {
-        "versionCode": 45,
-        "versionName": "1.7.9",
+        "versionCode": 46,
+        "versionName": "1.7.10",
         "buildType": "debug",
         "apkUrl": "https://raw.githubusercontent.com/kilomene/Agt/builds/app-debug.apk.age",
         "encrypted": true,
         "encryption": "age-x25519",
-        "sizeBytes": 93769550,
-        "sha256": "18d3508837f79540cd7097dc1878f035d6fb3eb1b6232fafb0791835d407c870",
-        "artifactSha256": "c27ffbac4905e03a7d417631a10e2be435748e30cb00e08aee614b556460fef6",
+        "sizeBytes": 93771314,
+        "sha256": "0177ba05bd47d5dcf5bf27ac660b37e280106aea75450b9cd1a0bcfed4c8b526",
+        "artifactSha256": "f116d5cfc2300011e5054c1c4e13ef07f6b818e2660308bea9ea23691a3e8fdf",
         "signerCertSha256": "f8c593919882daea02fa755d59c24e4b02e35ca91b0ecdda4561bab44d603942",
         "minSdk": 26,
-        "publishedAt": "2026-12-10T13:03:37Z",
-        "sourceCommit": "7f3a919",
-        "changelog": "The Extension section now draws the approved design exactly. Search fields sit as one quiet box with the hint inside, status words carry their colors, storage shows boxed tiles and folders open into their own screen, and the dashboard Storage crash fix is carried forward.",
+        "publishedAt": "2026-12-10T14:48:12Z",
+        "sourceCommit": "ef8cd81",
+        "changelog": "Dashboard sign in now works from every browser, so the dashboard serves both the owner and Phoenix as designed. Overview charts draw bigger with area fill and grid lines, and registry card text is capped to the approved design so long descriptions no longer flood the screen.",
         "forceUpdate": false,
         "revoked": false
       },
       "tracks": {
         "debug": {
+          "versionCode": 46,
+          "versionName": "1.7.10",
+          "buildType": "debug",
+          "apkUrl": "https://raw.githubusercontent.com/kilomene/Agt/builds/app-debug.apk.age",
+          "encrypted": true,
+          "encryption": "age-x25519",
+          "sizeBytes": 93771314,
+          "sha256": "0177ba05bd47d5dcf5bf27ac660b37e280106aea75450b9cd1a0bcfed4c8b526",
+          "artifactSha256": "f116d5cfc2300011e5054c1c4e13ef07f6b818e2660308bea9ea23691a3e8fdf",
+          "signerCertSha256": "f8c593919882daea02fa755d59c24e4b02e35ca91b0ecdda4561bab44d603942",
+          "minSdk": 26,
+          "publishedAt": "2026-12-10T14:48:12Z",
+          "sourceCommit": "ef8cd81",
+          "changelog": "Dashboard sign in now works from every browser, so the dashboard serves both the owner and Phoenix as designed. Overview charts draw bigger with area fill and grid lines, and registry card text is capped to the approved design so long descriptions no longer flood the screen.",
+          "forceUpdate": false,
+          "revoked": false
+        }
+      },
+      "history": [
+        {
           "versionCode": 45,
           "versionName": "1.7.9",
           "buildType": "debug",
@@ -328,9 +348,7 @@
           "changelog": "The Extension section now draws the approved design exactly. Search fields sit as one quiet box with the hint inside, status words carry their colors, storage shows boxed tiles and folders open into their own screen, and the dashboard Storage crash fix is carried forward.",
           "forceUpdate": false,
           "revoked": false
-        }
-      },
-      "history": [
+        },
         {
           "versionCode": 44,
           "versionName": "1.7.8",
@@ -1062,6 +1080,6 @@
   "signature": {
     "alg": "Ed25519",
     "keyId": "nas-registry-1",
-    "value": "zBi0OrQ4IA3x4VxT/E6tdY8DsDJhhVgZ8861ZLESC1V6EXJ+lXn3wWyO8/kmu3+72V4jmrySFijc/56eeaT0BA=="
+    "value": "7WbZ5iN6vgnqSTSiG76S49GAx3qKT4ihCcT8mFBrLb1Fepg7ZgHZA8s8Gdlh0FZZ9yKNCyEYEs/JsC3X3adTAA=="
   }
 }

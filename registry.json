@@ -1,6 +1,6 @@
 {
-  "registryVersion": 52,
-  "generatedAt": "2026-12-10T10:25:30Z",
+  "registryVersion": 53,
+  "generatedAt": "2026-12-10T13:03:37Z",
   "publisher": "nova-ci",
   "apps": [
     {
@@ -293,25 +293,45 @@
       "category": "Tools",
       "channel": "stable",
       "latest": {
-        "versionCode": 44,
-        "versionName": "1.7.8",
+        "versionCode": 45,
+        "versionName": "1.7.9",
         "buildType": "debug",
         "apkUrl": "https://raw.githubusercontent.com/kilomene/Agt/builds/app-debug.apk.age",
         "encrypted": true,
         "encryption": "age-x25519",
-        "sizeBytes": 93730070,
-        "sha256": "b86f198416a3bb99e7cf2a543a54571d2260ed045c299aeb5b3daaee2fdcd5da",
-        "artifactSha256": "88ca949b842279aa78f3d43573ad3a2a47dbdd5dc0b017c16177737afcc96594",
+        "sizeBytes": 93769550,
+        "sha256": "18d3508837f79540cd7097dc1878f035d6fb3eb1b6232fafb0791835d407c870",
+        "artifactSha256": "c27ffbac4905e03a7d417631a10e2be435748e30cb00e08aee614b556460fef6",
         "signerCertSha256": "f8c593919882daea02fa755d59c24e4b02e35ca91b0ecdda4561bab44d603942",
         "minSdk": 26,
-        "publishedAt": "2026-12-10T10:25:30Z",
-        "sourceCommit": "4868677",
-        "changelog": "The dashboard Storage crash is fixed at the source. Storage roots now come from the provider instead of the section calling itself until the stack overflowed, so opening Storage no longer kills the app.",
+        "publishedAt": "2026-12-10T13:03:37Z",
+        "sourceCommit": "7f3a919",
+        "changelog": "The Extension section now draws the approved design exactly. Search fields sit as one quiet box with the hint inside, status words carry their colors, storage shows boxed tiles and folders open into their own screen, and the dashboard Storage crash fix is carried forward.",
         "forceUpdate": false,
         "revoked": false
       },
       "tracks": {
         "debug": {
+          "versionCode": 45,
+          "versionName": "1.7.9",
+          "buildType": "debug",
+          "apkUrl": "https://raw.githubusercontent.com/kilomene/Agt/builds/app-debug.apk.age",
+          "encrypted": true,
+          "encryption": "age-x25519",
+          "sizeBytes": 93769550,
+          "sha256": "18d3508837f79540cd7097dc1878f035d6fb3eb1b6232fafb0791835d407c870",
+          "artifactSha256": "c27ffbac4905e03a7d417631a10e2be435748e30cb00e08aee614b556460fef6",
+          "signerCertSha256": "f8c593919882daea02fa755d59c24e4b02e35ca91b0ecdda4561bab44d603942",
+          "minSdk": 26,
+          "publishedAt": "2026-12-10T13:03:37Z",
+          "sourceCommit": "7f3a919",
+          "changelog": "The Extension section now draws the approved design exactly. Search fields sit as one quiet box with the hint inside, status words carry their colors, storage shows boxed tiles and folders open into their own screen, and the dashboard Storage crash fix is carried forward.",
+          "forceUpdate": false,
+          "revoked": false
+        }
+      },
+      "history": [
+        {
           "versionCode": 44,
           "versionName": "1.7.8",
           "buildType": "debug",
@@ -328,9 +348,7 @@
           "changelog": "The dashboard Storage crash is fixed at the source. Storage roots now come from the provider instead of the section calling itself until the stack overflowed, so opening Storage no longer kills the app.",
           "forceUpdate": false,
           "revoked": false
-        }
-      },
-      "history": [
+        },
         {
           "versionCode": 43,
           "versionName": "1.7.7",
@@ -1044,6 +1062,6 @@
   "signature": {
     "alg": "Ed25519",
     "keyId": "nas-registry-1",
-    "value": "rTzKX16qXuHXEpv0qSZoGootPOxHp78VkTrvFcq6VauvUaJ421xpBGv+rX5ObDvdS4yRXd2aGUYRdqAQ3I6gCw=="
+    "value": "zBi0OrQ4IA3x4VxT/E6tdY8DsDJhhVgZ8861ZLESC1V6EXJ+lXn3wWyO8/kmu3+72V4jmrySFijc/56eeaT0BA=="
   }
 }

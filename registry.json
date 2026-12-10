@@ -1,6 +1,6 @@
 {
-  "registryVersion": 54,
-  "generatedAt": "2026-12-10T14:48:12Z",
+  "registryVersion": 55,
+  "generatedAt": "2026-12-10T19:09:49Z",
   "publisher": "nova-ci",
   "apps": [
     {
@@ -293,25 +293,45 @@
       "category": "Tools",
       "channel": "stable",
       "latest": {
-        "versionCode": 46,
-        "versionName": "1.7.10",
+        "versionCode": 47,
+        "versionName": "1.7.11",
         "buildType": "debug",
         "apkUrl": "https://raw.githubusercontent.com/kilomene/Agt/builds/app-debug.apk.age",
         "encrypted": true,
         "encryption": "age-x25519",
-        "sizeBytes": 93771314,
-        "sha256": "0177ba05bd47d5dcf5bf27ac660b37e280106aea75450b9cd1a0bcfed4c8b526",
-        "artifactSha256": "f116d5cfc2300011e5054c1c4e13ef07f6b818e2660308bea9ea23691a3e8fdf",
+        "sizeBytes": 93778890,
+        "sha256": "a2f7a1ef122146fb116afc6b9043046652589b024012ae333cd42e20c21b9c5b",
+        "artifactSha256": "05f7309da1bd2da15a6b685b09425275abc915f42e62bbc66e3a83b3d51c88a5",
         "signerCertSha256": "f8c593919882daea02fa755d59c24e4b02e35ca91b0ecdda4561bab44d603942",
         "minSdk": 26,
-        "publishedAt": "2026-12-10T14:48:12Z",
-        "sourceCommit": "ef8cd81",
-        "changelog": "Dashboard sign in now works from every browser, so the dashboard serves both the owner and Phoenix as designed. Overview charts draw bigger with area fill and grid lines, and registry card text is capped to the approved design so long descriptions no longer flood the screen.",
+        "publishedAt": "2026-12-10T19:09:49Z",
+        "sourceCommit": "294ee74f",
+        "changelog": "Screen off CPU use is cut hard so the system killer fires far less often. The tunnel now tells the truth about its state and recovers in seconds, with its log kept on the phone. Overview CPU and network charts always draw, even on the first paint after a restart. After any kill the dashboard and tunnel start first, so the origin answers again while deployments restore behind it.",
         "forceUpdate": false,
         "revoked": false
       },
       "tracks": {
         "debug": {
+          "versionCode": 47,
+          "versionName": "1.7.11",
+          "buildType": "debug",
+          "apkUrl": "https://raw.githubusercontent.com/kilomene/Agt/builds/app-debug.apk.age",
+          "encrypted": true,
+          "encryption": "age-x25519",
+          "sizeBytes": 93778890,
+          "sha256": "a2f7a1ef122146fb116afc6b9043046652589b024012ae333cd42e20c21b9c5b",
+          "artifactSha256": "05f7309da1bd2da15a6b685b09425275abc915f42e62bbc66e3a83b3d51c88a5",
+          "signerCertSha256": "f8c593919882daea02fa755d59c24e4b02e35ca91b0ecdda4561bab44d603942",
+          "minSdk": 26,
+          "publishedAt": "2026-12-10T19:09:49Z",
+          "sourceCommit": "294ee74f",
+          "changelog": "Screen off CPU use is cut hard so the system killer fires far less often. The tunnel now tells the truth about its state and recovers in seconds, with its log kept on the phone. Overview CPU and network charts always draw, even on the first paint after a restart. After any kill the dashboard and tunnel start first, so the origin answers again while deployments restore behind it.",
+          "forceUpdate": false,
+          "revoked": false
+        }
+      },
+      "history": [
+        {
           "versionCode": 46,
           "versionName": "1.7.10",
           "buildType": "debug",
@@ -328,9 +348,7 @@
           "changelog": "Dashboard sign in now works from every browser, so the dashboard serves both the owner and Phoenix as designed. Overview charts draw bigger with area fill and grid lines, and registry card text is capped to the approved design so long descriptions no longer flood the screen.",
           "forceUpdate": false,
           "revoked": false
-        }
-      },
-      "history": [
+        },
         {
           "versionCode": 45,
           "versionName": "1.7.9",
@@ -1080,6 +1098,6 @@
   "signature": {
     "alg": "Ed25519",
     "keyId": "nas-registry-1",
-    "value": "7WbZ5iN6vgnqSTSiG76S49GAx3qKT4ihCcT8mFBrLb1Fepg7ZgHZA8s8Gdlh0FZZ9yKNCyEYEs/JsC3X3adTAA=="
+    "value": "6Qo5cnrGkMjOYqDr3dnXbi4LA4rRqRBifrPC1IClhUB5GJD+IYUO6eVFfs01VolXO7UKeGFVnYxFGmktTlieDA=="
   }
 }

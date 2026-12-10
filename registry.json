@@ -1,6 +1,6 @@
 {
-  "registryVersion": 55,
-  "generatedAt": "2026-12-10T19:09:49Z",
+  "registryVersion": 56,
+  "generatedAt": "2026-12-10T22:15:29Z",
   "publisher": "nova-ci",
   "apps": [
     {
@@ -293,25 +293,45 @@
       "category": "Tools",
       "channel": "stable",
       "latest": {
-        "versionCode": 47,
-        "versionName": "1.7.11",
+        "versionCode": 48,
+        "versionName": "1.7.12",
         "buildType": "debug",
         "apkUrl": "https://raw.githubusercontent.com/kilomene/Agt/builds/app-debug.apk.age",
         "encrypted": true,
         "encryption": "age-x25519",
-        "sizeBytes": 93778890,
-        "sha256": "a2f7a1ef122146fb116afc6b9043046652589b024012ae333cd42e20c21b9c5b",
-        "artifactSha256": "05f7309da1bd2da15a6b685b09425275abc915f42e62bbc66e3a83b3d51c88a5",
+        "sizeBytes": 93780686,
+        "sha256": "a8fba00b122870ab912d89735d1af23e07ba3b71f74067999b702c1833a20a82",
+        "artifactSha256": "65ea8a85c851fd14dac1022d5b763619c97c9916859f59b12e03f52acb843121",
         "signerCertSha256": "f8c593919882daea02fa755d59c24e4b02e35ca91b0ecdda4561bab44d603942",
         "minSdk": 26,
-        "publishedAt": "2026-12-10T19:09:49Z",
-        "sourceCommit": "294ee74f",
-        "changelog": "Screen off CPU use is cut hard so the system killer fires far less often. The tunnel now tells the truth about its state and recovers in seconds, with its log kept on the phone. Overview CPU and network charts always draw, even on the first paint after a restart. After any kill the dashboard and tunnel start first, so the origin answers again while deployments restore behind it.",
+        "publishedAt": "2026-12-10T22:15:29Z",
+        "sourceCommit": "9541307f",
+        "changelog": "Overview CPU and network samples land now. Each counter source stands on its own, so a refused aggregate CPU read can no longer starve the network series, and the CPU card falls back to this app share of the phone, named as such. Baselines prime at start, so the first dashboard read already carries a real rate and the lines draw within seconds.",
         "forceUpdate": false,
         "revoked": false
       },
       "tracks": {
         "debug": {
+          "versionCode": 48,
+          "versionName": "1.7.12",
+          "buildType": "debug",
+          "apkUrl": "https://raw.githubusercontent.com/kilomene/Agt/builds/app-debug.apk.age",
+          "encrypted": true,
+          "encryption": "age-x25519",
+          "sizeBytes": 93780686,
+          "sha256": "a8fba00b122870ab912d89735d1af23e07ba3b71f74067999b702c1833a20a82",
+          "artifactSha256": "65ea8a85c851fd14dac1022d5b763619c97c9916859f59b12e03f52acb843121",
+          "signerCertSha256": "f8c593919882daea02fa755d59c24e4b02e35ca91b0ecdda4561bab44d603942",
+          "minSdk": 26,
+          "publishedAt": "2026-12-10T22:15:29Z",
+          "sourceCommit": "9541307f",
+          "changelog": "Overview CPU and network samples land now. Each counter source stands on its own, so a refused aggregate CPU read can no longer starve the network series, and the CPU card falls back to this app share of the phone, named as such. Baselines prime at start, so the first dashboard read already carries a real rate and the lines draw within seconds.",
+          "forceUpdate": false,
+          "revoked": false
+        }
+      },
+      "history": [
+        {
           "versionCode": 47,
           "versionName": "1.7.11",
           "buildType": "debug",
@@ -328,9 +348,7 @@
           "changelog": "Screen off CPU use is cut hard so the system killer fires far less often. The tunnel now tells the truth about its state and recovers in seconds, with its log kept on the phone. Overview CPU and network charts always draw, even on the first paint after a restart. After any kill the dashboard and tunnel start first, so the origin answers again while deployments restore behind it.",
           "forceUpdate": false,
           "revoked": false
-        }
-      },
-      "history": [
+        },
         {
           "versionCode": 46,
           "versionName": "1.7.10",
@@ -1098,6 +1116,6 @@
   "signature": {
     "alg": "Ed25519",
     "keyId": "nas-registry-1",
-    "value": "6Qo5cnrGkMjOYqDr3dnXbi4LA4rRqRBifrPC1IClhUB5GJD+IYUO6eVFfs01VolXO7UKeGFVnYxFGmktTlieDA=="
+    "value": "MvmpnUObl5n2/vxXmIBKAmfaOVk+jqxNc2fpTgDMhAsLC9bb/vp0fsjM3dR9J/T4sXZnNpDwNy5+2vdLNzGoCg=="
   }
 }

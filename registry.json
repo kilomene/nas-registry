@@ -1,6 +1,6 @@
 {
-  "registryVersion": 61,
-  "generatedAt": "2026-12-11T17:49:00Z",
+  "registryVersion": 62,
+  "generatedAt": "2026-12-11T20:53:32Z",
   "publisher": "nova-ci",
   "apps": [
     {
@@ -293,25 +293,45 @@
       "category": "Tools",
       "channel": "stable",
       "latest": {
-        "versionCode": 54,
-        "versionName": "1.7.18",
+        "versionCode": 55,
+        "versionName": "1.7.19",
         "buildType": "debug",
         "apkUrl": "https://raw.githubusercontent.com/kilomene/Agt/builds/app-debug.apk.age",
         "encrypted": true,
         "encryption": "age-x25519",
-        "sizeBytes": 94166488,
-        "sha256": "5abbffd8366130ec394244293d1cda9bba780de2e0c969f0a5f3964e25c2d3a3",
-        "artifactSha256": "a73d500a86267913897ec233854c18e0bb2b9c8fd7695231f5ce6150e76d4917",
+        "sizeBytes": 94169016,
+        "sha256": "c293589b189ff8cdff2179e8b9954a07ed69334e987c647aba5a43bd10bace6b",
+        "artifactSha256": "6cedda49b6606a637b03b82cf12d039d1d6be46377f11172db20c0a056b07e07",
         "signerCertSha256": "f8c593919882daea02fa755d59c24e4b02e35ca91b0ecdda4561bab44d603942",
         "minSdk": 26,
-        "publishedAt": "2026-12-11T17:49:00Z",
-        "sourceCommit": "f75cdc77",
-        "changelog": "Your computer now stays connected over every road. Cord, WiFi, cable and internet relay work together, the phone tries each road in order and promotes the one that answers, so disconnecting to charge no longer breaks control. The PC screen page now shows the full computer screen live. Tap the picture to move the real mouse and click, hold for right click, drag, scroll, and type with the keys bar. No coordinate boxes anywhere. Firebase own road, crash fix, USB, SD card manager, RAM reliever and every earlier feature ride along.",
+        "publishedAt": "2026-12-11T20:53:32Z",
+        "sourceCommit": "8377f1a8",
+        "changelog": "Trackpad mouse mode lands on the PC screen page. Drag a finger and the classic mouse arrow pointer moves relative like a laptop trackpad, tap to click, press and hold for right click, two fingers to scroll, with direct touch still one toggle away. Every road connection, internet relay, full screen visual control, Firebase own road, crash fix, USB, SD card manager, RAM reliever and every earlier feature ride along.",
         "forceUpdate": false,
         "revoked": false
       },
       "tracks": {
         "debug": {
+          "versionCode": 55,
+          "versionName": "1.7.19",
+          "buildType": "debug",
+          "apkUrl": "https://raw.githubusercontent.com/kilomene/Agt/builds/app-debug.apk.age",
+          "encrypted": true,
+          "encryption": "age-x25519",
+          "sizeBytes": 94169016,
+          "sha256": "c293589b189ff8cdff2179e8b9954a07ed69334e987c647aba5a43bd10bace6b",
+          "artifactSha256": "6cedda49b6606a637b03b82cf12d039d1d6be46377f11172db20c0a056b07e07",
+          "signerCertSha256": "f8c593919882daea02fa755d59c24e4b02e35ca91b0ecdda4561bab44d603942",
+          "minSdk": 26,
+          "publishedAt": "2026-12-11T20:53:32Z",
+          "sourceCommit": "8377f1a8",
+          "changelog": "Trackpad mouse mode lands on the PC screen page. Drag a finger and the classic mouse arrow pointer moves relative like a laptop trackpad, tap to click, press and hold for right click, two fingers to scroll, with direct touch still one toggle away. Every road connection, internet relay, full screen visual control, Firebase own road, crash fix, USB, SD card manager, RAM reliever and every earlier feature ride along.",
+          "forceUpdate": false,
+          "revoked": false
+        }
+      },
+      "history": [
+        {
           "versionCode": 54,
           "versionName": "1.7.18",
           "buildType": "debug",
@@ -328,9 +348,7 @@
           "changelog": "Your computer now stays connected over every road. Cord, WiFi, cable and internet relay work together, the phone tries each road in order and promotes the one that answers, so disconnecting to charge no longer breaks control. The PC screen page now shows the full computer screen live. Tap the picture to move the real mouse and click, hold for right click, drag, scroll, and type with the keys bar. No coordinate boxes anywhere. Firebase own road, crash fix, USB, SD card manager, RAM reliever and every earlier feature ride along.",
           "forceUpdate": false,
           "revoked": false
-        }
-      },
-      "history": [
+        },
         {
           "versionCode": 53,
           "versionName": "1.7.17",
@@ -1206,6 +1224,6 @@
   "signature": {
     "alg": "Ed25519",
     "keyId": "nas-registry-1",
-    "value": "ZE4AIgz60O0kVh9ebBfyojtW/pkPVnOSVguui6XNDqqpm99Z1Rj658EAGc3xOlCO3nkCzzeGBuBWTJH+2QBPAQ=="
+    "value": "/3ZMBqEN1752HerDXrM/MDFhGz8wGwVwNB2AQGU9w6EzM7/lijIK3vF0/o8btqDR2/zoWJyNiTzpjpt1/m4RCg=="
   }
 }

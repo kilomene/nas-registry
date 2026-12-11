@@ -1,6 +1,6 @@
 {
-  "registryVersion": 63,
-  "generatedAt": "2026-12-11T21:04:06Z",
+  "registryVersion": 64,
+  "generatedAt": "2026-12-11T21:50:07Z",
   "publisher": "nova-ci",
   "apps": [
     {
@@ -293,25 +293,45 @@
       "category": "Tools",
       "channel": "stable",
       "latest": {
-        "versionCode": 56,
-        "versionName": "1.7.20",
+        "versionCode": 57,
+        "versionName": "1.7.21",
         "buildType": "debug",
         "apkUrl": "https://raw.githubusercontent.com/kilomene/Agt/builds/app-debug.apk.age",
         "encrypted": true,
         "encryption": "age-x25519",
-        "sizeBytes": 94175096,
-        "sha256": "34a7bea80da22c0eae5cbac4a3288882ff1f6d74cfa28a0825fc4fae48dc7864",
-        "artifactSha256": "269b020fe88a64615ac137d5196eb047517ed28469e167ba8c3c46c86345edb8",
+        "sizeBytes": 94293003,
+        "sha256": "985628fb82b41441f31ab717691aa49022b2d277a88e743b8e8eb4a4b3a1ff63",
+        "artifactSha256": "9e43e58cf19c2dc228e3baa022ccd21b69cafe8dee2d707f586c2d16cc7c8fa9",
         "signerCertSha256": "f8c593919882daea02fa755d59c24e4b02e35ca91b0ecdda4561bab44d603942",
         "minSdk": 26,
-        "publishedAt": "2026-12-11T21:04:06Z",
-        "sourceCommit": "bc82062e",
-        "changelog": "Phone keyboard typing now streams live into the paired computer from the PC screen page. The clean typing field opens the phone keyboard, deletions stream as backspace, and a small special row carries Esc, Tab, Ctrl, Alt, Win, arrows, Enter and backspace for combos. Capture and scroll buttons are gone, the picture refreshes automatically, scroll stays on two finger gesture and mouse wheel, and trackpad mouse mode with the classic arrow pointer, every road connection, internet relay, full screen visual control, Firebase own road, crash fix, USB, SD card manager, RAM reliever and every earlier feature ride along.",
+        "publishedAt": "2026-12-11T21:50:07Z",
+        "sourceCommit": "242d4a55",
+        "changelog": "AGT Mesh arrives on the phone. AGT itself now carries family identity, peer registry, signed mesh envelopes and trust levels, and the dashboard gains a device selector with a special space for every connected device so existing dashboard features operate the selected PC or AGT device. Extension gains QR family pairing for AGT only, showing and scanning codes with trust confirmation before a peer joins, while external codes are refused plainly. Trackpad mouse mode with the classic arrow pointer, phone keyboard streaming, every road connection, internet relay, full screen visual control, Firebase own road, crash fix, USB, SD card manager, RAM reliever and every earlier feature ride along.",
         "forceUpdate": false,
         "revoked": false
       },
       "tracks": {
         "debug": {
+          "versionCode": 57,
+          "versionName": "1.7.21",
+          "buildType": "debug",
+          "apkUrl": "https://raw.githubusercontent.com/kilomene/Agt/builds/app-debug.apk.age",
+          "encrypted": true,
+          "encryption": "age-x25519",
+          "sizeBytes": 94293003,
+          "sha256": "985628fb82b41441f31ab717691aa49022b2d277a88e743b8e8eb4a4b3a1ff63",
+          "artifactSha256": "9e43e58cf19c2dc228e3baa022ccd21b69cafe8dee2d707f586c2d16cc7c8fa9",
+          "signerCertSha256": "f8c593919882daea02fa755d59c24e4b02e35ca91b0ecdda4561bab44d603942",
+          "minSdk": 26,
+          "publishedAt": "2026-12-11T21:50:07Z",
+          "sourceCommit": "242d4a55",
+          "changelog": "AGT Mesh arrives on the phone. AGT itself now carries family identity, peer registry, signed mesh envelopes and trust levels, and the dashboard gains a device selector with a special space for every connected device so existing dashboard features operate the selected PC or AGT device. Extension gains QR family pairing for AGT only, showing and scanning codes with trust confirmation before a peer joins, while external codes are refused plainly. Trackpad mouse mode with the classic arrow pointer, phone keyboard streaming, every road connection, internet relay, full screen visual control, Firebase own road, crash fix, USB, SD card manager, RAM reliever and every earlier feature ride along.",
+          "forceUpdate": false,
+          "revoked": false
+        }
+      },
+      "history": [
+        {
           "versionCode": 56,
           "versionName": "1.7.20",
           "buildType": "debug",
@@ -328,9 +348,7 @@
           "changelog": "Phone keyboard typing now streams live into the paired computer from the PC screen page. The clean typing field opens the phone keyboard, deletions stream as backspace, and a small special row carries Esc, Tab, Ctrl, Alt, Win, arrows, Enter and backspace for combos. Capture and scroll buttons are gone, the picture refreshes automatically, scroll stays on two finger gesture and mouse wheel, and trackpad mouse mode with the classic arrow pointer, every road connection, internet relay, full screen visual control, Firebase own road, crash fix, USB, SD card manager, RAM reliever and every earlier feature ride along.",
           "forceUpdate": false,
           "revoked": false
-        }
-      },
-      "history": [
+        },
         {
           "versionCode": 55,
           "versionName": "1.7.19",
@@ -670,24 +688,6 @@
           "publishedAt": "2026-12-09T08:08:30Z",
           "sourceCommit": "f3564fd",
           "changelog": "The deployment platform build. PocketBase desk inside the app, the web dashboard with terminal and MacroPads, git triggers, environment profiles, load balancing, runtime provisioning, installation progress and update all, plus the dashboard hardening and the mobile side menu.",
-          "forceUpdate": false,
-          "revoked": false
-        },
-        {
-          "versionCode": 33,
-          "versionName": "1.7.0",
-          "buildType": "debug",
-          "apkUrl": "https://raw.githubusercontent.com/kilomene/Agt/builds/app-debug.apk.age",
-          "encrypted": true,
-          "encryption": "age-x25519",
-          "sizeBytes": 81831851,
-          "sha256": "20ef83f404272a4277fafc4ebeb80c7eaec7262a6401e3ec18456502229cd5cf",
-          "artifactSha256": "81bdbcb9d6ffa5b3566eab89c8307445ba646328af04e45b08f1dc89733d8512",
-          "signerCertSha256": "f8c593919882daea02fa755d59c24e4b02e35ca91b0ecdda4561bab44d603942",
-          "minSdk": 26,
-          "publishedAt": "2026-11-29T06:44:45Z",
-          "sourceCommit": "9b60dc6",
-          "changelog": "Grammar Generation 3 build. Fully spec driven shell, Deploy badge, side menu removed.",
           "forceUpdate": false,
           "revoked": false
         }
@@ -1242,6 +1242,6 @@
   "signature": {
     "alg": "Ed25519",
     "keyId": "nas-registry-1",
-    "value": "UfAYowzFZf9tlilVoL5V6OUS+3mFKgSSGPFAvbjqDh7EIsrO/OG+sK7qzXmWSJnYs9rQfGjnOeqES2eX1/r1Bg=="
+    "value": "DYtwnrPoC/9xZE61edtKM1jOK7s/CRpvQ+PBqIQ7TQAOsjRbGzoVPoZThTaJEi3+j5eDJfN43/hITEQa9biVAA=="
   }
 }

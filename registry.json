@@ -1,6 +1,6 @@
 {
-  "registryVersion": 60,
-  "generatedAt": "2026-12-11T15:24:44Z",
+  "registryVersion": 61,
+  "generatedAt": "2026-12-11T17:49:00Z",
   "publisher": "nova-ci",
   "apps": [
     {
@@ -293,25 +293,45 @@
       "category": "Tools",
       "channel": "stable",
       "latest": {
-        "versionCode": 53,
-        "versionName": "1.7.17",
+        "versionCode": 54,
+        "versionName": "1.7.18",
         "buildType": "debug",
         "apkUrl": "https://raw.githubusercontent.com/kilomene/Agt/builds/app-debug.apk.age",
         "encrypted": true,
         "encryption": "age-x25519",
-        "sizeBytes": 94140176,
-        "sha256": "9e5a3d727b0efa06b22596148cd37f32d67aa2c5cca5795c1230dea67953c2bc",
-        "artifactSha256": "bea5c48364d5fa4464c076c032a6a880a6a6b0049f4385166d7b331fe1dad222",
+        "sizeBytes": 94166488,
+        "sha256": "5abbffd8366130ec394244293d1cda9bba780de2e0c969f0a5f3964e25c2d3a3",
+        "artifactSha256": "a73d500a86267913897ec233854c18e0bb2b9c8fd7695231f5ce6150e76d4917",
         "signerCertSha256": "f8c593919882daea02fa755d59c24e4b02e35ca91b0ecdda4561bab44d603942",
         "minSdk": 26,
-        "publishedAt": "2026-12-11T15:24:44Z",
-        "sourceCommit": "351afa04",
-        "changelog": "Firebase now lights up first on its own road. The signing key arrives by signed push straight to the phone, renews down the same road, and the old job road stays as fallback only. Everything from the last build rides along: crash loop fixed at the root, guarded readers, truthful tunnel, gentle dark polling, USB features, SD card manager, RAM reliever that will never kill AGT, and the PC section with many named computers, power controls, audit log and emergency revoke.",
+        "publishedAt": "2026-12-11T17:49:00Z",
+        "sourceCommit": "f75cdc77",
+        "changelog": "Your computer now stays connected over every road. Cord, WiFi, cable and internet relay work together, the phone tries each road in order and promotes the one that answers, so disconnecting to charge no longer breaks control. The PC screen page now shows the full computer screen live. Tap the picture to move the real mouse and click, hold for right click, drag, scroll, and type with the keys bar. No coordinate boxes anywhere. Firebase own road, crash fix, USB, SD card manager, RAM reliever and every earlier feature ride along.",
         "forceUpdate": false,
         "revoked": false
       },
       "tracks": {
         "debug": {
+          "versionCode": 54,
+          "versionName": "1.7.18",
+          "buildType": "debug",
+          "apkUrl": "https://raw.githubusercontent.com/kilomene/Agt/builds/app-debug.apk.age",
+          "encrypted": true,
+          "encryption": "age-x25519",
+          "sizeBytes": 94166488,
+          "sha256": "5abbffd8366130ec394244293d1cda9bba780de2e0c969f0a5f3964e25c2d3a3",
+          "artifactSha256": "a73d500a86267913897ec233854c18e0bb2b9c8fd7695231f5ce6150e76d4917",
+          "signerCertSha256": "f8c593919882daea02fa755d59c24e4b02e35ca91b0ecdda4561bab44d603942",
+          "minSdk": 26,
+          "publishedAt": "2026-12-11T17:49:00Z",
+          "sourceCommit": "f75cdc77",
+          "changelog": "Your computer now stays connected over every road. Cord, WiFi, cable and internet relay work together, the phone tries each road in order and promotes the one that answers, so disconnecting to charge no longer breaks control. The PC screen page now shows the full computer screen live. Tap the picture to move the real mouse and click, hold for right click, drag, scroll, and type with the keys bar. No coordinate boxes anywhere. Firebase own road, crash fix, USB, SD card manager, RAM reliever and every earlier feature ride along.",
+          "forceUpdate": false,
+          "revoked": false
+        }
+      },
+      "history": [
+        {
           "versionCode": 53,
           "versionName": "1.7.17",
           "buildType": "debug",
@@ -328,9 +348,7 @@
           "changelog": "Firebase now lights up first on its own road. The signing key arrives by signed push straight to the phone, renews down the same road, and the old job road stays as fallback only. Everything from the last build rides along: crash loop fixed at the root, guarded readers, truthful tunnel, gentle dark polling, USB features, SD card manager, RAM reliever that will never kill AGT, and the PC section with many named computers, power controls, audit log and emergency revoke.",
           "forceUpdate": false,
           "revoked": false
-        }
-      },
-      "history": [
+        },
         {
           "versionCode": 52,
           "versionName": "1.7.16",
@@ -1188,6 +1206,6 @@
   "signature": {
     "alg": "Ed25519",
     "keyId": "nas-registry-1",
-    "value": "ypEAlMIE3qocEsDQMSpyzZ6JMbGfPdj1ZMqNPZiLN4+gDNXy7i48MUYn6LmDpLrzLO8fvW1pEqc2fPDuoAKtDQ=="
+    "value": "ZE4AIgz60O0kVh9ebBfyojtW/pkPVnOSVguui6XNDqqpm99Z1Rj658EAGc3xOlCO3nkCzzeGBuBWTJH+2QBPAQ=="
   }
 }

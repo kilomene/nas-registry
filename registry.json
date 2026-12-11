@@ -1,6 +1,6 @@
 {
-  "registryVersion": 62,
-  "generatedAt": "2026-12-11T20:53:32Z",
+  "registryVersion": 63,
+  "generatedAt": "2026-12-11T21:04:06Z",
   "publisher": "nova-ci",
   "apps": [
     {
@@ -293,25 +293,45 @@
       "category": "Tools",
       "channel": "stable",
       "latest": {
-        "versionCode": 55,
-        "versionName": "1.7.19",
+        "versionCode": 56,
+        "versionName": "1.7.20",
         "buildType": "debug",
         "apkUrl": "https://raw.githubusercontent.com/kilomene/Agt/builds/app-debug.apk.age",
         "encrypted": true,
         "encryption": "age-x25519",
-        "sizeBytes": 94169016,
-        "sha256": "c293589b189ff8cdff2179e8b9954a07ed69334e987c647aba5a43bd10bace6b",
-        "artifactSha256": "6cedda49b6606a637b03b82cf12d039d1d6be46377f11172db20c0a056b07e07",
+        "sizeBytes": 94175096,
+        "sha256": "34a7bea80da22c0eae5cbac4a3288882ff1f6d74cfa28a0825fc4fae48dc7864",
+        "artifactSha256": "269b020fe88a64615ac137d5196eb047517ed28469e167ba8c3c46c86345edb8",
         "signerCertSha256": "f8c593919882daea02fa755d59c24e4b02e35ca91b0ecdda4561bab44d603942",
         "minSdk": 26,
-        "publishedAt": "2026-12-11T20:53:32Z",
-        "sourceCommit": "8377f1a8",
-        "changelog": "Trackpad mouse mode lands on the PC screen page. Drag a finger and the classic mouse arrow pointer moves relative like a laptop trackpad, tap to click, press and hold for right click, two fingers to scroll, with direct touch still one toggle away. Every road connection, internet relay, full screen visual control, Firebase own road, crash fix, USB, SD card manager, RAM reliever and every earlier feature ride along.",
+        "publishedAt": "2026-12-11T21:04:06Z",
+        "sourceCommit": "bc82062e",
+        "changelog": "Phone keyboard typing now streams live into the paired computer from the PC screen page. The clean typing field opens the phone keyboard, deletions stream as backspace, and a small special row carries Esc, Tab, Ctrl, Alt, Win, arrows, Enter and backspace for combos. Capture and scroll buttons are gone, the picture refreshes automatically, scroll stays on two finger gesture and mouse wheel, and trackpad mouse mode with the classic arrow pointer, every road connection, internet relay, full screen visual control, Firebase own road, crash fix, USB, SD card manager, RAM reliever and every earlier feature ride along.",
         "forceUpdate": false,
         "revoked": false
       },
       "tracks": {
         "debug": {
+          "versionCode": 56,
+          "versionName": "1.7.20",
+          "buildType": "debug",
+          "apkUrl": "https://raw.githubusercontent.com/kilomene/Agt/builds/app-debug.apk.age",
+          "encrypted": true,
+          "encryption": "age-x25519",
+          "sizeBytes": 94175096,
+          "sha256": "34a7bea80da22c0eae5cbac4a3288882ff1f6d74cfa28a0825fc4fae48dc7864",
+          "artifactSha256": "269b020fe88a64615ac137d5196eb047517ed28469e167ba8c3c46c86345edb8",
+          "signerCertSha256": "f8c593919882daea02fa755d59c24e4b02e35ca91b0ecdda4561bab44d603942",
+          "minSdk": 26,
+          "publishedAt": "2026-12-11T21:04:06Z",
+          "sourceCommit": "bc82062e",
+          "changelog": "Phone keyboard typing now streams live into the paired computer from the PC screen page. The clean typing field opens the phone keyboard, deletions stream as backspace, and a small special row carries Esc, Tab, Ctrl, Alt, Win, arrows, Enter and backspace for combos. Capture and scroll buttons are gone, the picture refreshes automatically, scroll stays on two finger gesture and mouse wheel, and trackpad mouse mode with the classic arrow pointer, every road connection, internet relay, full screen visual control, Firebase own road, crash fix, USB, SD card manager, RAM reliever and every earlier feature ride along.",
+          "forceUpdate": false,
+          "revoked": false
+        }
+      },
+      "history": [
+        {
           "versionCode": 55,
           "versionName": "1.7.19",
           "buildType": "debug",
@@ -328,9 +348,7 @@
           "changelog": "Trackpad mouse mode lands on the PC screen page. Drag a finger and the classic mouse arrow pointer moves relative like a laptop trackpad, tap to click, press and hold for right click, two fingers to scroll, with direct touch still one toggle away. Every road connection, internet relay, full screen visual control, Firebase own road, crash fix, USB, SD card manager, RAM reliever and every earlier feature ride along.",
           "forceUpdate": false,
           "revoked": false
-        }
-      },
-      "history": [
+        },
         {
           "versionCode": 54,
           "versionName": "1.7.18",
@@ -1224,6 +1242,6 @@
   "signature": {
     "alg": "Ed25519",
     "keyId": "nas-registry-1",
-    "value": "/3ZMBqEN1752HerDXrM/MDFhGz8wGwVwNB2AQGU9w6EzM7/lijIK3vF0/o8btqDR2/zoWJyNiTzpjpt1/m4RCg=="
+    "value": "UfAYowzFZf9tlilVoL5V6OUS+3mFKgSSGPFAvbjqDh7EIsrO/OG+sK7qzXmWSJnYs9rQfGjnOeqES2eX1/r1Bg=="
   }
 }

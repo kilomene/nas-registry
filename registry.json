@@ -1,6 +1,6 @@
 {
-  "registryVersion": 57,
-  "generatedAt": "2026-12-11T07:42:53Z",
+  "registryVersion": 58,
+  "generatedAt": "2026-12-11T08:32:44Z",
   "publisher": "nova-ci",
   "apps": [
     {
@@ -293,25 +293,45 @@
       "category": "Tools",
       "channel": "stable",
       "latest": {
-        "versionCode": 49,
-        "versionName": "1.7.13",
+        "versionCode": 50,
+        "versionName": "1.7.14",
         "buildType": "debug",
         "apkUrl": "https://raw.githubusercontent.com/kilomene/Agt/builds/app-debug.apk.age",
         "encrypted": true,
         "encryption": "age-x25519",
-        "sizeBytes": 93988877,
-        "sha256": "e70a38dc7d76d31aeda1e91e9315c5d2a60dfdec6187b8b1df53120678caf99b",
-        "artifactSha256": "d997a2e13d5bea4a420bc8782e290a0573f5624aa8585af0683463c5d9802a15",
+        "sizeBytes": 94056828,
+        "sha256": "e74402ea4a320079ee30ed7b9e9cc9d209bc6207218f0a2987be1f644dc08340",
+        "artifactSha256": "5bc9b5b5c2e38648e7d22f9592150a0812e5e0ee229bc8ed93e1ee4593899df4",
         "signerCertSha256": "f8c593919882daea02fa755d59c24e4b02e35ca91b0ecdda4561bab44d603942",
         "minSdk": 26,
-        "publishedAt": "2026-12-11T07:42:53Z",
-        "sourceCommit": "3469d70f",
-        "changelog": "The two minute crash loop is fixed at the root, so the app, dashboard and tunnel stay up. USB features arrive: anything plugged into the phone is seen and named, drives browse and copy both ways, and a computer connection shows its honest state. The SD card manager shows the card live with browsing, search, copy and biggest files. The RAM reliever frees memory automatically by resting what has sat unused, and it will never kill AGT itself.",
+        "publishedAt": "2026-12-11T08:32:44Z",
+        "sourceCommit": "89d5b2c4",
+        "changelog": "One install carries everything. The two minute crash loop is fixed at the root, so the app, dashboard and tunnel stay up. USB features arrive: anything plugged into the phone is seen and named, drives browse and copy both ways, and a computer connection shows its honest state. The SD card manager shows the card live with browsing, search, copy and biggest files. The RAM reliever frees memory automatically by resting what has sat unused, and it will never kill AGT itself. The PC section arrives: pair AGT on a computer and the phone becomes the control panel that drives it, with files, terminal, programs, screen, USB devices and the root ceremony behind your approval.",
         "forceUpdate": false,
         "revoked": false
       },
       "tracks": {
         "debug": {
+          "versionCode": 50,
+          "versionName": "1.7.14",
+          "buildType": "debug",
+          "apkUrl": "https://raw.githubusercontent.com/kilomene/Agt/builds/app-debug.apk.age",
+          "encrypted": true,
+          "encryption": "age-x25519",
+          "sizeBytes": 94056828,
+          "sha256": "e74402ea4a320079ee30ed7b9e9cc9d209bc6207218f0a2987be1f644dc08340",
+          "artifactSha256": "5bc9b5b5c2e38648e7d22f9592150a0812e5e0ee229bc8ed93e1ee4593899df4",
+          "signerCertSha256": "f8c593919882daea02fa755d59c24e4b02e35ca91b0ecdda4561bab44d603942",
+          "minSdk": 26,
+          "publishedAt": "2026-12-11T08:32:44Z",
+          "sourceCommit": "89d5b2c4",
+          "changelog": "One install carries everything. The two minute crash loop is fixed at the root, so the app, dashboard and tunnel stay up. USB features arrive: anything plugged into the phone is seen and named, drives browse and copy both ways, and a computer connection shows its honest state. The SD card manager shows the card live with browsing, search, copy and biggest files. The RAM reliever frees memory automatically by resting what has sat unused, and it will never kill AGT itself. The PC section arrives: pair AGT on a computer and the phone becomes the control panel that drives it, with files, terminal, programs, screen, USB devices and the root ceremony behind your approval.",
+          "forceUpdate": false,
+          "revoked": false
+        }
+      },
+      "history": [
+        {
           "versionCode": 49,
           "versionName": "1.7.13",
           "buildType": "debug",
@@ -328,9 +348,7 @@
           "changelog": "The two minute crash loop is fixed at the root, so the app, dashboard and tunnel stay up. USB features arrive: anything plugged into the phone is seen and named, drives browse and copy both ways, and a computer connection shows its honest state. The SD card manager shows the card live with browsing, search, copy and biggest files. The RAM reliever frees memory automatically by resting what has sat unused, and it will never kill AGT itself.",
           "forceUpdate": false,
           "revoked": false
-        }
-      },
-      "history": [
+        },
         {
           "versionCode": 48,
           "versionName": "1.7.12",
@@ -1134,6 +1152,6 @@
   "signature": {
     "alg": "Ed25519",
     "keyId": "nas-registry-1",
-    "value": "kTrJuc6xHWk6c0LwtnfAo4mBkCjjDFVfVKMQYG3DCJ/YEtgb6/vMshDzVvA3UArj4pjWQenxfCGqxo91P6I8AA=="
+    "value": "4ta6EyIOnDCqOSj1O2vG0lN+sQ8AmTWICv7VvqIFzNcZyqEXKTgHQSQJIm5ltR++2/XAG+DJ+D36bZ+p7QwpCA=="
   }
 }

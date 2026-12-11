@@ -1,6 +1,6 @@
 {
-  "registryVersion": 59,
-  "generatedAt": "2026-12-11T14:31:06Z",
+  "registryVersion": 60,
+  "generatedAt": "2026-12-11T15:24:44Z",
   "publisher": "nova-ci",
   "apps": [
     {
@@ -293,25 +293,45 @@
       "category": "Tools",
       "channel": "stable",
       "latest": {
-        "versionCode": 52,
-        "versionName": "1.7.16",
+        "versionCode": 53,
+        "versionName": "1.7.17",
         "buildType": "debug",
         "apkUrl": "https://raw.githubusercontent.com/kilomene/Agt/builds/app-debug.apk.age",
         "encrypted": true,
         "encryption": "age-x25519",
-        "sizeBytes": 94139204,
-        "sha256": "095a6b341586f4e06ad21df57f054831b5e1046ec7a58d65d2e25ad4a3099ddb",
-        "artifactSha256": "beeb1c6b59b015a72bb34471f52ee9a152e32c5fea2e856d1e35eebbd710ae45",
+        "sizeBytes": 94140176,
+        "sha256": "9e5a3d727b0efa06b22596148cd37f32d67aa2c5cca5795c1230dea67953c2bc",
+        "artifactSha256": "bea5c48364d5fa4464c076c032a6a880a6a6b0049f4385166d7b331fe1dad222",
         "signerCertSha256": "f8c593919882daea02fa755d59c24e4b02e35ca91b0ecdda4561bab44d603942",
         "minSdk": 26,
-        "publishedAt": "2026-12-11T14:31:06Z",
-        "sourceCommit": "a6d2fa41",
-        "changelog": "One install carries everything and fixes everything. The crash loop stays fixed at the root and every child reader is now guarded, so no destroyed process can take the app down. The tunnel tells the truth by connection count and recovers on its own. Firebase polling rests while the screen is dark, the dashboard polls gently and backs off, and heavy deployments stay resting in the dark so the phone stops killing the app for CPU. USB features, the SD card manager and the RAM reliever that will never kill AGT are all here. The PC section grows up: many named computers, power controls behind your approval, an audit log you can verify, and emergency revoke.",
+        "publishedAt": "2026-12-11T15:24:44Z",
+        "sourceCommit": "351afa04",
+        "changelog": "Firebase now lights up first on its own road. The signing key arrives by signed push straight to the phone, renews down the same road, and the old job road stays as fallback only. Everything from the last build rides along: crash loop fixed at the root, guarded readers, truthful tunnel, gentle dark polling, USB features, SD card manager, RAM reliever that will never kill AGT, and the PC section with many named computers, power controls, audit log and emergency revoke.",
         "forceUpdate": false,
         "revoked": false
       },
       "tracks": {
         "debug": {
+          "versionCode": 53,
+          "versionName": "1.7.17",
+          "buildType": "debug",
+          "apkUrl": "https://raw.githubusercontent.com/kilomene/Agt/builds/app-debug.apk.age",
+          "encrypted": true,
+          "encryption": "age-x25519",
+          "sizeBytes": 94140176,
+          "sha256": "9e5a3d727b0efa06b22596148cd37f32d67aa2c5cca5795c1230dea67953c2bc",
+          "artifactSha256": "bea5c48364d5fa4464c076c032a6a880a6a6b0049f4385166d7b331fe1dad222",
+          "signerCertSha256": "f8c593919882daea02fa755d59c24e4b02e35ca91b0ecdda4561bab44d603942",
+          "minSdk": 26,
+          "publishedAt": "2026-12-11T15:24:44Z",
+          "sourceCommit": "351afa04",
+          "changelog": "Firebase now lights up first on its own road. The signing key arrives by signed push straight to the phone, renews down the same road, and the old job road stays as fallback only. Everything from the last build rides along: crash loop fixed at the root, guarded readers, truthful tunnel, gentle dark polling, USB features, SD card manager, RAM reliever that will never kill AGT, and the PC section with many named computers, power controls, audit log and emergency revoke.",
+          "forceUpdate": false,
+          "revoked": false
+        }
+      },
+      "history": [
+        {
           "versionCode": 52,
           "versionName": "1.7.16",
           "buildType": "debug",
@@ -328,9 +348,7 @@
           "changelog": "One install carries everything and fixes everything. The crash loop stays fixed at the root and every child reader is now guarded, so no destroyed process can take the app down. The tunnel tells the truth by connection count and recovers on its own. Firebase polling rests while the screen is dark, the dashboard polls gently and backs off, and heavy deployments stay resting in the dark so the phone stops killing the app for CPU. USB features, the SD card manager and the RAM reliever that will never kill AGT are all here. The PC section grows up: many named computers, power controls behind your approval, an audit log you can verify, and emergency revoke.",
           "forceUpdate": false,
           "revoked": false
-        }
-      },
-      "history": [
+        },
         {
           "versionCode": 50,
           "versionName": "1.7.14",
@@ -1170,6 +1188,6 @@
   "signature": {
     "alg": "Ed25519",
     "keyId": "nas-registry-1",
-    "value": "MtX28jh4/tIpazteuAtvycY/E6Slrbfy9sbHme6pAAFbV255QLQ95CUi0Ex6u5yrQc37duwcyPq8pN2ccnP5Cw=="
+    "value": "ypEAlMIE3qocEsDQMSpyzZ6JMbGfPdj1ZMqNPZiLN4+gDNXy7i48MUYn6LmDpLrzLO8fvW1pEqc2fPDuoAKtDQ=="
   }
 }

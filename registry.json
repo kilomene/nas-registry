@@ -1,6 +1,6 @@
 {
-  "registryVersion": 58,
-  "generatedAt": "2026-12-11T08:32:44Z",
+  "registryVersion": 59,
+  "generatedAt": "2026-12-11T14:31:06Z",
   "publisher": "nova-ci",
   "apps": [
     {
@@ -293,25 +293,45 @@
       "category": "Tools",
       "channel": "stable",
       "latest": {
-        "versionCode": 50,
-        "versionName": "1.7.14",
+        "versionCode": 52,
+        "versionName": "1.7.16",
         "buildType": "debug",
         "apkUrl": "https://raw.githubusercontent.com/kilomene/Agt/builds/app-debug.apk.age",
         "encrypted": true,
         "encryption": "age-x25519",
-        "sizeBytes": 94056828,
-        "sha256": "e74402ea4a320079ee30ed7b9e9cc9d209bc6207218f0a2987be1f644dc08340",
-        "artifactSha256": "5bc9b5b5c2e38648e7d22f9592150a0812e5e0ee229bc8ed93e1ee4593899df4",
+        "sizeBytes": 94139204,
+        "sha256": "095a6b341586f4e06ad21df57f054831b5e1046ec7a58d65d2e25ad4a3099ddb",
+        "artifactSha256": "beeb1c6b59b015a72bb34471f52ee9a152e32c5fea2e856d1e35eebbd710ae45",
         "signerCertSha256": "f8c593919882daea02fa755d59c24e4b02e35ca91b0ecdda4561bab44d603942",
         "minSdk": 26,
-        "publishedAt": "2026-12-11T08:32:44Z",
-        "sourceCommit": "89d5b2c4",
-        "changelog": "One install carries everything. The two minute crash loop is fixed at the root, so the app, dashboard and tunnel stay up. USB features arrive: anything plugged into the phone is seen and named, drives browse and copy both ways, and a computer connection shows its honest state. The SD card manager shows the card live with browsing, search, copy and biggest files. The RAM reliever frees memory automatically by resting what has sat unused, and it will never kill AGT itself. The PC section arrives: pair AGT on a computer and the phone becomes the control panel that drives it, with files, terminal, programs, screen, USB devices and the root ceremony behind your approval.",
+        "publishedAt": "2026-12-11T14:31:06Z",
+        "sourceCommit": "a6d2fa41",
+        "changelog": "One install carries everything and fixes everything. The crash loop stays fixed at the root and every child reader is now guarded, so no destroyed process can take the app down. The tunnel tells the truth by connection count and recovers on its own. Firebase polling rests while the screen is dark, the dashboard polls gently and backs off, and heavy deployments stay resting in the dark so the phone stops killing the app for CPU. USB features, the SD card manager and the RAM reliever that will never kill AGT are all here. The PC section grows up: many named computers, power controls behind your approval, an audit log you can verify, and emergency revoke.",
         "forceUpdate": false,
         "revoked": false
       },
       "tracks": {
         "debug": {
+          "versionCode": 52,
+          "versionName": "1.7.16",
+          "buildType": "debug",
+          "apkUrl": "https://raw.githubusercontent.com/kilomene/Agt/builds/app-debug.apk.age",
+          "encrypted": true,
+          "encryption": "age-x25519",
+          "sizeBytes": 94139204,
+          "sha256": "095a6b341586f4e06ad21df57f054831b5e1046ec7a58d65d2e25ad4a3099ddb",
+          "artifactSha256": "beeb1c6b59b015a72bb34471f52ee9a152e32c5fea2e856d1e35eebbd710ae45",
+          "signerCertSha256": "f8c593919882daea02fa755d59c24e4b02e35ca91b0ecdda4561bab44d603942",
+          "minSdk": 26,
+          "publishedAt": "2026-12-11T14:31:06Z",
+          "sourceCommit": "a6d2fa41",
+          "changelog": "One install carries everything and fixes everything. The crash loop stays fixed at the root and every child reader is now guarded, so no destroyed process can take the app down. The tunnel tells the truth by connection count and recovers on its own. Firebase polling rests while the screen is dark, the dashboard polls gently and backs off, and heavy deployments stay resting in the dark so the phone stops killing the app for CPU. USB features, the SD card manager and the RAM reliever that will never kill AGT are all here. The PC section grows up: many named computers, power controls behind your approval, an audit log you can verify, and emergency revoke.",
+          "forceUpdate": false,
+          "revoked": false
+        }
+      },
+      "history": [
+        {
           "versionCode": 50,
           "versionName": "1.7.14",
           "buildType": "debug",
@@ -328,9 +348,7 @@
           "changelog": "One install carries everything. The two minute crash loop is fixed at the root, so the app, dashboard and tunnel stay up. USB features arrive: anything plugged into the phone is seen and named, drives browse and copy both ways, and a computer connection shows its honest state. The SD card manager shows the card live with browsing, search, copy and biggest files. The RAM reliever frees memory automatically by resting what has sat unused, and it will never kill AGT itself. The PC section arrives: pair AGT on a computer and the phone becomes the control panel that drives it, with files, terminal, programs, screen, USB devices and the root ceremony behind your approval.",
           "forceUpdate": false,
           "revoked": false
-        }
-      },
-      "history": [
+        },
         {
           "versionCode": 49,
           "versionName": "1.7.13",
@@ -1152,6 +1170,6 @@
   "signature": {
     "alg": "Ed25519",
     "keyId": "nas-registry-1",
-    "value": "4ta6EyIOnDCqOSj1O2vG0lN+sQ8AmTWICv7VvqIFzNcZyqEXKTgHQSQJIm5ltR++2/XAG+DJ+D36bZ+p7QwpCA=="
+    "value": "MtX28jh4/tIpazteuAtvycY/E6Slrbfy9sbHme6pAAFbV255QLQ95CUi0Ex6u5yrQc37duwcyPq8pN2ccnP5Cw=="
   }
 }

@@ -1,6 +1,6 @@
 {
-  "registryVersion": 66,
-  "generatedAt": "2026-12-12T07:16:52Z",
+  "registryVersion": 67,
+  "generatedAt": "2026-12-12T08:37:33Z",
   "publisher": "nova-ci",
   "apps": [
     {
@@ -293,25 +293,45 @@
       "category": "Tools",
       "channel": "stable",
       "latest": {
-        "versionCode": 59,
-        "versionName": "1.7.23",
+        "versionCode": 60,
+        "versionName": "1.7.24",
         "buildType": "debug",
         "apkUrl": "https://raw.githubusercontent.com/kilomene/Agt/builds/app-debug.apk.age",
         "encrypted": true,
         "encryption": "age-x25519",
-        "sizeBytes": 94310661,
-        "sha256": "3bf45e0015d63d77f502ab1f1b2fd64ddbbbcc4eec0d1f4acb784c6b14ab1b3a",
-        "artifactSha256": "0fcee7d530318814ddbf600f0a70567cbf6009b61d446b91d121e4cd2510f7f2",
+        "sizeBytes": 94313845,
+        "sha256": "c79545848e6fee46b42a7a025fe404da2f199d9ec1224d6e260e9470d111a4fd",
+        "artifactSha256": "312b2c2ae7a6daae6b2bf9336ebb9f02243f3f0106178277bfde439e92109cc3",
         "signerCertSha256": "f8c593919882daea02fa755d59c24e4b02e35ca91b0ecdda4561bab44d603942",
         "minSdk": 26,
-        "publishedAt": "2026-12-12T07:16:52Z",
-        "sourceCommit": "b70e5490",
-        "changelog": "AGT fresh node bootstrap. Native binaries are bundled and pin verified on every build road, with the fresh desk start gated on them. A fresh node carries the exact five tabs, Host, Deploy, Console, Agent and Extension, from the built in bootstrap spec, and the Templates surface is gone. Node self activation code rides in the build with per node tunnel and Firebase key issuance, and stays dormant until the activation issuer is deployed and its public key is baked in. Phone hosting bridge to computer, Mesh family pairing, QR Extension pairing for AGT only, trackpad mouse mode, phone keyboard streaming, every road connection, internet relay, full screen visual control, Firebase own road and every earlier feature ride along.",
+        "publishedAt": "2026-12-12T08:37:33Z",
+        "sourceCommit": "e4706f18",
+        "changelog": "AGT relay health truth and heartbeat door. The phone now reports relay health honestly and carries a heartbeat door so a paired computer road can be judged live instead of guessed. Fresh node bootstrap, exact five tabs, phone hosting bridge to computer, Mesh family pairing, QR Extension pairing for AGT only, trackpad mouse mode, phone keyboard streaming, every road connection, internet relay, full screen visual control, Firebase own road and every earlier feature ride along.",
         "forceUpdate": false,
         "revoked": false
       },
       "tracks": {
         "debug": {
+          "versionCode": 60,
+          "versionName": "1.7.24",
+          "buildType": "debug",
+          "apkUrl": "https://raw.githubusercontent.com/kilomene/Agt/builds/app-debug.apk.age",
+          "encrypted": true,
+          "encryption": "age-x25519",
+          "sizeBytes": 94313845,
+          "sha256": "c79545848e6fee46b42a7a025fe404da2f199d9ec1224d6e260e9470d111a4fd",
+          "artifactSha256": "312b2c2ae7a6daae6b2bf9336ebb9f02243f3f0106178277bfde439e92109cc3",
+          "signerCertSha256": "f8c593919882daea02fa755d59c24e4b02e35ca91b0ecdda4561bab44d603942",
+          "minSdk": 26,
+          "publishedAt": "2026-12-12T08:37:33Z",
+          "sourceCommit": "e4706f18",
+          "changelog": "AGT relay health truth and heartbeat door. The phone now reports relay health honestly and carries a heartbeat door so a paired computer road can be judged live instead of guessed. Fresh node bootstrap, exact five tabs, phone hosting bridge to computer, Mesh family pairing, QR Extension pairing for AGT only, trackpad mouse mode, phone keyboard streaming, every road connection, internet relay, full screen visual control, Firebase own road and every earlier feature ride along.",
+          "forceUpdate": false,
+          "revoked": false
+        }
+      },
+      "history": [
+        {
           "versionCode": 59,
           "versionName": "1.7.23",
           "buildType": "debug",
@@ -328,9 +348,7 @@
           "changelog": "AGT fresh node bootstrap. Native binaries are bundled and pin verified on every build road, with the fresh desk start gated on them. A fresh node carries the exact five tabs, Host, Deploy, Console, Agent and Extension, from the built in bootstrap spec, and the Templates surface is gone. Node self activation code rides in the build with per node tunnel and Firebase key issuance, and stays dormant until the activation issuer is deployed and its public key is baked in. Phone hosting bridge to computer, Mesh family pairing, QR Extension pairing for AGT only, trackpad mouse mode, phone keyboard streaming, every road connection, internet relay, full screen visual control, Firebase own road and every earlier feature ride along.",
           "forceUpdate": false,
           "revoked": false
-        }
-      },
-      "history": [
+        },
         {
           "versionCode": 58,
           "versionName": "1.7.22",
@@ -670,24 +688,6 @@
           "publishedAt": "2026-12-09T15:48:17Z",
           "sourceCommit": "f80579d",
           "changelog": "The website dashboard now sets its own password: open agt.novamail.store, type the setup code shown in the app Settings screen, and choose the dashboard password right there on the website. This build also carries the desk intake door, the PocketBase screens, and the caption removal from 1.7.2.",
-          "forceUpdate": false,
-          "revoked": false
-        },
-        {
-          "versionCode": 38,
-          "versionName": "1.7.2",
-          "buildType": "debug",
-          "apkUrl": "https://raw.githubusercontent.com/kilomene/Agt/builds/app-debug.apk.age",
-          "encrypted": true,
-          "encryption": "age-x25519",
-          "sizeBytes": 93705017,
-          "sha256": "e6a4d62183e5e59890ae105bf3a0caced107a68415786b5bc3b99e60431a5a95",
-          "artifactSha256": "51daa80db0e39fa517a945636d131bc480073726036fb72013ffd94bd88dfbd1",
-          "signerCertSha256": "f8c593919882daea02fa755d59c24e4b02e35ca91b0ecdda4561bab44d603942",
-          "minSdk": 26,
-          "publishedAt": "2026-12-09T13:36:09Z",
-          "sourceCommit": "fc66e2f",
-          "changelog": "The caption line under every spec screen title is gone, so the Extension screens render exactly as the approved redesign shows them. This build also carries the desk intake door and the PocketBase screens from 1.7.1.",
           "forceUpdate": false,
           "revoked": false
         }
@@ -1242,6 +1242,6 @@
   "signature": {
     "alg": "Ed25519",
     "keyId": "nas-registry-1",
-    "value": "QhXshIZGjh/AGi0mZ2sV+n6akz3w9LBTnzHb8HEzetFKoCpyQtoz9DEvabDeUPyh2hIyNlcNnYzjI4HthFCUDA=="
+    "value": "ZfO/Q/UNVqOa6yNkjNJh6sN17kq6n6qBbK8qa04b0GxlRPNzkpJgC8U4sbBmzKBjq/kjM+bPxcH85MtB4Nj5CQ=="
   }
 }

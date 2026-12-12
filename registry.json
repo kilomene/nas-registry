@@ -1,6 +1,6 @@
 {
-  "registryVersion": 64,
-  "generatedAt": "2026-12-11T21:50:07Z",
+  "registryVersion": 65,
+  "generatedAt": "2026-12-12T06:40:20Z",
   "publisher": "nova-ci",
   "apps": [
     {
@@ -293,25 +293,45 @@
       "category": "Tools",
       "channel": "stable",
       "latest": {
-        "versionCode": 57,
-        "versionName": "1.7.21",
+        "versionCode": 58,
+        "versionName": "1.7.22",
         "buildType": "debug",
         "apkUrl": "https://raw.githubusercontent.com/kilomene/Agt/builds/app-debug.apk.age",
         "encrypted": true,
         "encryption": "age-x25519",
-        "sizeBytes": 94293003,
-        "sha256": "985628fb82b41441f31ab717691aa49022b2d277a88e743b8e8eb4a4b3a1ff63",
-        "artifactSha256": "9e43e58cf19c2dc228e3baa022ccd21b69cafe8dee2d707f586c2d16cc7c8fa9",
+        "sizeBytes": 94305711,
+        "sha256": "0e2e98daa31a46974bbcf8be72a114f8e4d6f490613ac2fb2d3137a461423f2a",
+        "artifactSha256": "98a7ec7636b6b5b48f76e049c01c8650df22865ad64f9922606e5ed0094ef5fd",
         "signerCertSha256": "f8c593919882daea02fa755d59c24e4b02e35ca91b0ecdda4561bab44d603942",
         "minSdk": 26,
-        "publishedAt": "2026-12-11T21:50:07Z",
-        "sourceCommit": "242d4a55",
-        "changelog": "AGT Mesh arrives on the phone. AGT itself now carries family identity, peer registry, signed mesh envelopes and trust levels, and the dashboard gains a device selector with a special space for every connected device so existing dashboard features operate the selected PC or AGT device. Extension gains QR family pairing for AGT only, showing and scanning codes with trust confirmation before a peer joins, while external codes are refused plainly. Trackpad mouse mode with the classic arrow pointer, phone keyboard streaming, every road connection, internet relay, full screen visual control, Firebase own road, crash fix, USB, SD card manager, RAM reliever and every earlier feature ride along.",
+        "publishedAt": "2026-12-12T06:40:20Z",
+        "sourceCommit": "4cbb840c",
+        "changelog": "AGT phone now carries the hosting bridge to the computer. The dashboard device space operates the selected PC hosting system through the pair, deployments, logs, resources, storage, terminal, Extension, settings, add ons, domains and databases, with powerful actions held behind the approval gate. Mesh family pairing, QR Extension pairing for AGT only, trackpad mouse mode, phone keyboard streaming, every road connection, internet relay, full screen visual control, Firebase own road and every earlier feature ride along.",
         "forceUpdate": false,
         "revoked": false
       },
       "tracks": {
         "debug": {
+          "versionCode": 58,
+          "versionName": "1.7.22",
+          "buildType": "debug",
+          "apkUrl": "https://raw.githubusercontent.com/kilomene/Agt/builds/app-debug.apk.age",
+          "encrypted": true,
+          "encryption": "age-x25519",
+          "sizeBytes": 94305711,
+          "sha256": "0e2e98daa31a46974bbcf8be72a114f8e4d6f490613ac2fb2d3137a461423f2a",
+          "artifactSha256": "98a7ec7636b6b5b48f76e049c01c8650df22865ad64f9922606e5ed0094ef5fd",
+          "signerCertSha256": "f8c593919882daea02fa755d59c24e4b02e35ca91b0ecdda4561bab44d603942",
+          "minSdk": 26,
+          "publishedAt": "2026-12-12T06:40:20Z",
+          "sourceCommit": "4cbb840c",
+          "changelog": "AGT phone now carries the hosting bridge to the computer. The dashboard device space operates the selected PC hosting system through the pair, deployments, logs, resources, storage, terminal, Extension, settings, add ons, domains and databases, with powerful actions held behind the approval gate. Mesh family pairing, QR Extension pairing for AGT only, trackpad mouse mode, phone keyboard streaming, every road connection, internet relay, full screen visual control, Firebase own road and every earlier feature ride along.",
+          "forceUpdate": false,
+          "revoked": false
+        }
+      },
+      "history": [
+        {
           "versionCode": 57,
           "versionName": "1.7.21",
           "buildType": "debug",
@@ -328,9 +348,7 @@
           "changelog": "AGT Mesh arrives on the phone. AGT itself now carries family identity, peer registry, signed mesh envelopes and trust levels, and the dashboard gains a device selector with a special space for every connected device so existing dashboard features operate the selected PC or AGT device. Extension gains QR family pairing for AGT only, showing and scanning codes with trust confirmation before a peer joins, while external codes are refused plainly. Trackpad mouse mode with the classic arrow pointer, phone keyboard streaming, every road connection, internet relay, full screen visual control, Firebase own road, crash fix, USB, SD card manager, RAM reliever and every earlier feature ride along.",
           "forceUpdate": false,
           "revoked": false
-        }
-      },
-      "history": [
+        },
         {
           "versionCode": 56,
           "versionName": "1.7.20",
@@ -670,24 +688,6 @@
           "publishedAt": "2026-12-09T13:06:59Z",
           "sourceCommit": "1a04b10",
           "changelog": "The desk intake door: signed jobs and specs now reach the PocketBase desk inside the app through the tunnel, and signed reads bring job results and the phone report back. Host, Agent and Settings screens name PocketBase, and the Host live count reads the desk itself.",
-          "forceUpdate": false,
-          "revoked": false
-        },
-        {
-          "versionCode": 36,
-          "versionName": "1.7.0",
-          "buildType": "debug",
-          "apkUrl": "https://raw.githubusercontent.com/kilomene/Agt/builds/app-debug.apk.age",
-          "encrypted": true,
-          "encryption": "age-x25519",
-          "sizeBytes": 93691845,
-          "sha256": "8a29c8340025ea240c4e4c63fb7889d3cf0dd3286bdca6a62a467b68b5dc26ea",
-          "artifactSha256": "aacac46bbd25177b940ff7311166a8c2b82e11c2bb1e08e9ad4f9c816bf72813",
-          "signerCertSha256": "f8c593919882daea02fa755d59c24e4b02e35ca91b0ecdda4561bab44d603942",
-          "minSdk": 26,
-          "publishedAt": "2026-12-09T08:08:30Z",
-          "sourceCommit": "f3564fd",
-          "changelog": "The deployment platform build. PocketBase desk inside the app, the web dashboard with terminal and MacroPads, git triggers, environment profiles, load balancing, runtime provisioning, installation progress and update all, plus the dashboard hardening and the mobile side menu.",
           "forceUpdate": false,
           "revoked": false
         }
@@ -1242,6 +1242,6 @@
   "signature": {
     "alg": "Ed25519",
     "keyId": "nas-registry-1",
-    "value": "DYtwnrPoC/9xZE61edtKM1jOK7s/CRpvQ+PBqIQ7TQAOsjRbGzoVPoZThTaJEi3+j5eDJfN43/hITEQa9biVAA=="
+    "value": "+GJd8+RaQBMoNkl9bM/S9uhlHuUDlfQYJa6Gs17sz+NldoyajpeFYcvybkRRzy1GgyRvdN1kkTn18g95ctsFCg=="
   }
 }

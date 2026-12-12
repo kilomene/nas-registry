@@ -1,6 +1,6 @@
 {
-  "registryVersion": 65,
-  "generatedAt": "2026-12-12T06:40:20Z",
+  "registryVersion": 66,
+  "generatedAt": "2026-12-12T07:16:52Z",
   "publisher": "nova-ci",
   "apps": [
     {
@@ -293,25 +293,45 @@
       "category": "Tools",
       "channel": "stable",
       "latest": {
-        "versionCode": 58,
-        "versionName": "1.7.22",
+        "versionCode": 59,
+        "versionName": "1.7.23",
         "buildType": "debug",
         "apkUrl": "https://raw.githubusercontent.com/kilomene/Agt/builds/app-debug.apk.age",
         "encrypted": true,
         "encryption": "age-x25519",
-        "sizeBytes": 94305711,
-        "sha256": "0e2e98daa31a46974bbcf8be72a114f8e4d6f490613ac2fb2d3137a461423f2a",
-        "artifactSha256": "98a7ec7636b6b5b48f76e049c01c8650df22865ad64f9922606e5ed0094ef5fd",
+        "sizeBytes": 94310661,
+        "sha256": "3bf45e0015d63d77f502ab1f1b2fd64ddbbbcc4eec0d1f4acb784c6b14ab1b3a",
+        "artifactSha256": "0fcee7d530318814ddbf600f0a70567cbf6009b61d446b91d121e4cd2510f7f2",
         "signerCertSha256": "f8c593919882daea02fa755d59c24e4b02e35ca91b0ecdda4561bab44d603942",
         "minSdk": 26,
-        "publishedAt": "2026-12-12T06:40:20Z",
-        "sourceCommit": "4cbb840c",
-        "changelog": "AGT phone now carries the hosting bridge to the computer. The dashboard device space operates the selected PC hosting system through the pair, deployments, logs, resources, storage, terminal, Extension, settings, add ons, domains and databases, with powerful actions held behind the approval gate. Mesh family pairing, QR Extension pairing for AGT only, trackpad mouse mode, phone keyboard streaming, every road connection, internet relay, full screen visual control, Firebase own road and every earlier feature ride along.",
+        "publishedAt": "2026-12-12T07:16:52Z",
+        "sourceCommit": "b70e5490",
+        "changelog": "AGT fresh node bootstrap. Native binaries are bundled and pin verified on every build road, with the fresh desk start gated on them. A fresh node carries the exact five tabs, Host, Deploy, Console, Agent and Extension, from the built in bootstrap spec, and the Templates surface is gone. Node self activation code rides in the build with per node tunnel and Firebase key issuance, and stays dormant until the activation issuer is deployed and its public key is baked in. Phone hosting bridge to computer, Mesh family pairing, QR Extension pairing for AGT only, trackpad mouse mode, phone keyboard streaming, every road connection, internet relay, full screen visual control, Firebase own road and every earlier feature ride along.",
         "forceUpdate": false,
         "revoked": false
       },
       "tracks": {
         "debug": {
+          "versionCode": 59,
+          "versionName": "1.7.23",
+          "buildType": "debug",
+          "apkUrl": "https://raw.githubusercontent.com/kilomene/Agt/builds/app-debug.apk.age",
+          "encrypted": true,
+          "encryption": "age-x25519",
+          "sizeBytes": 94310661,
+          "sha256": "3bf45e0015d63d77f502ab1f1b2fd64ddbbbcc4eec0d1f4acb784c6b14ab1b3a",
+          "artifactSha256": "0fcee7d530318814ddbf600f0a70567cbf6009b61d446b91d121e4cd2510f7f2",
+          "signerCertSha256": "f8c593919882daea02fa755d59c24e4b02e35ca91b0ecdda4561bab44d603942",
+          "minSdk": 26,
+          "publishedAt": "2026-12-12T07:16:52Z",
+          "sourceCommit": "b70e5490",
+          "changelog": "AGT fresh node bootstrap. Native binaries are bundled and pin verified on every build road, with the fresh desk start gated on them. A fresh node carries the exact five tabs, Host, Deploy, Console, Agent and Extension, from the built in bootstrap spec, and the Templates surface is gone. Node self activation code rides in the build with per node tunnel and Firebase key issuance, and stays dormant until the activation issuer is deployed and its public key is baked in. Phone hosting bridge to computer, Mesh family pairing, QR Extension pairing for AGT only, trackpad mouse mode, phone keyboard streaming, every road connection, internet relay, full screen visual control, Firebase own road and every earlier feature ride along.",
+          "forceUpdate": false,
+          "revoked": false
+        }
+      },
+      "history": [
+        {
           "versionCode": 58,
           "versionName": "1.7.22",
           "buildType": "debug",
@@ -328,9 +348,7 @@
           "changelog": "AGT phone now carries the hosting bridge to the computer. The dashboard device space operates the selected PC hosting system through the pair, deployments, logs, resources, storage, terminal, Extension, settings, add ons, domains and databases, with powerful actions held behind the approval gate. Mesh family pairing, QR Extension pairing for AGT only, trackpad mouse mode, phone keyboard streaming, every road connection, internet relay, full screen visual control, Firebase own road and every earlier feature ride along.",
           "forceUpdate": false,
           "revoked": false
-        }
-      },
-      "history": [
+        },
         {
           "versionCode": 57,
           "versionName": "1.7.21",
@@ -670,24 +688,6 @@
           "publishedAt": "2026-12-09T13:36:09Z",
           "sourceCommit": "fc66e2f",
           "changelog": "The caption line under every spec screen title is gone, so the Extension screens render exactly as the approved redesign shows them. This build also carries the desk intake door and the PocketBase screens from 1.7.1.",
-          "forceUpdate": false,
-          "revoked": false
-        },
-        {
-          "versionCode": 37,
-          "versionName": "1.7.1",
-          "buildType": "debug",
-          "apkUrl": "https://raw.githubusercontent.com/kilomene/Agt/builds/app-debug.apk.age",
-          "encrypted": true,
-          "encryption": "age-x25519",
-          "sizeBytes": 93704905,
-          "sha256": "cf28d02cefebf05a76a95b25bb64dc782324d4553dc1490efff538fb7a690abd",
-          "artifactSha256": "665657947268a537b951e21a69783c9b7c50b7e3c4a6e7bfe374778ed48197f4",
-          "signerCertSha256": "f8c593919882daea02fa755d59c24e4b02e35ca91b0ecdda4561bab44d603942",
-          "minSdk": 26,
-          "publishedAt": "2026-12-09T13:06:59Z",
-          "sourceCommit": "1a04b10",
-          "changelog": "The desk intake door: signed jobs and specs now reach the PocketBase desk inside the app through the tunnel, and signed reads bring job results and the phone report back. Host, Agent and Settings screens name PocketBase, and the Host live count reads the desk itself.",
           "forceUpdate": false,
           "revoked": false
         }
@@ -1242,6 +1242,6 @@
   "signature": {
     "alg": "Ed25519",
     "keyId": "nas-registry-1",
-    "value": "+GJd8+RaQBMoNkl9bM/S9uhlHuUDlfQYJa6Gs17sz+NldoyajpeFYcvybkRRzy1GgyRvdN1kkTn18g95ctsFCg=="
+    "value": "QhXshIZGjh/AGi0mZ2sV+n6akz3w9LBTnzHb8HEzetFKoCpyQtoz9DEvabDeUPyh2hIyNlcNnYzjI4HthFCUDA=="
   }
 }

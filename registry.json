@@ -1,6 +1,6 @@
 {
-  "registryVersion": 67,
-  "generatedAt": "2026-12-12T08:37:33Z",
+  "registryVersion": 68,
+  "generatedAt": "2026-12-13T20:59:35Z",
   "publisher": "nova-ci",
   "apps": [
     {
@@ -293,25 +293,45 @@
       "category": "Tools",
       "channel": "stable",
       "latest": {
-        "versionCode": 60,
-        "versionName": "1.7.24",
+        "versionCode": 61,
+        "versionName": "1.7.25",
         "buildType": "debug",
         "apkUrl": "https://raw.githubusercontent.com/kilomene/Agt/builds/app-debug.apk.age",
         "encrypted": true,
         "encryption": "age-x25519",
-        "sizeBytes": 94313845,
-        "sha256": "c79545848e6fee46b42a7a025fe404da2f199d9ec1224d6e260e9470d111a4fd",
-        "artifactSha256": "312b2c2ae7a6daae6b2bf9336ebb9f02243f3f0106178277bfde439e92109cc3",
+        "sizeBytes": 94422289,
+        "sha256": "a0845f1fe404e873899508c94657c3f73e90a75b203023faf692e1e16c215673",
+        "artifactSha256": "ca96661c89c034559c8f7ebd533e799c0f7d27cc700032c68acdd25af4805ca6",
         "signerCertSha256": "f8c593919882daea02fa755d59c24e4b02e35ca91b0ecdda4561bab44d603942",
         "minSdk": 26,
-        "publishedAt": "2026-12-12T08:37:33Z",
-        "sourceCommit": "e4706f18",
-        "changelog": "AGT relay health truth and heartbeat door. The phone now reports relay health honestly and carries a heartbeat door so a paired computer road can be judged live instead of guessed. Fresh node bootstrap, exact five tabs, phone hosting bridge to computer, Mesh family pairing, QR Extension pairing for AGT only, trackpad mouse mode, phone keyboard streaming, every road connection, internet relay, full screen visual control, Firebase own road and every earlier feature ride along.",
+        "publishedAt": "2026-12-13T20:59:35Z",
+        "sourceCommit": "64a0e980",
+        "changelog": "One dashboard fleet road, watchdog heartbeat and interactive desktop. Pick any family phone inside one dashboard and the same sections operate that selected phone through a signed fleet road with offline queue, trust gates, replay defence and audit. The watchdog heartbeat compares desired state against actual truth and heals deployments the watcher missed, while deliberate stop and RAM resting stay respected. XFCE desktop control becomes interactive for the owner, Chromium returns inside XFCE with a persistent profile, and the core desktop and gates stay protected while browser work sheds first under memory pressure.",
         "forceUpdate": false,
         "revoked": false
       },
       "tracks": {
         "debug": {
+          "versionCode": 61,
+          "versionName": "1.7.25",
+          "buildType": "debug",
+          "apkUrl": "https://raw.githubusercontent.com/kilomene/Agt/builds/app-debug.apk.age",
+          "encrypted": true,
+          "encryption": "age-x25519",
+          "sizeBytes": 94422289,
+          "sha256": "a0845f1fe404e873899508c94657c3f73e90a75b203023faf692e1e16c215673",
+          "artifactSha256": "ca96661c89c034559c8f7ebd533e799c0f7d27cc700032c68acdd25af4805ca6",
+          "signerCertSha256": "f8c593919882daea02fa755d59c24e4b02e35ca91b0ecdda4561bab44d603942",
+          "minSdk": 26,
+          "publishedAt": "2026-12-13T20:59:35Z",
+          "sourceCommit": "64a0e980",
+          "changelog": "One dashboard fleet road, watchdog heartbeat and interactive desktop. Pick any family phone inside one dashboard and the same sections operate that selected phone through a signed fleet road with offline queue, trust gates, replay defence and audit. The watchdog heartbeat compares desired state against actual truth and heals deployments the watcher missed, while deliberate stop and RAM resting stay respected. XFCE desktop control becomes interactive for the owner, Chromium returns inside XFCE with a persistent profile, and the core desktop and gates stay protected while browser work sheds first under memory pressure.",
+          "forceUpdate": false,
+          "revoked": false
+        }
+      },
+      "history": [
+        {
           "versionCode": 60,
           "versionName": "1.7.24",
           "buildType": "debug",
@@ -328,9 +348,7 @@
           "changelog": "AGT relay health truth and heartbeat door. The phone now reports relay health honestly and carries a heartbeat door so a paired computer road can be judged live instead of guessed. Fresh node bootstrap, exact five tabs, phone hosting bridge to computer, Mesh family pairing, QR Extension pairing for AGT only, trackpad mouse mode, phone keyboard streaming, every road connection, internet relay, full screen visual control, Firebase own road and every earlier feature ride along.",
           "forceUpdate": false,
           "revoked": false
-        }
-      },
-      "history": [
+        },
         {
           "versionCode": 59,
           "versionName": "1.7.23",
@@ -670,24 +688,6 @@
           "publishedAt": "2026-12-09T16:29:17Z",
           "sourceCommit": "1bac1af",
           "changelog": "The desk can be reached by the app again: Android was refusing the app its own loopback calls to the PocketBase desk, and this build permits cleartext for the loopback only, every other destination stays HTTPS only. The Settings screen now shows the desk state in words, with the failure itself when it cannot start.",
-          "forceUpdate": false,
-          "revoked": false
-        },
-        {
-          "versionCode": 39,
-          "versionName": "1.7.3",
-          "buildType": "debug",
-          "apkUrl": "https://raw.githubusercontent.com/kilomene/Agt/builds/app-debug.apk.age",
-          "encrypted": true,
-          "encryption": "age-x25519",
-          "sizeBytes": 93709089,
-          "sha256": "92b5d2715d0b3c361d78e5575e9677a27c628f3f6f29b29b1c851eb94a3acab4",
-          "artifactSha256": "0cb76f0c72a059640017a3597c30f2637360e9bf7e3851b5b79b2947c310acad",
-          "signerCertSha256": "f8c593919882daea02fa755d59c24e4b02e35ca91b0ecdda4561bab44d603942",
-          "minSdk": 26,
-          "publishedAt": "2026-12-09T15:48:17Z",
-          "sourceCommit": "f80579d",
-          "changelog": "The website dashboard now sets its own password: open agt.novamail.store, type the setup code shown in the app Settings screen, and choose the dashboard password right there on the website. This build also carries the desk intake door, the PocketBase screens, and the caption removal from 1.7.2.",
           "forceUpdate": false,
           "revoked": false
         }
@@ -1242,6 +1242,6 @@
   "signature": {
     "alg": "Ed25519",
     "keyId": "nas-registry-1",
-    "value": "ZfO/Q/UNVqOa6yNkjNJh6sN17kq6n6qBbK8qa04b0GxlRPNzkpJgC8U4sbBmzKBjq/kjM+bPxcH85MtB4Nj5CQ=="
+    "value": "UexEDFCo/3NE0lKgX8AvZkl/HD1c3nTl7hjEPSSSACj7ANs6mLPdj2nKk9CMgT2T7twhkpM40La9f1QRhWFUDA=="
   }
 }

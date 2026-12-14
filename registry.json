@@ -1,6 +1,6 @@
 {
-  "registryVersion": 69,
-  "generatedAt": "2026-12-14T07:29:20Z",
+  "registryVersion": 70,
+  "generatedAt": "2026-12-14T07:37:46Z",
   "publisher": "nova-ci",
   "apps": [
     {
@@ -293,25 +293,45 @@
       "category": "Tools",
       "channel": "stable",
       "latest": {
-        "versionCode": 62,
-        "versionName": "1.7.26",
+        "versionCode": 63,
+        "versionName": "1.7.27",
         "buildType": "debug",
         "apkUrl": "https://raw.githubusercontent.com/kilomene/Agt/builds/app-debug.apk.age",
         "encrypted": true,
         "encryption": "age-x25519",
-        "sizeBytes": 94422737,
-        "sha256": "beb27653a9a722fa68019af36a323902577329e9f309c67ed89a8cdea89f9d21",
-        "artifactSha256": "b160638807c9ab607e92dc3d9125ef7d624a296f497d83170450f92d3c222ef2",
+        "sizeBytes": 94431917,
+        "sha256": "b5b0dcd9c8348d3e591db231844321cbd026410450dff78501ee5954107afdd5",
+        "artifactSha256": "4a13b886531792493190fc88a3d67cbbb37b0b8fa3104914caa6fd4d4adb07c5",
         "signerCertSha256": "f8c593919882daea02fa755d59c24e4b02e35ca91b0ecdda4561bab44d603942",
         "minSdk": 26,
-        "publishedAt": "2026-12-14T07:29:20Z",
-        "sourceCommit": "4a7fb8a8",
-        "changelog": "Agents page now always shows Phoenix main first with full desktop and watch link text beside the Open buttons for the signed in owner, even when no other agents are admitted. Desktop supervision watches every piece of the stack and heals cleanly when any piece dies.",
+        "publishedAt": "2026-12-14T07:37:46Z",
+        "sourceCommit": "82c66160",
+        "changelog": "Memory guard and kill detection. AGT uses its root grant to pin itself and its critical children outside the low memory killer reach and reads the score back as proof. RAM accounting counts the whole process tree so Chromium children inside watch and desktop loads are measured honestly and browser work sheds first while the core stays protected. Watchdog telemetry now reports memory available, swap used, browser process count and memory, pin result, and which desired piece died last with reason and time.",
         "forceUpdate": false,
         "revoked": false
       },
       "tracks": {
         "debug": {
+          "versionCode": 63,
+          "versionName": "1.7.27",
+          "buildType": "debug",
+          "apkUrl": "https://raw.githubusercontent.com/kilomene/Agt/builds/app-debug.apk.age",
+          "encrypted": true,
+          "encryption": "age-x25519",
+          "sizeBytes": 94431917,
+          "sha256": "b5b0dcd9c8348d3e591db231844321cbd026410450dff78501ee5954107afdd5",
+          "artifactSha256": "4a13b886531792493190fc88a3d67cbbb37b0b8fa3104914caa6fd4d4adb07c5",
+          "signerCertSha256": "f8c593919882daea02fa755d59c24e4b02e35ca91b0ecdda4561bab44d603942",
+          "minSdk": 26,
+          "publishedAt": "2026-12-14T07:37:46Z",
+          "sourceCommit": "82c66160",
+          "changelog": "Memory guard and kill detection. AGT uses its root grant to pin itself and its critical children outside the low memory killer reach and reads the score back as proof. RAM accounting counts the whole process tree so Chromium children inside watch and desktop loads are measured honestly and browser work sheds first while the core stays protected. Watchdog telemetry now reports memory available, swap used, browser process count and memory, pin result, and which desired piece died last with reason and time.",
+          "forceUpdate": false,
+          "revoked": false
+        }
+      },
+      "history": [
+        {
           "versionCode": 62,
           "versionName": "1.7.26",
           "buildType": "debug",
@@ -328,9 +348,7 @@
           "changelog": "Agents page now always shows Phoenix main first with full desktop and watch link text beside the Open buttons for the signed in owner, even when no other agents are admitted. Desktop supervision watches every piece of the stack and heals cleanly when any piece dies.",
           "forceUpdate": false,
           "revoked": false
-        }
-      },
-      "history": [
+        },
         {
           "versionCode": 61,
           "versionName": "1.7.25",
@@ -670,24 +688,6 @@
           "publishedAt": "2026-12-09T22:50:58Z",
           "sourceCommit": "195c70f",
           "changelog": "The job poll asks the desk without a sort the desk cannot answer, so pending jobs are picked up again and the Firebase key and crash log pull can land.",
-          "forceUpdate": false,
-          "revoked": false
-        },
-        {
-          "versionCode": 41,
-          "versionName": "1.7.5",
-          "buildType": "debug",
-          "apkUrl": "https://raw.githubusercontent.com/kilomene/Agt/builds/app-debug.apk.age",
-          "encrypted": true,
-          "encryption": "age-x25519",
-          "sizeBytes": 93711114,
-          "sha256": "93633aef9b0b814ed726d96396c95a752b49fbcc88e0c05337e4691c256244c8",
-          "artifactSha256": "7495c04fd1d9c27a55cb61e799edf81cfe3c774a8efb324d98cef5894e3397b8",
-          "signerCertSha256": "f8c593919882daea02fa755d59c24e4b02e35ca91b0ecdda4561bab44d603942",
-          "minSdk": 26,
-          "publishedAt": "2026-12-09T18:33:58Z",
-          "sourceCommit": "878369a",
-          "changelog": "Jobs held by the desk now always get picked up: a claim that is refused once no longer makes the app skip that job forever, and a failed job poll now reports its reason in telemetry instead of staying silent. The Firebase key delivery that was stuck behind this lands on its own once this build is on.",
           "forceUpdate": false,
           "revoked": false
         }
@@ -1242,6 +1242,6 @@
   "signature": {
     "alg": "Ed25519",
     "keyId": "nas-registry-1",
-    "value": "y3wwYnS+PGS6o0zrB4krge8sqta7fXzJb0zk/viGN2nvmALbp+qsn2fZ/uIaLBw46lzg0Pl46gdfLSsYAO72Dg=="
+    "value": "xXnVZUounRL0sebjx5yVMiFfLnao99QI1UwKspJXJJ2XgARPuUUrllKTUOS7tVCPTlHgq1kIye5Sl7rvEpz9AA=="
   }
 }

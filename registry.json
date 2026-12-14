@@ -1,6 +1,6 @@
 {
-  "registryVersion": 70,
-  "generatedAt": "2026-12-14T07:37:46Z",
+  "registryVersion": 71,
+  "generatedAt": "2026-12-14T15:40:16Z",
   "publisher": "nova-ci",
   "apps": [
     {
@@ -293,25 +293,45 @@
       "category": "Tools",
       "channel": "stable",
       "latest": {
-        "versionCode": 63,
-        "versionName": "1.7.27",
+        "versionCode": 64,
+        "versionName": "1.7.28",
         "buildType": "debug",
         "apkUrl": "https://raw.githubusercontent.com/kilomene/Agt/builds/app-debug.apk.age",
         "encrypted": true,
         "encryption": "age-x25519",
-        "sizeBytes": 94431917,
-        "sha256": "b5b0dcd9c8348d3e591db231844321cbd026410450dff78501ee5954107afdd5",
-        "artifactSha256": "4a13b886531792493190fc88a3d67cbbb37b0b8fa3104914caa6fd4d4adb07c5",
+        "sizeBytes": 94432177,
+        "sha256": "0be6096a74effb2bd702aecc1028764fabde5a0060af613b5308f461703f5395",
+        "artifactSha256": "8ea17f1f24c92d930c0a360201f8e92cae66b143b6f901ad409133fa45d92bab",
         "signerCertSha256": "f8c593919882daea02fa755d59c24e4b02e35ca91b0ecdda4561bab44d603942",
         "minSdk": 26,
-        "publishedAt": "2026-12-14T07:37:46Z",
-        "sourceCommit": "82c66160",
-        "changelog": "Memory guard and kill detection. AGT uses its root grant to pin itself and its critical children outside the low memory killer reach and reads the score back as proof. RAM accounting counts the whole process tree so Chromium children inside watch and desktop loads are measured honestly and browser work sheds first while the core stays protected. Watchdog telemetry now reports memory available, swap used, browser process count and memory, pin result, and which desired piece died last with reason and time.",
+        "publishedAt": "2026-12-14T15:40:16Z",
+        "sourceCommit": "30f2fc43",
+        "changelog": "Dashboard favicon. The dashboard now links the AGT layers mark in every page head and serves it at both icon paths, so the browser tab carries the AGT mark on the sign in page and everywhere after.",
         "forceUpdate": false,
         "revoked": false
       },
       "tracks": {
         "debug": {
+          "versionCode": 64,
+          "versionName": "1.7.28",
+          "buildType": "debug",
+          "apkUrl": "https://raw.githubusercontent.com/kilomene/Agt/builds/app-debug.apk.age",
+          "encrypted": true,
+          "encryption": "age-x25519",
+          "sizeBytes": 94432177,
+          "sha256": "0be6096a74effb2bd702aecc1028764fabde5a0060af613b5308f461703f5395",
+          "artifactSha256": "8ea17f1f24c92d930c0a360201f8e92cae66b143b6f901ad409133fa45d92bab",
+          "signerCertSha256": "f8c593919882daea02fa755d59c24e4b02e35ca91b0ecdda4561bab44d603942",
+          "minSdk": 26,
+          "publishedAt": "2026-12-14T15:40:16Z",
+          "sourceCommit": "30f2fc43",
+          "changelog": "Dashboard favicon. The dashboard now links the AGT layers mark in every page head and serves it at both icon paths, so the browser tab carries the AGT mark on the sign in page and everywhere after.",
+          "forceUpdate": false,
+          "revoked": false
+        }
+      },
+      "history": [
+        {
           "versionCode": 63,
           "versionName": "1.7.27",
           "buildType": "debug",
@@ -328,9 +348,7 @@
           "changelog": "Memory guard and kill detection. AGT uses its root grant to pin itself and its critical children outside the low memory killer reach and reads the score back as proof. RAM accounting counts the whole process tree so Chromium children inside watch and desktop loads are measured honestly and browser work sheds first while the core stays protected. Watchdog telemetry now reports memory available, swap used, browser process count and memory, pin result, and which desired piece died last with reason and time.",
           "forceUpdate": false,
           "revoked": false
-        }
-      },
-      "history": [
+        },
         {
           "versionCode": 62,
           "versionName": "1.7.26",
@@ -670,24 +688,6 @@
           "publishedAt": "2026-12-10T10:02:38Z",
           "sourceCommit": "442b4e0",
           "changelog": "The dashboard is now a live web app. Sections switch in place with no page loads, the Overview shows live phone readings with charts and bars, and the Terminal is a real console you type straight into. Sign in proof now survives app restarts, and the job pickup fix from 1.7.6 rides along.",
-          "forceUpdate": false,
-          "revoked": false
-        },
-        {
-          "versionCode": 42,
-          "versionName": "1.7.6",
-          "buildType": "debug",
-          "apkUrl": "https://raw.githubusercontent.com/kilomene/Agt/builds/app-debug.apk.age",
-          "encrypted": true,
-          "encryption": "age-x25519",
-          "sizeBytes": 93710902,
-          "sha256": "318e36343e42afd3ae63d5add692dc189821de66e607d3567fdc3c74d72e2b7e",
-          "artifactSha256": "9419504ad14610a04ce77f56767ad42b8c9dcc04de7025f75b8586c146a6248f",
-          "signerCertSha256": "f8c593919882daea02fa755d59c24e4b02e35ca91b0ecdda4561bab44d603942",
-          "minSdk": 26,
-          "publishedAt": "2026-12-09T22:50:58Z",
-          "sourceCommit": "195c70f",
-          "changelog": "The job poll asks the desk without a sort the desk cannot answer, so pending jobs are picked up again and the Firebase key and crash log pull can land.",
           "forceUpdate": false,
           "revoked": false
         }
@@ -1242,6 +1242,6 @@
   "signature": {
     "alg": "Ed25519",
     "keyId": "nas-registry-1",
-    "value": "xXnVZUounRL0sebjx5yVMiFfLnao99QI1UwKspJXJJ2XgARPuUUrllKTUOS7tVCPTlHgq1kIye5Sl7rvEpz9AA=="
+    "value": "DBzZRcVpGjlbVqvKVD6FJVVMEE6s7urn+yomAG/WLp9+vzisLuUc6a3TkOcM5z+EIid5B3zJVIOl5GqbojB/BA=="
   }
 }

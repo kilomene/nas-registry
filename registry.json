@@ -1,6 +1,6 @@
 {
-  "registryVersion": 71,
-  "generatedAt": "2026-12-14T15:40:16Z",
+  "registryVersion": 72,
+  "generatedAt": "2026-12-16T06:42:34Z",
   "publisher": "nova-ci",
   "apps": [
     {
@@ -293,25 +293,45 @@
       "category": "Tools",
       "channel": "stable",
       "latest": {
-        "versionCode": 64,
-        "versionName": "1.7.28",
+        "versionCode": 65,
+        "versionName": "1.7.29",
         "buildType": "debug",
         "apkUrl": "https://raw.githubusercontent.com/kilomene/Agt/builds/app-debug.apk.age",
         "encrypted": true,
         "encryption": "age-x25519",
-        "sizeBytes": 94432177,
-        "sha256": "0be6096a74effb2bd702aecc1028764fabde5a0060af613b5308f461703f5395",
-        "artifactSha256": "8ea17f1f24c92d930c0a360201f8e92cae66b143b6f901ad409133fa45d92bab",
+        "sizeBytes": 94435021,
+        "sha256": "cd4f2ca6df54f47e53f7d554c86d43bbac47ca31f8d60dea34935e53c023f95e",
+        "artifactSha256": "5d12b94cdfde3236ae5400a92da8ade058a283310dfc0dbdbb32524207ab0b5b",
         "signerCertSha256": "f8c593919882daea02fa755d59c24e4b02e35ca91b0ecdda4561bab44d603942",
         "minSdk": 26,
-        "publishedAt": "2026-12-14T15:40:16Z",
-        "sourceCommit": "30f2fc43",
-        "changelog": "Dashboard favicon. The dashboard now links the AGT layers mark in every page head and serves it at both icon paths, so the browser tab carries the AGT mark on the sign in page and everywhere after.",
+        "publishedAt": "2026-12-16T06:42:34Z",
+        "sourceCommit": "2a80a94b",
+        "changelog": "Agent scoped job reads and continuous root pin. Each admitted agent now reads its own job results with its own key, peer agents never see each other work, and the main agent keeps the full admin view. The root memory pin now finds su in its real home, covers desktop children, leaves Chromium killable, and reapplies itself whenever Android rewrites the score.",
         "forceUpdate": false,
         "revoked": false
       },
       "tracks": {
         "debug": {
+          "versionCode": 65,
+          "versionName": "1.7.29",
+          "buildType": "debug",
+          "apkUrl": "https://raw.githubusercontent.com/kilomene/Agt/builds/app-debug.apk.age",
+          "encrypted": true,
+          "encryption": "age-x25519",
+          "sizeBytes": 94435021,
+          "sha256": "cd4f2ca6df54f47e53f7d554c86d43bbac47ca31f8d60dea34935e53c023f95e",
+          "artifactSha256": "5d12b94cdfde3236ae5400a92da8ade058a283310dfc0dbdbb32524207ab0b5b",
+          "signerCertSha256": "f8c593919882daea02fa755d59c24e4b02e35ca91b0ecdda4561bab44d603942",
+          "minSdk": 26,
+          "publishedAt": "2026-12-16T06:42:34Z",
+          "sourceCommit": "2a80a94b",
+          "changelog": "Agent scoped job reads and continuous root pin. Each admitted agent now reads its own job results with its own key, peer agents never see each other work, and the main agent keeps the full admin view. The root memory pin now finds su in its real home, covers desktop children, leaves Chromium killable, and reapplies itself whenever Android rewrites the score.",
+          "forceUpdate": false,
+          "revoked": false
+        }
+      },
+      "history": [
+        {
           "versionCode": 64,
           "versionName": "1.7.28",
           "buildType": "debug",
@@ -328,9 +348,7 @@
           "changelog": "Dashboard favicon. The dashboard now links the AGT layers mark in every page head and serves it at both icon paths, so the browser tab carries the AGT mark on the sign in page and everywhere after.",
           "forceUpdate": false,
           "revoked": false
-        }
-      },
-      "history": [
+        },
         {
           "versionCode": 63,
           "versionName": "1.7.27",
@@ -670,24 +688,6 @@
           "publishedAt": "2026-12-10T10:25:30Z",
           "sourceCommit": "4868677",
           "changelog": "The dashboard Storage crash is fixed at the source. Storage roots now come from the provider instead of the section calling itself until the stack overflowed, so opening Storage no longer kills the app.",
-          "forceUpdate": false,
-          "revoked": false
-        },
-        {
-          "versionCode": 43,
-          "versionName": "1.7.7",
-          "buildType": "debug",
-          "apkUrl": "https://raw.githubusercontent.com/kilomene/Agt/builds/app-debug.apk.age",
-          "encrypted": true,
-          "encryption": "age-x25519",
-          "sizeBytes": 93730106,
-          "sha256": "28a6493c5e1e4518e917f0f94fd0eaa5a88ad8c57696e74517d79df4e7a7ec95",
-          "artifactSha256": "9b0425963e312d025d3f80286a9d33e8d9f8a48bc3e500d6dfedd7914d41275d",
-          "signerCertSha256": "f8c593919882daea02fa755d59c24e4b02e35ca91b0ecdda4561bab44d603942",
-          "minSdk": 26,
-          "publishedAt": "2026-12-10T10:02:38Z",
-          "sourceCommit": "442b4e0",
-          "changelog": "The dashboard is now a live web app. Sections switch in place with no page loads, the Overview shows live phone readings with charts and bars, and the Terminal is a real console you type straight into. Sign in proof now survives app restarts, and the job pickup fix from 1.7.6 rides along.",
           "forceUpdate": false,
           "revoked": false
         }
@@ -1242,6 +1242,6 @@
   "signature": {
     "alg": "Ed25519",
     "keyId": "nas-registry-1",
-    "value": "DBzZRcVpGjlbVqvKVD6FJVVMEE6s7urn+yomAG/WLp9+vzisLuUc6a3TkOcM5z+EIid5B3zJVIOl5GqbojB/BA=="
+    "value": "Nval2l2YOdH+3qaCG5dmkfbxpiZxkJMokoC7pHgC4TcIcCfRPaXm/0uFw9UVRXFgIC13Wy1YKIHFykDefPQCAQ=="
   }
 }

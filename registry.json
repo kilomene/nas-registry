@@ -1,6 +1,6 @@
 {
-  "registryVersion": 72,
-  "generatedAt": "2026-12-16T06:42:34Z",
+  "registryVersion": 73,
+  "generatedAt": "2026-12-16T16:21:00Z",
   "publisher": "nova-ci",
   "apps": [
     {
@@ -293,25 +293,45 @@
       "category": "Tools",
       "channel": "stable",
       "latest": {
-        "versionCode": 65,
-        "versionName": "1.7.29",
+        "versionCode": 66,
+        "versionName": "1.7.30",
         "buildType": "debug",
         "apkUrl": "https://raw.githubusercontent.com/kilomene/Agt/builds/app-debug.apk.age",
         "encrypted": true,
         "encryption": "age-x25519",
-        "sizeBytes": 94435021,
-        "sha256": "cd4f2ca6df54f47e53f7d554c86d43bbac47ca31f8d60dea34935e53c023f95e",
-        "artifactSha256": "5d12b94cdfde3236ae5400a92da8ade058a283310dfc0dbdbb32524207ab0b5b",
+        "sizeBytes": 94439881,
+        "sha256": "0c0b3a99a6b2d548fb667566043924c7ae7141d8e9b9ce10f79ba9a39cc8c23c",
+        "artifactSha256": "022311585dbf75741df7ac5fece06e2f8ca40ae5f1b39019d03c174070b50510",
         "signerCertSha256": "f8c593919882daea02fa755d59c24e4b02e35ca91b0ecdda4561bab44d603942",
         "minSdk": 26,
-        "publishedAt": "2026-12-16T06:42:34Z",
-        "sourceCommit": "2a80a94b",
-        "changelog": "Agent scoped job reads and continuous root pin. Each admitted agent now reads its own job results with its own key, peer agents never see each other work, and the main agent keeps the full admin view. The root memory pin now finds su in its real home, covers desktop children, leaves Chromium killable, and reapplies itself whenever Android rewrites the score.",
+        "publishedAt": "2026-12-16T16:21:00Z",
+        "sourceCommit": "faa8afa",
+        "changelog": "Own session and complete own logs. Each admitted agent now reads its own XFCE permanent viewer link, its own deployments and its complete own log including live tail lines through signed jobs, while peer agents never see another agent session, deployment or log. The main agent keeps the full admin view.",
         "forceUpdate": false,
         "revoked": false
       },
       "tracks": {
         "debug": {
+          "versionCode": 66,
+          "versionName": "1.7.30",
+          "buildType": "debug",
+          "apkUrl": "https://raw.githubusercontent.com/kilomene/Agt/builds/app-debug.apk.age",
+          "encrypted": true,
+          "encryption": "age-x25519",
+          "sizeBytes": 94439881,
+          "sha256": "0c0b3a99a6b2d548fb667566043924c7ae7141d8e9b9ce10f79ba9a39cc8c23c",
+          "artifactSha256": "022311585dbf75741df7ac5fece06e2f8ca40ae5f1b39019d03c174070b50510",
+          "signerCertSha256": "f8c593919882daea02fa755d59c24e4b02e35ca91b0ecdda4561bab44d603942",
+          "minSdk": 26,
+          "publishedAt": "2026-12-16T16:21:00Z",
+          "sourceCommit": "faa8afa",
+          "changelog": "Own session and complete own logs. Each admitted agent now reads its own XFCE permanent viewer link, its own deployments and its complete own log including live tail lines through signed jobs, while peer agents never see another agent session, deployment or log. The main agent keeps the full admin view.",
+          "forceUpdate": false,
+          "revoked": false
+        }
+      },
+      "history": [
+        {
           "versionCode": 65,
           "versionName": "1.7.29",
           "buildType": "debug",
@@ -328,9 +348,7 @@
           "changelog": "Agent scoped job reads and continuous root pin. Each admitted agent now reads its own job results with its own key, peer agents never see each other work, and the main agent keeps the full admin view. The root memory pin now finds su in its real home, covers desktop children, leaves Chromium killable, and reapplies itself whenever Android rewrites the score.",
           "forceUpdate": false,
           "revoked": false
-        }
-      },
-      "history": [
+        },
         {
           "versionCode": 64,
           "versionName": "1.7.28",
@@ -670,24 +688,6 @@
           "publishedAt": "2026-12-10T13:03:37Z",
           "sourceCommit": "7f3a919",
           "changelog": "The Extension section now draws the approved design exactly. Search fields sit as one quiet box with the hint inside, status words carry their colors, storage shows boxed tiles and folders open into their own screen, and the dashboard Storage crash fix is carried forward.",
-          "forceUpdate": false,
-          "revoked": false
-        },
-        {
-          "versionCode": 44,
-          "versionName": "1.7.8",
-          "buildType": "debug",
-          "apkUrl": "https://raw.githubusercontent.com/kilomene/Agt/builds/app-debug.apk.age",
-          "encrypted": true,
-          "encryption": "age-x25519",
-          "sizeBytes": 93730070,
-          "sha256": "b86f198416a3bb99e7cf2a543a54571d2260ed045c299aeb5b3daaee2fdcd5da",
-          "artifactSha256": "88ca949b842279aa78f3d43573ad3a2a47dbdd5dc0b017c16177737afcc96594",
-          "signerCertSha256": "f8c593919882daea02fa755d59c24e4b02e35ca91b0ecdda4561bab44d603942",
-          "minSdk": 26,
-          "publishedAt": "2026-12-10T10:25:30Z",
-          "sourceCommit": "4868677",
-          "changelog": "The dashboard Storage crash is fixed at the source. Storage roots now come from the provider instead of the section calling itself until the stack overflowed, so opening Storage no longer kills the app.",
           "forceUpdate": false,
           "revoked": false
         }
@@ -1242,6 +1242,6 @@
   "signature": {
     "alg": "Ed25519",
     "keyId": "nas-registry-1",
-    "value": "Nval2l2YOdH+3qaCG5dmkfbxpiZxkJMokoC7pHgC4TcIcCfRPaXm/0uFw9UVRXFgIC13Wy1YKIHFykDefPQCAQ=="
+    "value": "NVrB8N1ar+TIrABIHSJYQOHUMcPjnaJrCCrlUAWNentz1A5IHbaZ7BGCzWe25zc7cfzG2COWG2T8co0FKb7tDw=="
   }
 }

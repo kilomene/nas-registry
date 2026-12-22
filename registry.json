@@ -1,6 +1,6 @@
 {
-  "registryVersion": 73,
-  "generatedAt": "2026-12-16T16:21:00Z",
+  "registryVersion": 74,
+  "generatedAt": "2026-12-22T09:31:34Z",
   "publisher": "nova-ci",
   "apps": [
     {
@@ -293,25 +293,45 @@
       "category": "Tools",
       "channel": "stable",
       "latest": {
-        "versionCode": 66,
-        "versionName": "1.7.30",
+        "versionCode": 67,
+        "versionName": "1.7.31",
         "buildType": "debug",
         "apkUrl": "https://raw.githubusercontent.com/kilomene/Agt/builds/app-debug.apk.age",
         "encrypted": true,
         "encryption": "age-x25519",
-        "sizeBytes": 94439881,
-        "sha256": "0c0b3a99a6b2d548fb667566043924c7ae7141d8e9b9ce10f79ba9a39cc8c23c",
-        "artifactSha256": "022311585dbf75741df7ac5fece06e2f8ca40ae5f1b39019d03c174070b50510",
+        "sizeBytes": 102371627,
+        "sha256": "9c4dd9ebef2fcba2f699b7c098cda6b16b708da0fcd7864a9257d546dc793280",
+        "artifactSha256": "8c55d4d3cf76885048ca56e9639ac0531721072e8e7258b608cf0f5449cdf8bb",
         "signerCertSha256": "f8c593919882daea02fa755d59c24e4b02e35ca91b0ecdda4561bab44d603942",
         "minSdk": 26,
-        "publishedAt": "2026-12-16T16:21:00Z",
-        "sourceCommit": "faa8afa",
-        "changelog": "Own session and complete own logs. Each admitted agent now reads its own XFCE permanent viewer link, its own deployments and its complete own log including live tail lines through signed jobs, while peer agents never see another agent session, deployment or log. The main agent keeps the full admin view.",
+        "publishedAt": "2026-12-22T09:31:34Z",
+        "sourceCommit": "e03c32a",
+        "changelog": "Supervisor desired state, hard screen off power diet, NovaBase v0.1.9 desk replacing PocketBase, and Control Center tile. Deliberate stops stay off, meant running deployments heal, dark polling stretches hard, and one tap tile starts AGT with guarded stop.",
         "forceUpdate": false,
         "revoked": false
       },
       "tracks": {
         "debug": {
+          "versionCode": 67,
+          "versionName": "1.7.31",
+          "buildType": "debug",
+          "apkUrl": "https://raw.githubusercontent.com/kilomene/Agt/builds/app-debug.apk.age",
+          "encrypted": true,
+          "encryption": "age-x25519",
+          "sizeBytes": 102371627,
+          "sha256": "9c4dd9ebef2fcba2f699b7c098cda6b16b708da0fcd7864a9257d546dc793280",
+          "artifactSha256": "8c55d4d3cf76885048ca56e9639ac0531721072e8e7258b608cf0f5449cdf8bb",
+          "signerCertSha256": "f8c593919882daea02fa755d59c24e4b02e35ca91b0ecdda4561bab44d603942",
+          "minSdk": 26,
+          "publishedAt": "2026-12-22T09:31:34Z",
+          "sourceCommit": "e03c32a",
+          "changelog": "Supervisor desired state, hard screen off power diet, NovaBase v0.1.9 desk replacing PocketBase, and Control Center tile. Deliberate stops stay off, meant running deployments heal, dark polling stretches hard, and one tap tile starts AGT with guarded stop.",
+          "forceUpdate": false,
+          "revoked": false
+        }
+      },
+      "history": [
+        {
           "versionCode": 66,
           "versionName": "1.7.30",
           "buildType": "debug",
@@ -328,9 +348,7 @@
           "changelog": "Own session and complete own logs. Each admitted agent now reads its own XFCE permanent viewer link, its own deployments and its complete own log including live tail lines through signed jobs, while peer agents never see another agent session, deployment or log. The main agent keeps the full admin view.",
           "forceUpdate": false,
           "revoked": false
-        }
-      },
-      "history": [
+        },
         {
           "versionCode": 65,
           "versionName": "1.7.29",
@@ -670,24 +688,6 @@
           "publishedAt": "2026-12-10T14:48:12Z",
           "sourceCommit": "ef8cd81",
           "changelog": "Dashboard sign in now works from every browser, so the dashboard serves both the owner and Phoenix as designed. Overview charts draw bigger with area fill and grid lines, and registry card text is capped to the approved design so long descriptions no longer flood the screen.",
-          "forceUpdate": false,
-          "revoked": false
-        },
-        {
-          "versionCode": 45,
-          "versionName": "1.7.9",
-          "buildType": "debug",
-          "apkUrl": "https://raw.githubusercontent.com/kilomene/Agt/builds/app-debug.apk.age",
-          "encrypted": true,
-          "encryption": "age-x25519",
-          "sizeBytes": 93769550,
-          "sha256": "18d3508837f79540cd7097dc1878f035d6fb3eb1b6232fafb0791835d407c870",
-          "artifactSha256": "c27ffbac4905e03a7d417631a10e2be435748e30cb00e08aee614b556460fef6",
-          "signerCertSha256": "f8c593919882daea02fa755d59c24e4b02e35ca91b0ecdda4561bab44d603942",
-          "minSdk": 26,
-          "publishedAt": "2026-12-10T13:03:37Z",
-          "sourceCommit": "7f3a919",
-          "changelog": "The Extension section now draws the approved design exactly. Search fields sit as one quiet box with the hint inside, status words carry their colors, storage shows boxed tiles and folders open into their own screen, and the dashboard Storage crash fix is carried forward.",
           "forceUpdate": false,
           "revoked": false
         }
@@ -1242,6 +1242,6 @@
   "signature": {
     "alg": "Ed25519",
     "keyId": "nas-registry-1",
-    "value": "NVrB8N1ar+TIrABIHSJYQOHUMcPjnaJrCCrlUAWNentz1A5IHbaZ7BGCzWe25zc7cfzG2COWG2T8co0FKb7tDw=="
+    "value": "nlJXnLXQyXQT16mZfwrVpE7uiviLt8ZiXeCzRqAP+l0Tl/r50S/37hxqHx+PL7/XegDFUQkvaV0Dd5x0+tVeDQ=="
   }
 }

@@ -1,6 +1,6 @@
 {
-  "registryVersion": 76,
-  "generatedAt": "2026-12-22T18:27:07Z",
+  "registryVersion": 77,
+  "generatedAt": "2026-12-22T20:40:50Z",
   "publisher": "nova-ci",
   "apps": [
     {
@@ -293,25 +293,45 @@
       "category": "Tools",
       "channel": "stable",
       "latest": {
-        "versionCode": 69,
-        "versionName": "1.7.33",
+        "versionCode": 70,
+        "versionName": "1.7.34",
         "buildType": "debug",
         "apkUrl": "https://raw.githubusercontent.com/kilomene/Agt/builds/app-debug.apk.age",
         "encrypted": true,
         "encryption": "age-x25519",
-        "sizeBytes": 102403659,
-        "sha256": "97768b8ef9528bb6d81f1681d405e912c3254325dcaca3f38bd4ea2f3c53a330",
-        "artifactSha256": "0ed1f73defc9e425977aab66773602e3379ebb7e841a88e8b9356e3d164d430e",
+        "sizeBytes": 102404543,
+        "sha256": "6678d74da21542e8936ef1040927759a80620ca365d34adfc9a7580659929ef2",
+        "artifactSha256": "22bc075f9a3b92f6fb311595db950b105de3f044568f062ca6d23651dd7a8bf5",
         "signerCertSha256": "f8c593919882daea02fa755d59c24e4b02e35ca91b0ecdda4561bab44d603942",
         "minSdk": 26,
-        "publishedAt": "2026-12-22T18:27:07Z",
-        "sourceCommit": "7be0422",
-        "changelog": "NovaBase v0.1.10 quiet profile desk bundle replacing v0.1.9, with NOVABASE_QUIET=1 beside GOMAXPROCS=1, hooksPool=2 and hooksWatch=false. Desk data is backed up before the new bundle first opens it, collections are reproved before markers advance, and the previous bundle stays for rollback. Supervisor desired state, deliberate stops, tile and power diet unchanged.",
+        "publishedAt": "2026-12-22T20:40:50Z",
+        "sourceCommit": "4e1cf98",
+        "changelog": "Tunnel and app CPU diet. The tunnel now holds two edge connections with quieter metrics and no self update checks, and one Go runtime thread. Dark cadence is calmer across heartbeat, sync, watchdog, tunnel probe, job poll, desk monitor, deployment watchers and Firebase, with watchers aligned to a shared minute boundary and the Firebase dark read shrunk to small signals. Supervisor desired state, deliberate stops, tile, healing and doors unchanged.",
         "forceUpdate": false,
         "revoked": false
       },
       "tracks": {
         "debug": {
+          "versionCode": 70,
+          "versionName": "1.7.34",
+          "buildType": "debug",
+          "apkUrl": "https://raw.githubusercontent.com/kilomene/Agt/builds/app-debug.apk.age",
+          "encrypted": true,
+          "encryption": "age-x25519",
+          "sizeBytes": 102404543,
+          "sha256": "6678d74da21542e8936ef1040927759a80620ca365d34adfc9a7580659929ef2",
+          "artifactSha256": "22bc075f9a3b92f6fb311595db950b105de3f044568f062ca6d23651dd7a8bf5",
+          "signerCertSha256": "f8c593919882daea02fa755d59c24e4b02e35ca91b0ecdda4561bab44d603942",
+          "minSdk": 26,
+          "publishedAt": "2026-12-22T20:40:50Z",
+          "sourceCommit": "4e1cf98",
+          "changelog": "Tunnel and app CPU diet. The tunnel now holds two edge connections with quieter metrics and no self update checks, and one Go runtime thread. Dark cadence is calmer across heartbeat, sync, watchdog, tunnel probe, job poll, desk monitor, deployment watchers and Firebase, with watchers aligned to a shared minute boundary and the Firebase dark read shrunk to small signals. Supervisor desired state, deliberate stops, tile, healing and doors unchanged.",
+          "forceUpdate": false,
+          "revoked": false
+        }
+      },
+      "history": [
+        {
           "versionCode": 69,
           "versionName": "1.7.33",
           "buildType": "debug",
@@ -328,9 +348,7 @@
           "changelog": "NovaBase v0.1.10 quiet profile desk bundle replacing v0.1.9, with NOVABASE_QUIET=1 beside GOMAXPROCS=1, hooksPool=2 and hooksWatch=false. Desk data is backed up before the new bundle first opens it, collections are reproved before markers advance, and the previous bundle stays for rollback. Supervisor desired state, deliberate stops, tile and power diet unchanged.",
           "forceUpdate": false,
           "revoked": false
-        }
-      },
-      "history": [
+        },
         {
           "versionCode": 68,
           "versionName": "1.7.32",
@@ -670,24 +688,6 @@
           "publishedAt": "2026-12-11T07:42:53Z",
           "sourceCommit": "3469d70f",
           "changelog": "The two minute crash loop is fixed at the root, so the app, dashboard and tunnel stay up. USB features arrive: anything plugged into the phone is seen and named, drives browse and copy both ways, and a computer connection shows its honest state. The SD card manager shows the card live with browsing, search, copy and biggest files. The RAM reliever frees memory automatically by resting what has sat unused, and it will never kill AGT itself.",
-          "forceUpdate": false,
-          "revoked": false
-        },
-        {
-          "versionCode": 48,
-          "versionName": "1.7.12",
-          "buildType": "debug",
-          "apkUrl": "https://raw.githubusercontent.com/kilomene/Agt/builds/app-debug.apk.age",
-          "encrypted": true,
-          "encryption": "age-x25519",
-          "sizeBytes": 93780686,
-          "sha256": "a8fba00b122870ab912d89735d1af23e07ba3b71f74067999b702c1833a20a82",
-          "artifactSha256": "65ea8a85c851fd14dac1022d5b763619c97c9916859f59b12e03f52acb843121",
-          "signerCertSha256": "f8c593919882daea02fa755d59c24e4b02e35ca91b0ecdda4561bab44d603942",
-          "minSdk": 26,
-          "publishedAt": "2026-12-10T22:15:29Z",
-          "sourceCommit": "9541307f",
-          "changelog": "Overview CPU and network samples land now. Each counter source stands on its own, so a refused aggregate CPU read can no longer starve the network series, and the CPU card falls back to this app share of the phone, named as such. Baselines prime at start, so the first dashboard read already carries a real rate and the lines draw within seconds.",
           "forceUpdate": false,
           "revoked": false
         }
@@ -1242,6 +1242,6 @@
   "signature": {
     "alg": "Ed25519",
     "keyId": "nas-registry-1",
-    "value": "BP/1cjEI8ZwgbZ0W7pOspBwEceSfTldp2K7U8i0Lm/4MLilT0cKdaAj4XivoL3hkMWrmWTj9963bBF8hqAPrCg=="
+    "value": "ATovcS6dtDc/fn4s+5T17+txbUGJXVKtYjxyz7tX/XaIyA5brCbx+1BPzxpoQEYC1FYpkUnYYMH0OBK7NAHuAA=="
   }
 }

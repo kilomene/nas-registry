@@ -1,6 +1,6 @@
 {
-  "registryVersion": 75,
-  "generatedAt": "2026-12-22T12:51:31Z",
+  "registryVersion": 76,
+  "generatedAt": "2026-12-22T18:27:07Z",
   "publisher": "nova-ci",
   "apps": [
     {
@@ -293,25 +293,45 @@
       "category": "Tools",
       "channel": "stable",
       "latest": {
-        "versionCode": 68,
-        "versionName": "1.7.32",
+        "versionCode": 69,
+        "versionName": "1.7.33",
         "buildType": "debug",
         "apkUrl": "https://raw.githubusercontent.com/kilomene/Agt/builds/app-debug.apk.age",
         "encrypted": true,
         "encryption": "age-x25519",
-        "sizeBytes": 102392131,
-        "sha256": "f3fbcf0b93a8c2bcebf57e71d7b934839cf53635534458bd1f066800c6f5bfc5",
-        "artifactSha256": "a86637b97e99650de36dc0509841f091fe0f9441b2f0204383d5572caa3bda83",
+        "sizeBytes": 102403659,
+        "sha256": "97768b8ef9528bb6d81f1681d405e912c3254325dcaca3f38bd4ea2f3c53a330",
+        "artifactSha256": "0ed1f73defc9e425977aab66773602e3379ebb7e841a88e8b9356e3d164d430e",
         "signerCertSha256": "f8c593919882daea02fa755d59c24e4b02e35ca91b0ecdda4561bab44d603942",
         "minSdk": 26,
-        "publishedAt": "2026-12-22T12:51:31Z",
-        "sourceCommit": "471d42f5933e33585f5697c1051499b9b724c8ed",
-        "changelog": "CPU fix build. Desk log offsets persist across restarts with dark caps, desk queries narrow with skipTotal and projections, app duplicated work removed, NovaBase desk runs GOMAXPROCS 1, MiddleSchools poll diet prepared in source. Supervisor desire and deliberate stops unchanged.",
+        "publishedAt": "2026-12-22T18:27:07Z",
+        "sourceCommit": "7be0422",
+        "changelog": "NovaBase v0.1.10 quiet profile desk bundle replacing v0.1.9, with NOVABASE_QUIET=1 beside GOMAXPROCS=1, hooksPool=2 and hooksWatch=false. Desk data is backed up before the new bundle first opens it, collections are reproved before markers advance, and the previous bundle stays for rollback. Supervisor desired state, deliberate stops, tile and power diet unchanged.",
         "forceUpdate": false,
         "revoked": false
       },
       "tracks": {
         "debug": {
+          "versionCode": 69,
+          "versionName": "1.7.33",
+          "buildType": "debug",
+          "apkUrl": "https://raw.githubusercontent.com/kilomene/Agt/builds/app-debug.apk.age",
+          "encrypted": true,
+          "encryption": "age-x25519",
+          "sizeBytes": 102403659,
+          "sha256": "97768b8ef9528bb6d81f1681d405e912c3254325dcaca3f38bd4ea2f3c53a330",
+          "artifactSha256": "0ed1f73defc9e425977aab66773602e3379ebb7e841a88e8b9356e3d164d430e",
+          "signerCertSha256": "f8c593919882daea02fa755d59c24e4b02e35ca91b0ecdda4561bab44d603942",
+          "minSdk": 26,
+          "publishedAt": "2026-12-22T18:27:07Z",
+          "sourceCommit": "7be0422",
+          "changelog": "NovaBase v0.1.10 quiet profile desk bundle replacing v0.1.9, with NOVABASE_QUIET=1 beside GOMAXPROCS=1, hooksPool=2 and hooksWatch=false. Desk data is backed up before the new bundle first opens it, collections are reproved before markers advance, and the previous bundle stays for rollback. Supervisor desired state, deliberate stops, tile and power diet unchanged.",
+          "forceUpdate": false,
+          "revoked": false
+        }
+      },
+      "history": [
+        {
           "versionCode": 68,
           "versionName": "1.7.32",
           "buildType": "debug",
@@ -328,9 +348,7 @@
           "changelog": "CPU fix build. Desk log offsets persist across restarts with dark caps, desk queries narrow with skipTotal and projections, app duplicated work removed, NovaBase desk runs GOMAXPROCS 1, MiddleSchools poll diet prepared in source. Supervisor desire and deliberate stops unchanged.",
           "forceUpdate": false,
           "revoked": false
-        }
-      },
-      "history": [
+        },
         {
           "versionCode": 67,
           "versionName": "1.7.31",
@@ -670,24 +688,6 @@
           "publishedAt": "2026-12-10T22:15:29Z",
           "sourceCommit": "9541307f",
           "changelog": "Overview CPU and network samples land now. Each counter source stands on its own, so a refused aggregate CPU read can no longer starve the network series, and the CPU card falls back to this app share of the phone, named as such. Baselines prime at start, so the first dashboard read already carries a real rate and the lines draw within seconds.",
-          "forceUpdate": false,
-          "revoked": false
-        },
-        {
-          "versionCode": 47,
-          "versionName": "1.7.11",
-          "buildType": "debug",
-          "apkUrl": "https://raw.githubusercontent.com/kilomene/Agt/builds/app-debug.apk.age",
-          "encrypted": true,
-          "encryption": "age-x25519",
-          "sizeBytes": 93778890,
-          "sha256": "a2f7a1ef122146fb116afc6b9043046652589b024012ae333cd42e20c21b9c5b",
-          "artifactSha256": "05f7309da1bd2da15a6b685b09425275abc915f42e62bbc66e3a83b3d51c88a5",
-          "signerCertSha256": "f8c593919882daea02fa755d59c24e4b02e35ca91b0ecdda4561bab44d603942",
-          "minSdk": 26,
-          "publishedAt": "2026-12-10T19:09:49Z",
-          "sourceCommit": "294ee74f",
-          "changelog": "Screen off CPU use is cut hard so the system killer fires far less often. The tunnel now tells the truth about its state and recovers in seconds, with its log kept on the phone. Overview CPU and network charts always draw, even on the first paint after a restart. After any kill the dashboard and tunnel start first, so the origin answers again while deployments restore behind it.",
           "forceUpdate": false,
           "revoked": false
         }
@@ -1242,6 +1242,6 @@
   "signature": {
     "alg": "Ed25519",
     "keyId": "nas-registry-1",
-    "value": "zGVHDANyKbK7X/ine3gZ74OmG5qp5ToytFt/EOVqp48H/8bTQGGLMZYvFIdmI3TdyiV30utSurJ+flupNHs5BA=="
+    "value": "BP/1cjEI8ZwgbZ0W7pOspBwEceSfTldp2K7U8i0Lm/4MLilT0cKdaAj4XivoL3hkMWrmWTj9963bBF8hqAPrCg=="
   }
 }

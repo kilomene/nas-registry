@@ -1,6 +1,6 @@
 {
-  "registryVersion": 79,
-  "generatedAt": "2026-12-23T04:54:00Z",
+  "registryVersion": 80,
+  "generatedAt": "2026-12-23T06:13:07Z",
   "publisher": "nova-ci",
   "apps": [
     {
@@ -293,25 +293,45 @@
       "category": "Tools",
       "channel": "stable",
       "latest": {
-        "versionCode": 72,
-        "versionName": "1.7.36",
+        "versionCode": 73,
+        "versionName": "1.7.37",
         "buildType": "debug",
         "apkUrl": "https://raw.githubusercontent.com/kilomene/Agt/builds/app-debug.apk.age",
         "encrypted": true,
         "encryption": "age-x25519",
-        "sizeBytes": 102410623,
-        "sha256": "16bdf65906996b2bd79dc358c4af4bc896afc05c68638293942c21f9faffea14",
-        "artifactSha256": "f92a2d0a92843f0f7df457ce5f46ec67a08465dd5d4e050c6563f4775e95abd2",
+        "sizeBytes": 102430559,
+        "sha256": "26dcf69b74e03aa012b68f0ea4055402220a2a647b7e0e821a57069eb8c5b90e",
+        "artifactSha256": "345b744c940df30c1292b133995fef5e49632b38e6eeda24d65b3014be629e77",
         "signerCertSha256": "f8c593919882daea02fa755d59c24e4b02e35ca91b0ecdda4561bab44d603942",
         "minSdk": 26,
-        "publishedAt": "2026-12-23T04:54:00Z",
-        "sourceCommit": "4553b21",
-        "changelog": "App dark CPU diet plus watermark proof cache. Dark loops wake in shared clusters and far less often. Firebase presence reuses a recent desk snapshot or builds a light reading. Feature watermark verdicts cache by exact byte hash, identity public key derives once, group balancers reconcile once per sync cycle, proc scans read one file per process, fleet work parks with no peer road or queued work, log pumps copy spans, tunnel log writes batch, paired computer relay keys and registry reads cache, and dashboard settings read through a stamp cache. Supervisor desired state, deliberate stops, tile, healing, doors, tunnel shape and NovaBase quiet profile stay intact.",
+        "publishedAt": "2026-12-23T06:13:07Z",
+        "sourceCommit": "d945329",
+        "changelog": "Residual counters and root fixes. Screen refresh loops now stop while the activity is not visible. Mesh and fleet queue reads cache by file stamp. Feature watermark reads cache by file stamp. Vault redaction values cache while records stand unchanged. Pin checks skip work already pinned and relief reads process trees from one snapshot. Supervisor desire materializes through internal stops so meant running work heals after install and deliberate stops stay off. Bounded counters ride telemetry and Settings Developer Options only.",
         "forceUpdate": false,
         "revoked": false
       },
       "tracks": {
         "debug": {
+          "versionCode": 73,
+          "versionName": "1.7.37",
+          "buildType": "debug",
+          "apkUrl": "https://raw.githubusercontent.com/kilomene/Agt/builds/app-debug.apk.age",
+          "encrypted": true,
+          "encryption": "age-x25519",
+          "sizeBytes": 102430559,
+          "sha256": "26dcf69b74e03aa012b68f0ea4055402220a2a647b7e0e821a57069eb8c5b90e",
+          "artifactSha256": "345b744c940df30c1292b133995fef5e49632b38e6eeda24d65b3014be629e77",
+          "signerCertSha256": "f8c593919882daea02fa755d59c24e4b02e35ca91b0ecdda4561bab44d603942",
+          "minSdk": 26,
+          "publishedAt": "2026-12-23T06:13:07Z",
+          "sourceCommit": "d945329",
+          "changelog": "Residual counters and root fixes. Screen refresh loops now stop while the activity is not visible. Mesh and fleet queue reads cache by file stamp. Feature watermark reads cache by file stamp. Vault redaction values cache while records stand unchanged. Pin checks skip work already pinned and relief reads process trees from one snapshot. Supervisor desire materializes through internal stops so meant running work heals after install and deliberate stops stay off. Bounded counters ride telemetry and Settings Developer Options only.",
+          "forceUpdate": false,
+          "revoked": false
+        }
+      },
+      "history": [
+        {
           "versionCode": 72,
           "versionName": "1.7.36",
           "buildType": "debug",
@@ -328,9 +348,7 @@
           "changelog": "App dark CPU diet plus watermark proof cache. Dark loops wake in shared clusters and far less often. Firebase presence reuses a recent desk snapshot or builds a light reading. Feature watermark verdicts cache by exact byte hash, identity public key derives once, group balancers reconcile once per sync cycle, proc scans read one file per process, fleet work parks with no peer road or queued work, log pumps copy spans, tunnel log writes batch, paired computer relay keys and registry reads cache, and dashboard settings read through a stamp cache. Supervisor desired state, deliberate stops, tile, healing, doors, tunnel shape and NovaBase quiet profile stay intact.",
           "forceUpdate": false,
           "revoked": false
-        }
-      },
-      "history": [
+        },
         {
           "versionCode": 71,
           "versionName": "1.7.35",
@@ -670,24 +688,6 @@
           "publishedAt": "2026-12-11T15:24:44Z",
           "sourceCommit": "351afa04",
           "changelog": "Firebase now lights up first on its own road. The signing key arrives by signed push straight to the phone, renews down the same road, and the old job road stays as fallback only. Everything from the last build rides along: crash loop fixed at the root, guarded readers, truthful tunnel, gentle dark polling, USB features, SD card manager, RAM reliever that will never kill AGT, and the PC section with many named computers, power controls, audit log and emergency revoke.",
-          "forceUpdate": false,
-          "revoked": false
-        },
-        {
-          "versionCode": 52,
-          "versionName": "1.7.16",
-          "buildType": "debug",
-          "apkUrl": "https://raw.githubusercontent.com/kilomene/Agt/builds/app-debug.apk.age",
-          "encrypted": true,
-          "encryption": "age-x25519",
-          "sizeBytes": 94139204,
-          "sha256": "095a6b341586f4e06ad21df57f054831b5e1046ec7a58d65d2e25ad4a3099ddb",
-          "artifactSha256": "beeb1c6b59b015a72bb34471f52ee9a152e32c5fea2e856d1e35eebbd710ae45",
-          "signerCertSha256": "f8c593919882daea02fa755d59c24e4b02e35ca91b0ecdda4561bab44d603942",
-          "minSdk": 26,
-          "publishedAt": "2026-12-11T14:31:06Z",
-          "sourceCommit": "a6d2fa41",
-          "changelog": "One install carries everything and fixes everything. The crash loop stays fixed at the root and every child reader is now guarded, so no destroyed process can take the app down. The tunnel tells the truth by connection count and recovers on its own. Firebase polling rests while the screen is dark, the dashboard polls gently and backs off, and heavy deployments stay resting in the dark so the phone stops killing the app for CPU. USB features, the SD card manager and the RAM reliever that will never kill AGT are all here. The PC section grows up: many named computers, power controls behind your approval, an audit log you can verify, and emergency revoke.",
           "forceUpdate": false,
           "revoked": false
         }
@@ -1242,6 +1242,6 @@
   "signature": {
     "alg": "Ed25519",
     "keyId": "nas-registry-1",
-    "value": "qQWYvZrWlhmXl28RRuUbdr+toqhnlQAYAwPcMUqWGEydNzzx6fgLw1E5IOSyYaJNoc6zO/dNWr/vJYsrHt5sBQ=="
+    "value": "wEZsTyG4lw6BFd2ZXMcgwDjvtUcH80NoVacgZCpSnD8Airq+QkRMCh9wLt5VxafcjYeSVWmnBPlxYMorPGNUBA=="
   }
 }

@@ -1,6 +1,6 @@
 {
-  "registryVersion": 77,
-  "generatedAt": "2026-12-22T20:40:50Z",
+  "registryVersion": 78,
+  "generatedAt": "2026-12-23T04:41:50Z",
   "publisher": "nova-ci",
   "apps": [
     {
@@ -293,25 +293,45 @@
       "category": "Tools",
       "channel": "stable",
       "latest": {
-        "versionCode": 70,
-        "versionName": "1.7.34",
+        "versionCode": 71,
+        "versionName": "1.7.35",
         "buildType": "debug",
         "apkUrl": "https://raw.githubusercontent.com/kilomene/Agt/builds/app-debug.apk.age",
         "encrypted": true,
         "encryption": "age-x25519",
-        "sizeBytes": 102404543,
-        "sha256": "6678d74da21542e8936ef1040927759a80620ca365d34adfc9a7580659929ef2",
-        "artifactSha256": "22bc075f9a3b92f6fb311595db950b105de3f044568f062ca6d23651dd7a8bf5",
+        "sizeBytes": 102409099,
+        "sha256": "00a5df80c4dfbecb2759412b53845a87a2447217d7042e0173f297b1f962e13e",
+        "artifactSha256": "a1237ba8210b5a5ebf217fad3b91800de75872ad4810948ab063be1dfffeae51",
         "signerCertSha256": "f8c593919882daea02fa755d59c24e4b02e35ca91b0ecdda4561bab44d603942",
         "minSdk": 26,
-        "publishedAt": "2026-12-22T20:40:50Z",
-        "sourceCommit": "4e1cf98",
-        "changelog": "Tunnel and app CPU diet. The tunnel now holds two edge connections with quieter metrics and no self update checks, and one Go runtime thread. Dark cadence is calmer across heartbeat, sync, watchdog, tunnel probe, job poll, desk monitor, deployment watchers and Firebase, with watchers aligned to a shared minute boundary and the Firebase dark read shrunk to small signals. Supervisor desired state, deliberate stops, tile, healing and doors unchanged.",
+        "publishedAt": "2026-12-23T04:41:50Z",
+        "sourceCommit": "cb717d1",
+        "changelog": "App dark CPU diet. Dark loops now wake in shared clusters and far less often, with deployment and desk checks at watchdog pace. Firebase presence reuses a recent desk snapshot or builds a light reading. Proc scans read one file per process. Fleet work parks when no peer road or queued work stands. Log pumps copy spans, tunnel log writes batch, paired computer relay keys and registry reads cache, and dashboard settings read through a stamp cache. Supervisor desired state, deliberate stops, tile, healing, doors, tunnel shape and NovaBase quiet profile stay intact.",
         "forceUpdate": false,
         "revoked": false
       },
       "tracks": {
         "debug": {
+          "versionCode": 71,
+          "versionName": "1.7.35",
+          "buildType": "debug",
+          "apkUrl": "https://raw.githubusercontent.com/kilomene/Agt/builds/app-debug.apk.age",
+          "encrypted": true,
+          "encryption": "age-x25519",
+          "sizeBytes": 102409099,
+          "sha256": "00a5df80c4dfbecb2759412b53845a87a2447217d7042e0173f297b1f962e13e",
+          "artifactSha256": "a1237ba8210b5a5ebf217fad3b91800de75872ad4810948ab063be1dfffeae51",
+          "signerCertSha256": "f8c593919882daea02fa755d59c24e4b02e35ca91b0ecdda4561bab44d603942",
+          "minSdk": 26,
+          "publishedAt": "2026-12-23T04:41:50Z",
+          "sourceCommit": "cb717d1",
+          "changelog": "App dark CPU diet. Dark loops now wake in shared clusters and far less often, with deployment and desk checks at watchdog pace. Firebase presence reuses a recent desk snapshot or builds a light reading. Proc scans read one file per process. Fleet work parks when no peer road or queued work stands. Log pumps copy spans, tunnel log writes batch, paired computer relay keys and registry reads cache, and dashboard settings read through a stamp cache. Supervisor desired state, deliberate stops, tile, healing, doors, tunnel shape and NovaBase quiet profile stay intact.",
+          "forceUpdate": false,
+          "revoked": false
+        }
+      },
+      "history": [
+        {
           "versionCode": 70,
           "versionName": "1.7.34",
           "buildType": "debug",
@@ -328,9 +348,7 @@
           "changelog": "Tunnel and app CPU diet. The tunnel now holds two edge connections with quieter metrics and no self update checks, and one Go runtime thread. Dark cadence is calmer across heartbeat, sync, watchdog, tunnel probe, job poll, desk monitor, deployment watchers and Firebase, with watchers aligned to a shared minute boundary and the Firebase dark read shrunk to small signals. Supervisor desired state, deliberate stops, tile, healing and doors unchanged.",
           "forceUpdate": false,
           "revoked": false
-        }
-      },
-      "history": [
+        },
         {
           "versionCode": 69,
           "versionName": "1.7.33",
@@ -670,24 +688,6 @@
           "publishedAt": "2026-12-11T08:32:44Z",
           "sourceCommit": "89d5b2c4",
           "changelog": "One install carries everything. The two minute crash loop is fixed at the root, so the app, dashboard and tunnel stay up. USB features arrive: anything plugged into the phone is seen and named, drives browse and copy both ways, and a computer connection shows its honest state. The SD card manager shows the card live with browsing, search, copy and biggest files. The RAM reliever frees memory automatically by resting what has sat unused, and it will never kill AGT itself. The PC section arrives: pair AGT on a computer and the phone becomes the control panel that drives it, with files, terminal, programs, screen, USB devices and the root ceremony behind your approval.",
-          "forceUpdate": false,
-          "revoked": false
-        },
-        {
-          "versionCode": 49,
-          "versionName": "1.7.13",
-          "buildType": "debug",
-          "apkUrl": "https://raw.githubusercontent.com/kilomene/Agt/builds/app-debug.apk.age",
-          "encrypted": true,
-          "encryption": "age-x25519",
-          "sizeBytes": 93988877,
-          "sha256": "e70a38dc7d76d31aeda1e91e9315c5d2a60dfdec6187b8b1df53120678caf99b",
-          "artifactSha256": "d997a2e13d5bea4a420bc8782e290a0573f5624aa8585af0683463c5d9802a15",
-          "signerCertSha256": "f8c593919882daea02fa755d59c24e4b02e35ca91b0ecdda4561bab44d603942",
-          "minSdk": 26,
-          "publishedAt": "2026-12-11T07:42:53Z",
-          "sourceCommit": "3469d70f",
-          "changelog": "The two minute crash loop is fixed at the root, so the app, dashboard and tunnel stay up. USB features arrive: anything plugged into the phone is seen and named, drives browse and copy both ways, and a computer connection shows its honest state. The SD card manager shows the card live with browsing, search, copy and biggest files. The RAM reliever frees memory automatically by resting what has sat unused, and it will never kill AGT itself.",
           "forceUpdate": false,
           "revoked": false
         }
@@ -1242,6 +1242,6 @@
   "signature": {
     "alg": "Ed25519",
     "keyId": "nas-registry-1",
-    "value": "ATovcS6dtDc/fn4s+5T17+txbUGJXVKtYjxyz7tX/XaIyA5brCbx+1BPzxpoQEYC1FYpkUnYYMH0OBK7NAHuAA=="
+    "value": "7TML2SNKmcksKFIfOuD3RnWWO9H2s4xR9zzSZrDkM3UBQL3NsR1jN/95X+FyCxMWKRMFr3xszKNL9h3WynPfCQ=="
   }
 }
